@@ -1,0 +1,7 @@
+{
+  "name": "xcode build server",
+  "version": "1.0",
+  "bspVersion": "2.0",
+  "languages": ["swift", "objective-c", "objective-cpp", "c", "cpp"],
+  "argv": ["xcrun", "xcode-build-server"]
+}

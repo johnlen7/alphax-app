@@ -1,0 +1,1248 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02835B2BE62EE73072D6A0CD /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000SM /* SearchViewModel.swift */; };
+		030264FCD172E5B630C801F0 /* PanelFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7743E369AD1AC30E53FBCF0 /* PanelFeatures.swift */; };
+		07B7A850BF083526673B2A1C /* TrialBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B2A99D68DA6F51FB937DC8E /* TrialBannerView.swift */; };
+		099782FC2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 099782FB2F7F655400AA65A6 /* AirPlayRoutePickerView.swift */; };
+		099782FD2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 099782FB2F7F655400AA65A6 /* AirPlayRoutePickerView.swift */; };
+		099782FE2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 099782FB2F7F655400AA65A6 /* AirPlayRoutePickerView.swift */; };
+		09E7C7C42F7EE6EB001A15AF /* MobileVLCKit in Frameworks */ = {isa = PBXBuildFile; productRef = 09E7C7C32F7EE6EB001A15AF /* MobileVLCKit */; };
+		09E7C7C62F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C52F7EEE2E001A15AF /* VLCPlayerView.swift */; };
+		09E7C7C72F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C52F7EEE2E001A15AF /* VLCPlayerView.swift */; };
+		09E7C7C82F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C52F7EEE2E001A15AF /* VLCPlayerView.swift */; };
+		09E7C7CA2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C92F7EF6A2001A15AF /* DisclaimerView.swift */; };
+		09E7C7CB2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C92F7EF6A2001A15AF /* DisclaimerView.swift */; };
+		09E7C7CC2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7C92F7EF6A2001A15AF /* DisclaimerView.swift */; };
+		09E7C7D02F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7CF2F7EF6A3001A15AF /* DemoDisclaimerView.swift */; };
+		09E7C7D12F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7CF2F7EF6A3001A15AF /* DemoDisclaimerView.swift */; };
+		09E7C7D22F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E7C7CF2F7EF6A3001A15AF /* DemoDisclaimerView.swift */; };
+		164A0DB6E1034E829D0E402B /* MoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000017 /* MoviesView.swift */; };
+		17558A139FC0D2796A7E8B8C /* ActivationGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E931FF4A5486D502CEA9B1F /* ActivationGate.swift */; };
+		19DBE8A9BA066D74984523A9 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AP /* AppLogger.swift */; };
+		2350646BBCBA1F0CEAEDABEE /* AlphaXCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000B /* AlphaXCard.swift */; };
+		23D823DC2C25DF2D2D55BFE9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000013 /* SettingsView.swift */; };
+		260C8E73622B38EA17D1F5D2 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000NM /* NetworkMonitor.swift */; };
+		26815680251D27A84C341181 /* ActivationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421EF6CADD965CAFD67BD50 /* ActivationStore.swift */; };
+		27FF5AD1A97EDE3F33EE6E70 /* AlphaXPanelClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF534C008C19914977AEC57F /* AlphaXPanelClient.swift */; };
+		35E6A849610F45BA9DC55B77 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000F /* LoginView.swift */; };
+		37135E5BF03163322A8AEBE1 /* AlphaXButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000009 /* AlphaXButton.swift */; };
+		375016CACE1B49B9532D8731 /* AlphaXColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000002 /* AlphaXColors.swift */; };
+		3AC9A36E1C09660A193934BF /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001C /* DetailViewModel.swift */; };
+		3E887C3B924E7569B24D859D /* SeriesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001A /* SeriesViewModel.swift */; };
+		3FE8CDFA8429FB12C6C6FFC7 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000FV /* FavoritesView.swift */; };
+		45F87DECDBE866352C159A0A /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 9C5BCF27F482B76AAF26A395 /* Products.storekit */; };
+		48C12D5A7C9E616C26A3D554 /* StreamPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000008 /* StreamPlayer.swift */; };
+		48C12D5A7C9E616C26A3D555 /* MKVToMP4Remuxer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000MR1 /* MKVToMP4Remuxer.swift */; };
+		48C12D5A7C9E616C26A3D556 /* MKVRemuxProxyLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000MR2 /* MKVRemuxProxyLoader.swift */; };
+		48F528C5F31424441B1012FE /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001B /* DetailView.swift */; };
+		4B79ACA4DAE24BC5A2B99107 /* ContinueWatchingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000CW /* ContinueWatchingView.swift */; };
+		519B7D88CC7A88CF4488A0EB /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000007 /* KeychainHelper.swift */; };
+		59CF85E7F35D1876B310E1B6 /* AlphaXAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AI /* AlphaXAsyncImage.swift */; };
+		687D9E3B8B6FB76D6D8ECA07 /* AlphaXSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000004 /* AlphaXSpacing.swift */; };
+		7447B388D5A4A2AB74930EED /* ParentalControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PV /* ParentalControl.swift */; };
+		7447B388D5A4A2AB7493NETR /* NewEpisodesTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000NE /* NewEpisodesTracker.swift */; };
+		7AC87D68E9EC5B5EF10B7AC8 /* DeviceActivationKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B495896516BE6675D0B4F5 /* DeviceActivationKey.swift */; };
+		7B99F470669CA90321E572BE /* MoviesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000018 /* MoviesViewModel.swift */; };
+		81868C0307B6EDF170816F0A /* AdaptiveLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AL /* AdaptiveLayout.swift */; };
+		82A898ACEF69A999E650C85B /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001D /* VideoPlayerView.swift */; };
+		837C5688B7308818BEF8AC4E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5CC0B12D9C6997B6FBB836F /* Foundation.framework */; };
+		884BA135D7326272A2C49CD1 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D36310112087285EF46987E /* SignInView.swift */; };
+		8E084469623CD45F908A52D7 /* PosterCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000E /* PosterCard.swift */; };
+		8E0EAFA688CFC3639D114BDA /* AlphaXApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000001 /* AlphaXApp.swift */; };
+		8E0EAFA688CFC363AR0IOS01 /* ActivationRequiredView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000AR0 /* ActivationRequiredView.swift */; };
+		8E0EAFA688CFC363PC0IOS01 /* PlaybackCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000PC0 /* PlaybackCoordinator.swift */; };
+		8E0EAFA688CFC363TM0IOS01 /* TrialManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000TM0 /* TrialManager.swift */; };
+		90DF520B11093D3F806E35EB /* MediaServerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000005 /* MediaServerModels.swift */; };
+		9446D2CE966071FF1B9C8094 /* FocusModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000FM /* FocusModifiers.swift */; };
+		9B17346A1B371226003DED4E /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000006 /* APIClient.swift */; };
+		A21F0118870B6DB1E6236358 /* LiveTVViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000016 /* LiveTVViewModel.swift */; };
+		A4863CFF85E0C04681A526DB /* DeviceMAC.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAB924AE3478EC647FD66606 /* DeviceMAC.swift */; };
+		A4D13E2C0B7E4FD4A9C1D001 /* PlayerSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001F /* PlayerSettingsSheet.swift */; };
+		A9393172D734257E493B901E /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC76A1C2064C997A7C5E13FC /* PaywallView.swift */; };
+		B001000000000000000001 /* AlphaXApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000001 /* AlphaXApp.swift */; };
+		B001000000000000000002 /* AlphaXColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000002 /* AlphaXColors.swift */; };
+		B001000000000000000003 /* AlphaXTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000003 /* AlphaXTypography.swift */; };
+		B001000000000000000004 /* AlphaXSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000004 /* AlphaXSpacing.swift */; };
+		B001000000000000000005 /* MediaServerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000005 /* MediaServerModels.swift */; };
+		B001000000000000000006 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000006 /* APIClient.swift */; };
+		B001000000000000000007 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000007 /* KeychainHelper.swift */; };
+		B001000000000000000008 /* StreamPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000008 /* StreamPlayer.swift */; };
+		B001000000000000000009 /* AlphaXButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000009 /* AlphaXButton.swift */; };
+		B00100000000000000000A /* AlphaXTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000A /* AlphaXTextField.swift */; };
+		B00100000000000000000B /* AlphaXCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000B /* AlphaXCard.swift */; };
+		B00100000000000000000D /* CategorySidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000D /* CategorySidebar.swift */; };
+		B00100000000000000000E /* PosterCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000E /* PosterCard.swift */; };
+		B00100000000000000000F /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000F /* LoginView.swift */; };
+		B001000000000000000010 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000010 /* AuthViewModel.swift */; };
+		B001000000000000000011 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000011 /* HomeView.swift */; };
+		B001000000000000000012 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000012 /* AccountView.swift */; };
+		B001000000000000000013 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000013 /* SettingsView.swift */; };
+		B001000000000000000014 /* LiveTVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000014 /* LiveTVView.swift */; };
+		B001000000000000000015 /* ChannelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000015 /* ChannelListView.swift */; };
+		B001000000000000000016 /* LiveTVViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000016 /* LiveTVViewModel.swift */; };
+		B001000000000000000017 /* MoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000017 /* MoviesView.swift */; };
+		B001000000000000000018 /* MoviesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000018 /* MoviesViewModel.swift */; };
+		B001000000000000000019 /* SeriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000019 /* SeriesView.swift */; };
+		B00100000000000000001A /* SeriesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001A /* SeriesViewModel.swift */; };
+		B00100000000000000001B /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001B /* DetailView.swift */; };
+		B00100000000000000001C /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001C /* DetailViewModel.swift */; };
+		B00100000000000000001D /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001D /* VideoPlayerView.swift */; };
+		B00100000000000000001E /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001E /* PlayerViewModel.swift */; };
+		B00100000000000000001F /* PlayerSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001F /* PlayerSettingsSheet.swift */; };
+		B0010000000000000000AI /* AlphaXAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AI /* AlphaXAsyncImage.swift */; };
+		B0010000000000000000AL /* AdaptiveLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AL /* AdaptiveLayout.swift */; };
+		B0010000000000000000AP /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AP /* AppLogger.swift */; };
+		B0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift */; };
+		B0010000000000000000CA /* AlphaXCatalogAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000CA /* AlphaXCatalogAPI.swift */; };
+		B0010000000000000000CW /* ContinueWatchingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000CW /* ContinueWatchingView.swift */; };
+		B0010000000000000000FM /* FocusModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000FM /* FocusModifiers.swift */; };
+		B0010000000000000000FV /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000FV /* FavoritesView.swift */; };
+		B0010000000000000000NE /* NewEpisodesTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000NE /* NewEpisodesTracker.swift */; };
+		B0010000000000000000NM /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000NM /* NetworkMonitor.swift */; };
+		B0010000000000000000ON /* AlphaXApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000ON /* AlphaXApiClient.swift */; };
+		B0010000000000000000PC /* ParentalControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PC /* ParentalControlView.swift */; };
+		B0010000000000000000PD /* declaracao_alphax_pexels.pdf in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PD /* declaracao_alphax_pexels.pdf */; };
+		B0010000000000000000PV /* ParentalControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PV /* ParentalControl.swift */; };
+		B0010000000000000000PX /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PX /* PrivacyInfo.xcprivacy */; };
+		B0010000000000000000R1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000R1 /* Assets.xcassets */; };
+		B0010000000000000000R5 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000R5 /* Localizable.strings */; };
+		B0010000000000000000SM /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000SM /* SearchViewModel.swift */; };
+		B0010000000000000000SV /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000SV /* SearchView.swift */; };
+		B001000000000000000AR0 /* ActivationRequiredView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000AR0 /* ActivationRequiredView.swift */; };
+		B001000000000000000MR1 /* MKVToMP4Remuxer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000MR1 /* MKVToMP4Remuxer.swift */; };
+		B001000000000000000MR2 /* MKVRemuxProxyLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000MR2 /* MKVRemuxProxyLoader.swift */; };
+		B001000000000000000PC0 /* PlaybackCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000PC0 /* PlaybackCoordinator.swift */; };
+		B001000000000000000TM0 /* TrialManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000TM0 /* TrialManager.swift */; };
+		B00100000000000000T01 /* StreamPlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000TS01 /* StreamPlayerTests.swift */; };
+		B00100000000000000T02 /* APIClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000TS02 /* APIClientTests.swift */; };
+		B00100000000000000T03 /* ParentalControlTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000TS03 /* ParentalControlTests.swift */; };
+		B00100000000000000T04 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F00100000000000000TXCT /* XCTest.framework */; };
+		B3CC69229C758EAD062C0106 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000R5 /* Localizable.strings */; };
+		B69EA737D134D54086F9FB18 /* ChannelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000015 /* ChannelListView.swift */; };
+		BE2BC233BB9C744038C617AD /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000SV /* SearchView.swift */; };
+		C420DEF4E048BF9C80103C85 /* SeriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000019 /* SeriesView.swift */; };
+		CBA27F35300B19F5AA856E52 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000001E /* PlayerViewModel.swift */; };
+		CC7168829E5209BA1066F212 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000R1 /* Assets.xcassets */; };
+		CCEC8653F3AE951BFD0BCCCE /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000010 /* AuthViewModel.swift */; };
+		CF3A3978D13C9265D71906EA /* ParentalControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PC /* ParentalControlView.swift */; };
+		D0060ABB24CA39B002D3209C /* AlphaXTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000A /* AlphaXTextField.swift */; };
+		D51A42A59A71F52EEE388A17 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000011 /* HomeView.swift */; };
+		DE07C5179D75698E760CEF1E /* AVPlayerViewControllerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift */; };
+		DF8488E54F9C70FE6D8F16FF /* AlphaXCatalogAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000CA /* AlphaXCatalogAPI.swift */; };
+		E257373F4E83C91E7C6C34BF /* AlphaXApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000ON /* AlphaXApiClient.swift */; };
+		E77DC8CBEB622F899BAC6C6B /* IAPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B295E00D2685EBE54B7FBB4 /* IAPManager.swift */; };
+		EBC7D2BEABB71A0FADD162B1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PX /* PrivacyInfo.xcprivacy */; };
+		EBCPD2BEABB71A0FADD162B1 /* declaracao_alphax_pexels.pdf in Resources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000PD /* declaracao_alphax_pexels.pdf */; };
+		EC4DF21BEA47F9A8E75E258A /* AlphaXTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000003 /* AlphaXTypography.swift */; };
+		EFFB68C44FA11EBB90601C7D /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000012 /* AccountView.swift */; };
+		F0D967EA2976814DF899BDF1 /* CategorySidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000D /* CategorySidebar.swift */; };
+		FF159D216E4DA3711A89B495 /* LiveTVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001000000000000000014 /* LiveTVView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		I00100000000000000T01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = P0010000000000000000PJ /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T001000000000000000000;
+			remoteInfo = AlphaXPlayer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02594CB897FF011F317D44A9 /* Info-tvOS.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Info-tvOS.plist"; sourceTree = "<group>"; };
+		0421EF6CADD965CAFD67BD50 /* ActivationStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ActivationStore.swift; sourceTree = "<group>"; };
+		099782FB2F7F655400AA65A6 /* AirPlayRoutePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirPlayRoutePickerView.swift; sourceTree = "<group>"; };
+		09E7C7C52F7EEE2E001A15AF /* VLCPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCPlayerView.swift; sourceTree = "<group>"; };
+		09E7C7C92F7EF6A2001A15AF /* DisclaimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisclaimerView.swift; sourceTree = "<group>"; };
+		09E7C7CF2F7EF6A3001A15AF /* DemoDisclaimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDisclaimerView.swift; sourceTree = "<group>"; };
+		2B295E00D2685EBE54B7FBB4 /* IAPManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IAPManager.swift; sourceTree = "<group>"; };
+		2D36310112087285EF46987E /* SignInView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		3B3224AB73E2EDC3D45F0954 /* AlphaXPlayerTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlphaXPlayerTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57B495896516BE6675D0B4F5 /* DeviceActivationKey.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeviceActivationKey.swift; sourceTree = "<group>"; };
+		8B2A99D68DA6F51FB937DC8E /* TrialBannerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrialBannerView.swift; sourceTree = "<group>"; };
+		8E931FF4A5486D502CEA9B1F /* ActivationGate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ActivationGate.swift; sourceTree = "<group>"; };
+		9C5BCF27F482B76AAF26A395 /* Products.storekit */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		B7743E369AD1AC30E53FBCF0 /* PanelFeatures.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PanelFeatures.swift; sourceTree = "<group>"; };
+		D5CC0B12D9C6997B6FBB836F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		EAB924AE3478EC647FD66606 /* DeviceMAC.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeviceMAC.swift; sourceTree = "<group>"; };
+		EC76A1C2064C997A7C5E13FC /* PaywallView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		EF534C008C19914977AEC57F /* AlphaXPanelClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlphaXPanelClient.swift; sourceTree = "<group>"; };
+		F001000000000000000000 /* AlphaXPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlphaXPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F001000000000000000001 /* AlphaXApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXApp.swift; sourceTree = "<group>"; };
+		F001000000000000000002 /* AlphaXColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXColors.swift; sourceTree = "<group>"; };
+		F001000000000000000003 /* AlphaXTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXTypography.swift; sourceTree = "<group>"; };
+		F001000000000000000004 /* AlphaXSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXSpacing.swift; sourceTree = "<group>"; };
+		F001000000000000000005 /* MediaServerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaServerModels.swift; sourceTree = "<group>"; };
+		F001000000000000000006 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		F001000000000000000007 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		F001000000000000000008 /* StreamPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamPlayer.swift; sourceTree = "<group>"; };
+		F001000000000000000009 /* AlphaXButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXButton.swift; sourceTree = "<group>"; };
+		F00100000000000000000A /* AlphaXTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXTextField.swift; sourceTree = "<group>"; };
+		F00100000000000000000B /* AlphaXCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXCard.swift; sourceTree = "<group>"; };
+		F00100000000000000000D /* CategorySidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySidebar.swift; sourceTree = "<group>"; };
+		F00100000000000000000E /* PosterCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosterCard.swift; sourceTree = "<group>"; };
+		F00100000000000000000F /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		F001000000000000000010 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		F001000000000000000011 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F001000000000000000012 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		F001000000000000000013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F001000000000000000014 /* LiveTVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTVView.swift; sourceTree = "<group>"; };
+		F001000000000000000015 /* ChannelListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelListView.swift; sourceTree = "<group>"; };
+		F001000000000000000016 /* LiveTVViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTVViewModel.swift; sourceTree = "<group>"; };
+		F001000000000000000017 /* MoviesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesView.swift; sourceTree = "<group>"; };
+		F001000000000000000018 /* MoviesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesViewModel.swift; sourceTree = "<group>"; };
+		F001000000000000000019 /* SeriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesView.swift; sourceTree = "<group>"; };
+		F00100000000000000001A /* SeriesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesViewModel.swift; sourceTree = "<group>"; };
+		F00100000000000000001B /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		F00100000000000000001C /* DetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewModel.swift; sourceTree = "<group>"; };
+		F00100000000000000001D /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		F00100000000000000001E /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		F00100000000000000001F /* PlayerSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSettingsSheet.swift; sourceTree = "<group>"; };
+		F0010000000000000000AI /* AlphaXAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXAsyncImage.swift; sourceTree = "<group>"; };
+		F0010000000000000000AL /* AdaptiveLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveLayout.swift; sourceTree = "<group>"; };
+		F0010000000000000000AP /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		F0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerViewControllerRepresentable.swift; sourceTree = "<group>"; };
+		F0010000000000000000CA /* AlphaXCatalogAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXCatalogAPI.swift; sourceTree = "<group>"; };
+		F0010000000000000000CW /* ContinueWatchingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinueWatchingView.swift; sourceTree = "<group>"; };
+		F0010000000000000000FM /* FocusModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusModifiers.swift; sourceTree = "<group>"; };
+		F0010000000000000000FV /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		F0010000000000000000NE /* NewEpisodesTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewEpisodesTracker.swift; sourceTree = "<group>"; };
+		F0010000000000000000NM /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		F0010000000000000000ON /* AlphaXApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaXApiClient.swift; sourceTree = "<group>"; };
+		F0010000000000000000PC /* ParentalControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalControlView.swift; sourceTree = "<group>"; };
+		F0010000000000000000PD /* declaracao_alphax_pexels.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = declaracao_alphax_pexels.pdf; sourceTree = "<group>"; };
+		F0010000000000000000PL /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F0010000000000000000PV /* ParentalControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalControl.swift; sourceTree = "<group>"; };
+		F0010000000000000000PX /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F0010000000000000000R1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F0010000000000000000RE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F0010000000000000000RP /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		F0010000000000000000RS /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F0010000000000000000SM /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		F0010000000000000000SV /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		F001000000000000000AR0 /* ActivationRequiredView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivationRequiredView.swift; sourceTree = "<group>"; };
+		F001000000000000000MR1 /* MKVToMP4Remuxer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MKVToMP4Remuxer.swift; sourceTree = "<group>"; };
+		F001000000000000000MR2 /* MKVRemuxProxyLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MKVRemuxProxyLoader.swift; sourceTree = "<group>"; };
+		F001000000000000000PC0 /* PlaybackCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackCoordinator.swift; sourceTree = "<group>"; };
+		F001000000000000000TM0 /* TrialManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrialManager.swift; sourceTree = "<group>"; };
+		F00100000000000000TS01 /* StreamPlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamPlayerTests.swift; sourceTree = "<group>"; };
+		F00100000000000000TS02 /* APIClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClientTests.swift; sourceTree = "<group>"; };
+		F00100000000000000TS03 /* ParentalControlTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalControlTests.swift; sourceTree = "<group>"; };
+		F00100000000000000TST0 /* AlphaXPlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlphaXPlayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00100000000000000TXCT /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9FE2B3B99B4EC5F7AC852207 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				837C5688B7308818BEF8AC4E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P0010000000000000000FR /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09E7C7C42F7EE6EB001A15AF /* MobileVLCKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00100000000000000TFR /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00100000000000000T04 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09555D252F61C272007C4EFB /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000TXCT /* XCTest.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		1135E0D0716BDE4724D37CF8 /* Activation */ = {
+			isa = PBXGroup;
+			children = (
+				EAB924AE3478EC647FD66606 /* DeviceMAC.swift */,
+				B7743E369AD1AC30E53FBCF0 /* PanelFeatures.swift */,
+				0421EF6CADD965CAFD67BD50 /* ActivationStore.swift */,
+				8E931FF4A5486D502CEA9B1F /* ActivationGate.swift */,
+				57B495896516BE6675D0B4F5 /* DeviceActivationKey.swift */,
+			);
+			name = Activation;
+			path = Activation;
+			sourceTree = "<group>";
+		};
+		4DC822C3C2D4E03160EFD126 /* StoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				2B295E00D2685EBE54B7FBB4 /* IAPManager.swift */,
+			);
+			name = StoreKit;
+			path = StoreKit;
+			sourceTree = "<group>";
+		};
+		61DC62184D2851178C027290 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				EC76A1C2064C997A7C5E13FC /* PaywallView.swift */,
+				2D36310112087285EF46987E /* SignInView.swift */,
+				8B2A99D68DA6F51FB937DC8E /* TrialBannerView.swift */,
+			);
+			name = Paywall;
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		6CDCA6FA496818DF3EBF55D6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BAAC2BA30814F76251EDED1A /* tvOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BAAC2BA30814F76251EDED1A /* tvOS */ = {
+			isa = PBXGroup;
+			children = (
+				D5CC0B12D9C6997B6FBB836F /* Foundation.framework */,
+			);
+			name = tvOS;
+			sourceTree = "<group>";
+		};
+		G001000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				G001000000000000000001 /* App */,
+				G001000000000000000002 /* Core */,
+				G001000000000000000003 /* DesignSystem */,
+				G001000000000000000004 /* Components */,
+				G001000000000000000005 /* Features */,
+				G001000000000000000006 /* Localization */,
+				G001000000000000000007 /* Resources */,
+				G00100000000000000TST /* AlphaXPlayerTests */,
+				P0010000000000000000PR /* Products */,
+				09555D252F61C272007C4EFB /* Recovered References */,
+				6CDCA6FA496818DF3EBF55D6 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		G001000000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000001 /* AlphaXApp.swift */,
+				F001000000000000000PC0 /* PlaybackCoordinator.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G001000000000000000002 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000LG1 /* Logging */,
+				G00100000000000000N1 /* Network */,
+				G00100000000000000S1 /* Storage */,
+				G00100000000000000P1 /* Player */,
+				1135E0D0716BDE4724D37CF8 /* Activation */,
+				4DC822C3C2D4E03160EFD126 /* StoreKit */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		G001000000000000000003 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000002 /* AlphaXColors.swift */,
+				F001000000000000000003 /* AlphaXTypography.swift */,
+				F001000000000000000004 /* AlphaXSpacing.swift */,
+				F0010000000000000000AL /* AdaptiveLayout.swift */,
+				F0010000000000000000FM /* FocusModifiers.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		G001000000000000000004 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000009 /* AlphaXButton.swift */,
+				F00100000000000000000A /* AlphaXTextField.swift */,
+				F00100000000000000000B /* AlphaXCard.swift */,
+				F00100000000000000000D /* CategorySidebar.swift */,
+				F00100000000000000000E /* PosterCard.swift */,
+				F0010000000000000000AI /* AlphaXAsyncImage.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G001000000000000000005 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000AC1 /* Activation */,
+				G00100000000000000A1 /* Auth */,
+				G00100000000000000H1 /* Home */,
+				G00100000000000000L1 /* LiveTV */,
+				G00100000000000000M1 /* Movies */,
+				G00100000000000000S2 /* Series */,
+				G00100000000000000A2 /* Account */,
+				G00100000000000000S3 /* Settings */,
+				G00100000000000000D1 /* Details */,
+				G00100000000000000F1 /* Favorites */,
+				G00100000000000000C1 /* ContinueWatching */,
+				G00100000000000000S4 /* Search */,
+				G00100000000000000P2 /* Player */,
+				61DC62184D2851178C027290 /* Paywall */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		G001000000000000000006 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000R5 /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		G001000000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000R1 /* Assets.xcassets */,
+				F0010000000000000000PL /* Info.plist */,
+				F0010000000000000000PX /* PrivacyInfo.xcprivacy */,
+				F0010000000000000000PD /* declaracao_alphax_pexels.pdf */,
+				02594CB897FF011F317D44A9 /* Info-tvOS.plist */,
+				9C5BCF27F482B76AAF26A395 /* Products.storekit */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G00100000000000000A1 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				09E7C7C92F7EF6A2001A15AF /* DisclaimerView.swift */,
+				09E7C7CF2F7EF6A3001A15AF /* DemoDisclaimerView.swift */,
+				F00100000000000000000F /* LoginView.swift */,
+				F001000000000000000010 /* AuthViewModel.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		G00100000000000000A2 /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000012 /* AccountView.swift */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		G00100000000000000AC1 /* Activation */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000AR0 /* ActivationRequiredView.swift */,
+			);
+			path = Activation;
+			sourceTree = "<group>";
+		};
+		G00100000000000000C1 /* ContinueWatching */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000CW /* ContinueWatchingView.swift */,
+			);
+			path = ContinueWatching;
+			sourceTree = "<group>";
+		};
+		G00100000000000000D1 /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000001B /* DetailView.swift */,
+				F00100000000000000001C /* DetailViewModel.swift */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		G00100000000000000F1 /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000FV /* FavoritesView.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		G00100000000000000H1 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000011 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		G00100000000000000L1 /* LiveTV */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000014 /* LiveTVView.swift */,
+				F001000000000000000015 /* ChannelListView.swift */,
+				F001000000000000000016 /* LiveTVViewModel.swift */,
+			);
+			path = LiveTV;
+			sourceTree = "<group>";
+		};
+		G00100000000000000LG1 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000AP /* AppLogger.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		G00100000000000000M1 /* Movies */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000017 /* MoviesView.swift */,
+				F001000000000000000018 /* MoviesViewModel.swift */,
+			);
+			path = Movies;
+			sourceTree = "<group>";
+		};
+		G00100000000000000N1 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000005 /* MediaServerModels.swift */,
+				F001000000000000000006 /* APIClient.swift */,
+				F0010000000000000000ON /* AlphaXApiClient.swift */,
+				F0010000000000000000CA /* AlphaXCatalogAPI.swift */,
+				F0010000000000000000NM /* NetworkMonitor.swift */,
+				EF534C008C19914977AEC57F /* AlphaXPanelClient.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		G00100000000000000P1 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000008 /* StreamPlayer.swift */,
+				F001000000000000000MR1 /* MKVToMP4Remuxer.swift */,
+				F001000000000000000MR2 /* MKVRemuxProxyLoader.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		G00100000000000000P2 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				099782FB2F7F655400AA65A6 /* AirPlayRoutePickerView.swift */,
+				09E7C7C52F7EEE2E001A15AF /* VLCPlayerView.swift */,
+				F00100000000000000001D /* VideoPlayerView.swift */,
+				F00100000000000000001E /* PlayerViewModel.swift */,
+				F00100000000000000001F /* PlayerSettingsSheet.swift */,
+				F0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		G00100000000000000S1 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000007 /* KeychainHelper.swift */,
+				F0010000000000000000NE /* NewEpisodesTracker.swift */,
+				F0010000000000000000PV /* ParentalControl.swift */,
+				F001000000000000000TM0 /* TrialManager.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		G00100000000000000S2 /* Series */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000019 /* SeriesView.swift */,
+				F00100000000000000001A /* SeriesViewModel.swift */,
+			);
+			path = Series;
+			sourceTree = "<group>";
+		};
+		G00100000000000000S3 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000013 /* SettingsView.swift */,
+				F0010000000000000000PC /* ParentalControlView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		G00100000000000000S4 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000SV /* SearchView.swift */,
+				F0010000000000000000SM /* SearchViewModel.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		G00100000000000000TST /* AlphaXPlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000TS01 /* StreamPlayerTests.swift */,
+				F00100000000000000TS02 /* APIClientTests.swift */,
+				F00100000000000000TS03 /* ParentalControlTests.swift */,
+			);
+			path = AlphaXPlayerTests;
+			sourceTree = "<group>";
+		};
+		P0010000000000000000PR /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F001000000000000000000 /* AlphaXPlayer.app */,
+				F00100000000000000TST0 /* AlphaXPlayerTests.xctest */,
+				3B3224AB73E2EDC3D45F0954 /* AlphaXPlayerTV.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D78E53406AD3E45A4474BA09 /* AlphaXPlayerTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 68ACFA7FEE74EF5158296DA1 /* Build configuration list for PBXNativeTarget "AlphaXPlayerTV" */;
+			buildPhases = (
+				5C24DE126BFA8459D3C4E9BE /* Sources */,
+				9FE2B3B99B4EC5F7AC852207 /* Frameworks */,
+				3B863D7FAD5B05561D88FA0C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlphaXPlayerTV;
+			productName = AlphaXPlayerTV;
+			productReference = 3B3224AB73E2EDC3D45F0954 /* AlphaXPlayerTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T001000000000000000000 /* AlphaXPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0010000000000000000L1 /* Build configuration list for PBXNativeTarget "AlphaXPlayer" */;
+			buildPhases = (
+				P0010000000000000000SO /* Sources */,
+				P0010000000000000000FR /* Frameworks */,
+				P0010000000000000000RE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlphaXPlayer;
+			productName = AlphaXPlayer;
+			productReference = F001000000000000000000 /* AlphaXPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00100000000000000TST /* AlphaXPlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00100000000000000TL1 /* Build configuration list for PBXNativeTarget "AlphaXPlayerTests" */;
+			buildPhases = (
+				P00100000000000000TSO /* Sources */,
+				P00100000000000000TFR /* Frameworks */,
+				P00100000000000000TRE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D00100000000000000T01 /* PBXTargetDependency */,
+			);
+			name = AlphaXPlayerTests;
+			productName = AlphaXPlayerTests;
+			productReference = F00100000000000000TST0 /* AlphaXPlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P0010000000000000000PJ /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2630;
+			};
+			buildConfigurationList = C0010000000000000000L2 /* Build configuration list for PBXProject "AlphaXPlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"pt-BR",
+				es,
+				Base,
+			);
+			mainGroup = G001000000000000000000;
+			packageReferences = (
+				09E7C7C22F7EE6EB001A15AF /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM" */,
+			);
+			productRefGroup = P0010000000000000000PR /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T001000000000000000000 /* AlphaXPlayer */,
+				T00100000000000000TST /* AlphaXPlayerTests */,
+				D78E53406AD3E45A4474BA09 /* AlphaXPlayerTV */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B863D7FAD5B05561D88FA0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC7168829E5209BA1066F212 /* Assets.xcassets in Resources */,
+				B3CC69229C758EAD062C0106 /* Localizable.strings in Resources */,
+				EBC7D2BEABB71A0FADD162B1 /* PrivacyInfo.xcprivacy in Resources */,
+				EBCPD2BEABB71A0FADD162B1 /* declaracao_alphax_pexels.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P0010000000000000000RE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0010000000000000000R1 /* Assets.xcassets in Resources */,
+				B0010000000000000000R5 /* Localizable.strings in Resources */,
+				B0010000000000000000PX /* PrivacyInfo.xcprivacy in Resources */,
+				B0010000000000000000PD /* declaracao_alphax_pexels.pdf in Resources */,
+				45F87DECDBE866352C159A0A /* Products.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00100000000000000TRE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5C24DE126BFA8459D3C4E9BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E0EAFA688CFC3639D114BDA /* AlphaXApp.swift in Sources */,
+				8E0EAFA688CFC363PC0IOS01 /* PlaybackCoordinator.swift in Sources */,
+				8E0EAFA688CFC363TM0IOS01 /* TrialManager.swift in Sources */,
+				8E0EAFA688CFC363AR0IOS01 /* ActivationRequiredView.swift in Sources */,
+				375016CACE1B49B9532D8731 /* AlphaXColors.swift in Sources */,
+				EC4DF21BEA47F9A8E75E258A /* AlphaXTypography.swift in Sources */,
+				687D9E3B8B6FB76D6D8ECA07 /* AlphaXSpacing.swift in Sources */,
+				81868C0307B6EDF170816F0A /* AdaptiveLayout.swift in Sources */,
+				9446D2CE966071FF1B9C8094 /* FocusModifiers.swift in Sources */,
+				90DF520B11093D3F806E35EB /* MediaServerModels.swift in Sources */,
+				9B17346A1B371226003DED4E /* APIClient.swift in Sources */,
+				E257373F4E83C91E7C6C34BF /* AlphaXApiClient.swift in Sources */,
+				DF8488E54F9C70FE6D8F16FF /* AlphaXCatalogAPI.swift in Sources */,
+				260C8E73622B38EA17D1F5D2 /* NetworkMonitor.swift in Sources */,
+				19DBE8A9BA066D74984523A9 /* AppLogger.swift in Sources */,
+				519B7D88CC7A88CF4488A0EB /* KeychainHelper.swift in Sources */,
+				48C12D5A7C9E616C26A3D554 /* StreamPlayer.swift in Sources */,
+				48C12D5A7C9E616C26A3D555 /* MKVToMP4Remuxer.swift in Sources */,
+				099782FC2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */,
+				48C12D5A7C9E616C26A3D556 /* MKVRemuxProxyLoader.swift in Sources */,
+				37135E5BF03163322A8AEBE1 /* AlphaXButton.swift in Sources */,
+				09E7C7CA2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */,
+				09E7C7D02F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */,
+				D0060ABB24CA39B002D3209C /* AlphaXTextField.swift in Sources */,
+				2350646BBCBA1F0CEAEDABEE /* AlphaXCard.swift in Sources */,
+				F0D967EA2976814DF899BDF1 /* CategorySidebar.swift in Sources */,
+				8E084469623CD45F908A52D7 /* PosterCard.swift in Sources */,
+				59CF85E7F35D1876B310E1B6 /* AlphaXAsyncImage.swift in Sources */,
+				35E6A849610F45BA9DC55B77 /* LoginView.swift in Sources */,
+				CCEC8653F3AE951BFD0BCCCE /* AuthViewModel.swift in Sources */,
+				D51A42A59A71F52EEE388A17 /* HomeView.swift in Sources */,
+				EFFB68C44FA11EBB90601C7D /* AccountView.swift in Sources */,
+				23D823DC2C25DF2D2D55BFE9 /* SettingsView.swift in Sources */,
+				FF159D216E4DA3711A89B495 /* LiveTVView.swift in Sources */,
+				B69EA737D134D54086F9FB18 /* ChannelListView.swift in Sources */,
+				A21F0118870B6DB1E6236358 /* LiveTVViewModel.swift in Sources */,
+				164A0DB6E1034E829D0E402B /* MoviesView.swift in Sources */,
+				7B99F470669CA90321E572BE /* MoviesViewModel.swift in Sources */,
+				C420DEF4E048BF9C80103C85 /* SeriesView.swift in Sources */,
+				3E887C3B924E7569B24D859D /* SeriesViewModel.swift in Sources */,
+				48F528C5F31424441B1012FE /* DetailView.swift in Sources */,
+				3AC9A36E1C09660A193934BF /* DetailViewModel.swift in Sources */,
+				3FE8CDFA8429FB12C6C6FFC7 /* FavoritesView.swift in Sources */,
+				4B79ACA4DAE24BC5A2B99107 /* ContinueWatchingView.swift in Sources */,
+				BE2BC233BB9C744038C617AD /* SearchView.swift in Sources */,
+				02835B2BE62EE73072D6A0CD /* SearchViewModel.swift in Sources */,
+				CF3A3978D13C9265D71906EA /* ParentalControlView.swift in Sources */,
+				7447B388D5A4A2AB74930EED /* ParentalControl.swift in Sources */,
+				7447B388D5A4A2AB7493NETR /* NewEpisodesTracker.swift in Sources */,
+				09E7C7C72F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */,
+				82A898ACEF69A999E650C85B /* VideoPlayerView.swift in Sources */,
+				CBA27F35300B19F5AA856E52 /* PlayerViewModel.swift in Sources */,
+				A4D13E2C0B7E4FD4A9C1D001 /* PlayerSettingsSheet.swift in Sources */,
+				DE07C5179D75698E760CEF1E /* AVPlayerViewControllerRepresentable.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P0010000000000000000SO /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B001000000000000000001 /* AlphaXApp.swift in Sources */,
+				B001000000000000000PC0 /* PlaybackCoordinator.swift in Sources */,
+				B001000000000000000TM0 /* TrialManager.swift in Sources */,
+				B001000000000000000AR0 /* ActivationRequiredView.swift in Sources */,
+				B001000000000000000002 /* AlphaXColors.swift in Sources */,
+				B001000000000000000003 /* AlphaXTypography.swift in Sources */,
+				B001000000000000000004 /* AlphaXSpacing.swift in Sources */,
+				B0010000000000000000AL /* AdaptiveLayout.swift in Sources */,
+				B0010000000000000000FM /* FocusModifiers.swift in Sources */,
+				B001000000000000000005 /* MediaServerModels.swift in Sources */,
+				B001000000000000000006 /* APIClient.swift in Sources */,
+				B0010000000000000000ON /* AlphaXApiClient.swift in Sources */,
+				B0010000000000000000CA /* AlphaXCatalogAPI.swift in Sources */,
+				B0010000000000000000NM /* NetworkMonitor.swift in Sources */,
+				B0010000000000000000AP /* AppLogger.swift in Sources */,
+				B001000000000000000007 /* KeychainHelper.swift in Sources */,
+				B001000000000000000008 /* StreamPlayer.swift in Sources */,
+				B001000000000000000MR1 /* MKVToMP4Remuxer.swift in Sources */,
+				099782FE2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */,
+				B001000000000000000MR2 /* MKVRemuxProxyLoader.swift in Sources */,
+				B001000000000000000009 /* AlphaXButton.swift in Sources */,
+				09E7C7CB2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */,
+				09E7C7D12F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */,
+				B00100000000000000000A /* AlphaXTextField.swift in Sources */,
+				B00100000000000000000B /* AlphaXCard.swift in Sources */,
+				B00100000000000000000D /* CategorySidebar.swift in Sources */,
+				B00100000000000000000E /* PosterCard.swift in Sources */,
+				B0010000000000000000AI /* AlphaXAsyncImage.swift in Sources */,
+				B00100000000000000000F /* LoginView.swift in Sources */,
+				B001000000000000000010 /* AuthViewModel.swift in Sources */,
+				B001000000000000000011 /* HomeView.swift in Sources */,
+				B001000000000000000012 /* AccountView.swift in Sources */,
+				B001000000000000000013 /* SettingsView.swift in Sources */,
+				B001000000000000000014 /* LiveTVView.swift in Sources */,
+				B001000000000000000015 /* ChannelListView.swift in Sources */,
+				B001000000000000000016 /* LiveTVViewModel.swift in Sources */,
+				B001000000000000000017 /* MoviesView.swift in Sources */,
+				B001000000000000000018 /* MoviesViewModel.swift in Sources */,
+				B001000000000000000019 /* SeriesView.swift in Sources */,
+				B00100000000000000001A /* SeriesViewModel.swift in Sources */,
+				B00100000000000000001B /* DetailView.swift in Sources */,
+				B00100000000000000001C /* DetailViewModel.swift in Sources */,
+				B0010000000000000000FV /* FavoritesView.swift in Sources */,
+				B0010000000000000000CW /* ContinueWatchingView.swift in Sources */,
+				B0010000000000000000SV /* SearchView.swift in Sources */,
+				B0010000000000000000SM /* SearchViewModel.swift in Sources */,
+				B0010000000000000000PC /* ParentalControlView.swift in Sources */,
+				B0010000000000000000PV /* ParentalControl.swift in Sources */,
+				B0010000000000000000NE /* NewEpisodesTracker.swift in Sources */,
+				09E7C7C62F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */,
+				B00100000000000000001D /* VideoPlayerView.swift in Sources */,
+				B00100000000000000001E /* PlayerViewModel.swift in Sources */,
+				B00100000000000000001F /* PlayerSettingsSheet.swift in Sources */,
+				B0010000000000000000AV /* AVPlayerViewControllerRepresentable.swift in Sources */,
+				A4863CFF85E0C04681A526DB /* DeviceMAC.swift in Sources */,
+				030264FCD172E5B630C801F0 /* PanelFeatures.swift in Sources */,
+				26815680251D27A84C341181 /* ActivationStore.swift in Sources */,
+				17558A139FC0D2796A7E8B8C /* ActivationGate.swift in Sources */,
+				E77DC8CBEB622F899BAC6C6B /* IAPManager.swift in Sources */,
+				27FF5AD1A97EDE3F33EE6E70 /* AlphaXPanelClient.swift in Sources */,
+				A9393172D734257E493B901E /* PaywallView.swift in Sources */,
+				884BA135D7326272A2C49CD1 /* SignInView.swift in Sources */,
+				07B7A850BF083526673B2A1C /* TrialBannerView.swift in Sources */,
+				7AC87D68E9EC5B5EF10B7AC8 /* DeviceActivationKey.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00100000000000000TSO /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00100000000000000T01 /* StreamPlayerTests.swift in Sources */,
+				B00100000000000000T02 /* APIClientTests.swift in Sources */,
+				B00100000000000000T03 /* ParentalControlTests.swift in Sources */,
+				09E7C7CC2F7EF6A2001A15AF /* DisclaimerView.swift in Sources */,
+				09E7C7D22F7EF6A3001A15AF /* DemoDisclaimerView.swift in Sources */,
+				09E7C7C82F7EEE2E001A15AF /* VLCPlayerView.swift in Sources */,
+				099782FD2F7F655400AA65A6 /* AirPlayRoutePickerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00100000000000000T01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T001000000000000000000 /* AlphaXPlayer */;
+			targetProxy = I00100000000000000T01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F0010000000000000000R5 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F0010000000000000000RE /* en */,
+				F0010000000000000000RP /* pt-BR */,
+				F0010000000000000000RS /* es */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0A3D940AA8729CFBEE96900C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconTV;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = N2M755PU44;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Resources/Info-tvOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.0;
+			};
+			name = Debug;
+		};
+		C00100000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C00100000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C00100000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = N2M755PU44;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C00100000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = N2M755PU44;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C00100000000000000T03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.playerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlphaXPlayer.app/AlphaXPlayer";
+			};
+			name = Debug;
+		};
+		C00100000000000000T04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.playerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlphaXPlayer.app/AlphaXPlayer";
+			};
+			name = Release;
+		};
+		C0BA543EAFC288C9C12171E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconTV;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = N2M755PU44;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Resources/Info-tvOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.alphax.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		68ACFA7FEE74EF5158296DA1 /* Build configuration list for PBXNativeTarget "AlphaXPlayerTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0BA543EAFC288C9C12171E5 /* Release */,
+				0A3D940AA8729CFBEE96900C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0010000000000000000L1 /* Build configuration list for PBXNativeTarget "AlphaXPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00100000000000000003 /* Debug */,
+				C00100000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0010000000000000000L2 /* Build configuration list for PBXProject "AlphaXPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00100000000000000001 /* Debug */,
+				C00100000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00100000000000000TL1 /* Build configuration list for PBXNativeTarget "AlphaXPlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00100000000000000T03 /* Debug */,
+				C00100000000000000T04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		09E7C7C22F7EE6EB001A15AF /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MobileVLCKit-SPM/MobileVLCKit-SPM.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.7.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		09E7C7C32F7EE6EB001A15AF /* MobileVLCKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09E7C7C22F7EE6EB001A15AF /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM" */;
+			productName = MobileVLCKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = P0010000000000000000PJ /* Project object */;
+}

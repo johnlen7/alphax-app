@@ -1,0 +1,2047 @@
+[2025-01-29 01:21:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 01:21:07] Tamanho do vídeo: 2986051
+[2025-01-29 01:26:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 01:26:11] Tamanho do vídeo: 2986051
+[2025-01-29 01:26:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 01:26:18] Tamanho do vídeo: 2986051
+[2025-01-29 02:26:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 02:26:58] Tamanho do vídeo: 2986051
+[2025-01-29 02:31:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 02:31:59] Tipo MIME: video/mp4
+[2025-01-29 02:32:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 02:32:48] Tamanho do vídeo: 2986051
+[2025-01-29 02:51:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 02:51:54] Tipo MIME: video/mp4
+[2025-01-29 02:52:56] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 02:52:56] Tamanho do vídeo: 2986051
+[2025-01-29 09:04:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 09:05:00] Tipo MIME: video/mp4
+[2025-01-29 09:05:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 09:05:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 09:05:26] Tipo MIME: video/mp4
+[2025-01-29 09:05:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 09:05:28] Tipo MIME: video/mp4
+[2025-01-29 12:38:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:38:38] Tipo MIME: video/mp4
+[2025-01-29 12:39:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:39:14] Tipo MIME: video/mp4
+[2025-01-29 12:39:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:39:17] Tipo MIME: video/mp4
+[2025-01-29 12:40:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:40:03] Tipo MIME: video/mp4
+[2025-01-29 12:40:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:40:06] Tipo MIME: video/mp4
+[2025-01-29 12:45:41] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:45:43] Tipo MIME: video/mp4
+[2025-01-29 12:45:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:45:45] Tipo MIME: video/mp4
+[2025-01-29 12:52:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:53:00] Tipo MIME: video/mp4
+[2025-01-29 12:53:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:53:03] Tipo MIME: video/mp4
+[2025-01-29 12:57:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:57:42] Tipo MIME: video/mp4
+[2025-01-29 12:57:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 12:57:44] Tipo MIME: video/mp4
+[2025-01-29 13:20:46] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 13:20:48] Tipo MIME: video/mp4
+[2025-01-29 13:20:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 13:20:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 13:20:50] Tipo MIME: video/mp4
+[2025-01-29 13:20:53] Tipo MIME: video/mp4
+[2025-01-29 13:20:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 13:20:57] Tipo MIME: video/mp4
+[2025-01-29 13:20:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 13:21:00] Tipo MIME: video/mp4
+[2025-01-29 14:34:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 15:18:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 15:18:30] Tipo MIME: video/mp4
+[2025-01-29 15:39:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 15:39:57] Tipo MIME: video/mp4
+[2025-01-29 15:58:44] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 15:58:47] Tipo MIME: video/mp4
+[2025-01-29 15:58:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 15:58:49] Tipo MIME: video/mp4
+[2025-01-29 16:11:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 16:11:13] Tipo MIME: video/mp4
+[2025-01-29 17:10:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:10:10] Tipo MIME: video/mp4
+[2025-01-29 17:14:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:14:47] Tamanho do vídeo: 2986051
+[2025-01-29 17:24:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:24:27] Tamanho do vídeo: 2986051
+[2025-01-29 17:39:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:39:01] Tamanho do vídeo: 2986051
+[2025-01-29 17:39:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:39:07] Tipo MIME: video/mp4
+[2025-01-29 17:43:19] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:43:21] Tipo MIME: video/mp4
+[2025-01-29 17:43:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:43:35] Tipo MIME: video/mp4
+[2025-01-29 17:45:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:45:45] Tamanho do vídeo: 2986051
+[2025-01-29 17:46:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 17:46:53] Tamanho do vídeo: 2986051
+[2025-01-29 18:21:41] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:21:43] Tipo MIME: video/mp4
+[2025-01-29 18:23:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:23:09] Tipo MIME: video/mp4
+[2025-01-29 18:23:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:23:53] Tamanho do vídeo: 2986051
+[2025-01-29 18:24:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:24:30] Tamanho do vídeo: 2986051
+[2025-01-29 18:25:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:25:04] Tamanho do vídeo: 2986051
+[2025-01-29 18:31:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:31:03] Tipo MIME: video/mp4
+[2025-01-29 18:32:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:32:25] Tamanho do vídeo: 2986051
+[2025-01-29 18:33:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:33:33] Tamanho do vídeo: 2986051
+[2025-01-29 18:46:31] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:46:33] Tipo MIME: video/mp4
+[2025-01-29 18:47:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:47:56] Tipo MIME: video/mp4
+[2025-01-29 18:48:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:48:37] Tamanho do vídeo: 2986051
+[2025-01-29 18:48:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 18:48:45] Tamanho do vídeo: 2986051
+[2025-01-29 19:16:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:16:52] Tamanho do vídeo: 2986051
+[2025-01-29 19:16:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:16:55] Tipo MIME: video/mp4
+[2025-01-29 19:17:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:17:01] Tamanho do vídeo: 2986051
+[2025-01-29 19:17:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:17:04] Tipo MIME: video/mp4
+[2025-01-29 19:21:10] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:21:12] Tipo MIME: video/mp4
+[2025-01-29 19:36:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:36:14] Tipo MIME: video/mp4
+[2025-01-29 19:47:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:47:01] Tamanho do vídeo: 2986051
+[2025-01-29 19:49:28] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 19:49:28] Tamanho do vídeo: 2986051
+[2025-01-29 20:00:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 20:00:37] Tamanho do vídeo: 2986051
+[2025-01-29 20:20:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 20:20:30] Tipo MIME: video/mp4
+[2025-01-29 20:23:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 20:23:48] Tamanho do vídeo: 2986051
+[2025-01-29 20:31:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 20:31:42] Tamanho do vídeo: 2986051
+[2025-01-29 20:48:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 20:48:21] Tamanho do vídeo: 2986051
+[2025-01-29 21:00:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 21:00:40] Tamanho do vídeo: 2986051
+[2025-01-29 21:03:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 21:03:47] Tipo MIME: video/mp4
+[2025-01-29 22:26:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 22:26:32] Tipo MIME: video/mp4
+[2025-01-29 22:36:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 22:36:32] Tamanho do vídeo: 2986051
+[2025-01-29 23:04:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:04:39] Tamanho do vídeo: 2986051
+[2025-01-29 23:14:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:14:57] Tamanho do vídeo: 2986051
+[2025-01-29 23:22:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:22:29] Tamanho do vídeo: 2986051
+[2025-01-29 23:28:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:28:13] Tamanho do vídeo: 2986051
+[2025-01-29 23:29:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:29:23] Tipo MIME: video/mp4
+[2025-01-29 23:43:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:43:57] Tamanho do vídeo: 2986051
+[2025-01-29 23:47:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:47:16] Tamanho do vídeo: 2986051
+[2025-01-29 23:54:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:54:26] Tamanho do vídeo: 2986051
+[2025-01-29 23:54:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:54:29] Tamanho do vídeo: 2986051
+[2025-01-29 23:57:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-29 23:57:57] Tipo MIME: video/mp4
+[2025-01-30 00:00:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:00:08] Tamanho do vídeo: 2986051
+[2025-01-30 00:26:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:26:29] Tamanho do vídeo: 2986051
+[2025-01-30 00:27:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:27:39] Tamanho do vídeo: 2986051
+[2025-01-30 00:28:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:28:52] Tamanho do vídeo: 2986051
+[2025-01-30 00:32:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:32:44] Tipo MIME: video/mp4
+[2025-01-30 00:33:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:33:11] Tamanho do vídeo: 2986051
+[2025-01-30 00:35:28] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:35:28] Tamanho do vídeo: 2986051
+[2025-01-30 00:44:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 00:44:23] Tipo MIME: video/mp4
+[2025-01-30 01:07:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:07:28] Tipo MIME: video/mp4
+[2025-01-30 01:11:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:11:36] Tamanho do vídeo: 2986051
+[2025-01-30 01:16:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:16:25] Tamanho do vídeo: 2986051
+[2025-01-30 01:17:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:17:31] Tipo MIME: video/mp4
+[2025-01-30 01:25:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:25:49] Tipo MIME: video/mp4
+[2025-01-30 01:30:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:30:03] Tamanho do vídeo: 2986051
+[2025-01-30 01:30:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:30:42] Tamanho do vídeo: 2986051
+[2025-01-30 01:35:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:35:43] Tamanho do vídeo: 2986051
+[2025-01-30 01:54:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 01:54:24] Tamanho do vídeo: 2986051
+[2025-01-30 02:01:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:01:48] Tamanho do vídeo: 2986051
+[2025-01-30 02:03:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:03:08] Tamanho do vídeo: 2986051
+[2025-01-30 02:08:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:08:59] Tamanho do vídeo: 2986051
+[2025-01-30 02:10:35] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:10:37] Tipo MIME: video/mp4
+[2025-01-30 02:13:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:13:06] Tipo MIME: video/mp4
+[2025-01-30 02:15:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:15:02] Tipo MIME: video/mp4
+[2025-01-30 02:22:59] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:22:59] Tamanho do vídeo: 2986051
+[2025-01-30 02:29:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:29:18] Tipo MIME: video/mp4
+[2025-01-30 02:30:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:30:01] Tamanho do vídeo: 2986051
+[2025-01-30 02:35:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:35:06] Tipo MIME: video/mp4
+[2025-01-30 02:53:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:53:06] Tipo MIME: video/mp4
+[2025-01-30 02:55:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 02:55:21] Tamanho do vídeo: 2986051
+[2025-01-30 03:04:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 03:04:54] Tamanho do vídeo: 2986051
+[2025-01-30 03:14:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 03:14:47] Tamanho do vídeo: 2986051
+[2025-01-30 04:23:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 04:23:44] Tipo MIME: video/mp4
+[2025-01-30 04:27:34] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 04:27:34] Tamanho do vídeo: 2986051
+[2025-01-30 08:15:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:15:51] Tamanho do vídeo: 2986051
+[2025-01-30 08:16:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:16:13] Tamanho do vídeo: 2986051
+[2025-01-30 08:17:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:17:01] Tamanho do vídeo: 2986051
+[2025-01-30 08:24:35] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:24:35] Tamanho do vídeo: 2986051
+[2025-01-30 08:29:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:29:37] Tamanho do vídeo: 2986051
+[2025-01-30 08:34:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:34:22] Tamanho do vídeo: 2986051
+[2025-01-30 08:45:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:45:53] Tamanho do vídeo: 2986051
+[2025-01-30 08:56:46] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 08:56:46] Tamanho do vídeo: 2986051
+[2025-01-30 09:06:46] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 09:06:46] Tamanho do vídeo: 2986051
+[2025-01-30 09:28:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 09:28:24] Tamanho do vídeo: 2986051
+[2025-01-30 12:24:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 12:24:44] Tamanho do vídeo: 2986051
+[2025-01-30 12:30:19] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 12:30:20] Tamanho do vídeo: 2986051
+[2025-01-30 14:35:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 14:35:55] Tamanho do vídeo: 2986051
+[2025-01-30 19:51:34] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 19:51:34] Tamanho do vídeo: 2986051
+[2025-01-30 19:54:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 19:54:43] Tamanho do vídeo: 2986051
+[2025-01-30 19:56:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 19:56:04] Tamanho do vídeo: 2986051
+[2025-01-30 21:23:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-30 21:23:12] Tamanho do vídeo: 2986051
+[2025-01-31 00:02:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 00:02:13] Tamanho do vídeo: 2986051
+[2025-01-31 00:11:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 00:11:59] Tipo MIME: video/mp4
+[2025-01-31 00:20:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 00:20:55] Tamanho do vídeo: 2986051
+[2025-01-31 00:21:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 00:21:07] Tamanho do vídeo: 2986051
+[2025-01-31 00:25:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 00:25:21] Tamanho do vídeo: 2986051
+[2025-01-31 01:15:23] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:15:25] Tipo MIME: video/mp4
+[2025-01-31 01:18:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:18:22] Tamanho do vídeo: 2986051
+[2025-01-31 01:19:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:19:33] Tamanho do vídeo: 2986051
+[2025-01-31 01:22:31] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:22:31] Tamanho do vídeo: 2986051
+[2025-01-31 01:23:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:23:54] Tamanho do vídeo: 2986051
+[2025-01-31 01:25:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:25:53] Tamanho do vídeo: 2986051
+[2025-01-31 01:27:15] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:27:15] Tamanho do vídeo: 2986051
+[2025-01-31 01:27:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:27:45] Tamanho do vídeo: 2986051
+[2025-01-31 01:28:41] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:28:41] Tamanho do vídeo: 2986051
+[2025-01-31 01:32:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:32:37] Tamanho do vídeo: 2986051
+[2025-01-31 01:37:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:37:05] Tamanho do vídeo: 2986051
+[2025-01-31 01:43:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:43:45] Tipo MIME: video/mp4
+[2025-01-31 01:52:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:52:07] Tipo MIME: video/mp4
+[2025-01-31 01:54:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:54:27] Tamanho do vídeo: 2986051
+[2025-01-31 01:55:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:55:22] Tamanho do vídeo: 2986051
+[2025-01-31 01:56:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:56:07] Tamanho do vídeo: 2986051
+[2025-01-31 01:58:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 01:58:16] Tipo MIME: video/mp4
+[2025-01-31 02:06:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 02:06:13] Tamanho do vídeo: 2986051
+[2025-01-31 02:29:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 02:29:04] Tipo MIME: video/mp4
+[2025-01-31 02:29:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 02:29:09] Tipo MIME: video/mp4
+[2025-01-31 02:30:09] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 02:30:10] Tipo MIME: video/mp4
+[2025-01-31 02:30:59] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 02:30:59] Tamanho do vídeo: 2986051
+[2025-01-31 09:07:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:07:50] Tamanho do vídeo: 2986051
+[2025-01-31 09:08:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:08:17] Tamanho do vídeo: 2986051
+[2025-01-31 09:09:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:09:12] Tipo MIME: video/mp4
+[2025-01-31 09:10:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:10:21] Tamanho do vídeo: 2986051
+[2025-01-31 09:12:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:12:22] Tamanho do vídeo: 2986051
+[2025-01-31 09:23:35] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:23:35] Tamanho do vídeo: 2986051
+[2025-01-31 09:24:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:24:21] Tamanho do vídeo: 2986051
+[2025-01-31 09:26:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:26:37] Tamanho do vídeo: 2986051
+[2025-01-31 09:31:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:31:51] Tamanho do vídeo: 2986051
+[2025-01-31 09:35:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:35:47] Tamanho do vídeo: 2986051
+[2025-01-31 09:42:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:42:19] Tipo MIME: video/mp4
+[2025-01-31 09:49:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 09:49:42] Tamanho do vídeo: 2986051
+[2025-01-31 13:26:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 13:26:38] Tipo MIME: video/mp4
+[2025-01-31 14:23:59] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 14:24:02] Tipo MIME: video/mp4
+[2025-01-31 15:50:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:07] Tipo MIME: video/mp4
+[2025-01-31 15:50:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:09] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:10] Tipo MIME: video/mp4
+[2025-01-31 15:50:11] Tipo MIME: video/mp4
+[2025-01-31 15:50:13] Tipo MIME: video/mp4
+[2025-01-31 15:50:14] Tipo MIME: video/mp4
+[2025-01-31 15:50:16] Tipo MIME: video/mp4
+[2025-01-31 15:50:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:50:22] Tipo MIME: video/mp4
+[2025-01-31 15:51:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 15:51:54] Tipo MIME: video/mp4
+[2025-01-31 16:52:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:02] Tipo MIME: video/mp4
+[2025-01-31 16:52:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:05] Tipo MIME: video/mp4
+[2025-01-31 16:52:05] Tipo MIME: video/mp4
+[2025-01-31 16:52:05] Tipo MIME: video/mp4
+[2025-01-31 16:52:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:08] Tipo MIME: video/mp4
+[2025-01-31 16:52:08] Tipo MIME: video/mp4
+[2025-01-31 16:52:11] Tipo MIME: video/mp4
+[2025-01-31 16:52:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:12] Tipo MIME: video/mp4
+[2025-01-31 16:52:12] Tipo MIME: video/mp4
+[2025-01-31 16:52:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:17] Tipo MIME: video/mp4
+[2025-01-31 16:52:17] Tipo MIME: video/mp4
+[2025-01-31 16:52:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:17] Tipo MIME: video/mp4
+[2025-01-31 16:52:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:52:21] Tipo MIME: video/mp4
+[2025-01-31 16:52:23] Tipo MIME: video/mp4
+[2025-01-31 16:52:23] Tipo MIME: video/mp4
+[2025-01-31 16:53:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:23] Tipo MIME: video/mp4
+[2025-01-31 16:53:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:26] Tipo MIME: video/mp4
+[2025-01-31 16:53:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:29] Tipo MIME: video/mp4
+[2025-01-31 16:53:32] Tipo MIME: video/mp4
+[2025-01-31 16:53:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:34] Tipo MIME: video/mp4
+[2025-01-31 16:53:35] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:53:37] Tipo MIME: video/mp4
+[2025-01-31 16:55:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 16:55:52] Tipo MIME: video/mp4
+[2025-01-31 17:14:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 17:14:49] Tipo MIME: video/mp4
+[2025-01-31 18:18:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:18:05] Tipo MIME: video/mp4
+[2025-01-31 18:18:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:18:08] Tipo MIME: video/mp4
+[2025-01-31 18:18:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:18:19] Tipo MIME: video/mp4
+[2025-01-31 18:21:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:21:41] Tipo MIME: video/mp4
+[2025-01-31 18:25:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:25:50] Tamanho do vídeo: 2986051
+[2025-01-31 18:40:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:40:31] Tipo MIME: video/mp4
+[2025-01-31 18:43:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 18:43:45] Tipo MIME: video/mp4
+[2025-01-31 22:28:20] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 22:28:26] Tipo MIME: video/mp4
+[2025-01-31 22:30:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 22:30:38] Tamanho do vídeo: 2986051
+[2025-01-31 22:31:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 22:31:05] Tamanho do vídeo: 2986051
+[2025-01-31 23:35:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 23:35:39] Tamanho do vídeo: 2986051
+[2025-01-31 23:58:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-01-31 23:58:12] Tamanho do vídeo: 2986051
+[2025-02-01 00:00:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 00:00:54] Tamanho do vídeo: 2986051
+[2025-02-01 01:19:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 01:19:48] Tamanho do vídeo: 2986051
+[2025-02-01 03:13:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 03:13:07] Tamanho do vídeo: 2986051
+[2025-02-01 03:13:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 03:13:11] Tamanho do vídeo: 2986051
+[2025-02-01 03:38:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 03:38:32] Tamanho do vídeo: 2986051
+[2025-02-01 10:40:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 10:40:00] Tamanho do vídeo: 2986051
+[2025-02-01 12:15:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 12:15:24] Tipo MIME: video/mp4
+[2025-02-01 13:46:09] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 13:46:09] Tamanho do vídeo: 2986051
+[2025-02-01 13:47:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 13:47:07] Tamanho do vídeo: 2986051
+[2025-02-01 13:50:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 13:50:03] Tamanho do vídeo: 2986051
+[2025-02-01 13:53:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 13:53:12] Tamanho do vídeo: 2986051
+[2025-02-01 14:02:20] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-01 14:02:20] Tamanho do vídeo: 2986051
+[2025-02-24 08:01:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-24 08:01:57] Tipo MIME: video/mp4
+[2025-02-24 08:05:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-24 08:05:54] Tamanho do vídeo: 2986051
+[2025-02-24 08:12:59] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-24 08:12:59] Tamanho do vídeo: 2986051
+[2025-02-24 14:05:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-24 14:05:59] Tipo MIME: video/mp4
+[2025-02-25 01:33:09] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 01:33:15] Tipo MIME: video/mp4
+[2025-02-25 02:24:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 02:24:45] Tamanho do vídeo: 2986051
+[2025-02-25 17:32:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 17:32:44] Tipo MIME: video/mp4
+[2025-02-25 22:15:23] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 22:15:25] Tipo MIME: video/mp4
+[2025-02-25 22:15:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 22:15:28] Tipo MIME: video/mp4
+[2025-02-25 22:15:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-25 22:15:57] Tipo MIME: video/mp4
+[2025-02-26 22:46:31] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-26 22:46:37] Tipo MIME: video/mp4
+[2025-02-27 03:19:46] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 03:19:51] Tipo MIME: video/mp4
+[2025-02-27 04:00:15] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 04:00:17] Tipo MIME: video/mp4
+[2025-02-27 04:05:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 04:05:02] Tamanho do vídeo: 2986051
+[2025-02-27 04:22:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 04:22:38] Tamanho do vídeo: 2986051
+[2025-02-27 04:25:28] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 04:25:28] Tamanho do vídeo: 2986051
+[2025-02-27 04:28:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-27 04:28:49] Tamanho do vídeo: 2986051
+[2025-02-28 11:42:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 11:42:30] Tipo MIME: video/mp4
+[2025-02-28 11:42:56] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 11:42:56] Tamanho do vídeo: 2986051
+[2025-02-28 11:43:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 11:43:51] Tamanho do vídeo: 2986051
+[2025-02-28 11:49:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 11:49:22] Tamanho do vídeo: 2986051
+[2025-02-28 11:49:28] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 11:49:28] Tamanho do vídeo: 2986051
+[2025-02-28 14:36:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-02-28 14:36:53] Tipo MIME: video/mp4
+[2025-03-01 21:12:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-01 21:12:12] Tamanho do vídeo: 2986051
+[2025-03-01 21:12:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-01 21:12:18] Tipo MIME: video/mp4
+[2025-03-01 21:18:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-01 21:18:18] Tamanho do vídeo: 2986051
+[2025-03-02 22:28:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:28:27] Tipo MIME: video/mp4
+[2025-03-02 22:29:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:29:17] Tamanho do vídeo: 2986051
+[2025-03-02 22:48:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:48:50] Tipo MIME: video/mp4
+[2025-03-02 22:50:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:50:02] Tamanho do vídeo: 2986051
+[2025-03-02 22:56:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:56:16] Tipo MIME: video/mp4
+[2025-03-02 22:56:44] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:56:44] Tamanho do vídeo: 2986051
+[2025-03-02 22:57:19] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:57:19] Tamanho do vídeo: 2986051
+[2025-03-02 22:58:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:58:29] Tipo MIME: video/mp4
+[2025-03-02 22:58:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 22:58:51] Tamanho do vídeo: 2986051
+[2025-03-02 23:42:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-02 23:42:55] Tamanho do vídeo: 2986051
+[2025-03-03 01:23:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-03 01:23:22] Tipo MIME: video/mp4
+[2025-03-04 00:34:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 00:34:45] Tipo MIME: video/mp4
+[2025-03-04 00:35:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 00:35:45] Tipo MIME: video/mp4
+[2025-03-04 01:44:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 01:44:24] Tipo MIME: video/mp4
+[2025-03-04 01:45:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 01:45:36] Tamanho do vídeo: 2986051
+[2025-03-04 02:02:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:02:38] Tipo MIME: video/mp4
+[2025-03-04 02:39:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:39:44] Tipo MIME: video/mp4
+[2025-03-04 02:40:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:40:07] Tipo MIME: video/mp4
+[2025-03-04 02:41:15] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:41:15] Tamanho do vídeo: 2986051
+[2025-03-04 02:41:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:41:57] Tamanho do vídeo: 2986051
+[2025-03-04 02:42:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:42:14] Tamanho do vídeo: 2986051
+[2025-03-04 02:45:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:50] Tipo MIME: video/mp4
+[2025-03-04 02:45:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:52] Tipo MIME: video/mp4
+[2025-03-04 02:45:53] Tipo MIME: video/mp4
+[2025-03-04 02:45:53] Tipo MIME: video/mp4
+[2025-03-04 02:45:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:55] Tipo MIME: video/mp4
+[2025-03-04 02:45:55] Tipo MIME: video/mp4
+[2025-03-04 02:45:55] Tipo MIME: video/mp4
+[2025-03-04 02:45:55] Tipo MIME: video/mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:45:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:00] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:03] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:04] Tipo MIME: video/mp4
+[2025-03-04 02:46:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:09] Tipo MIME: video/mp4
+[2025-03-04 02:46:10] Tipo MIME: video/mp4
+[2025-03-04 02:46:10] Tipo MIME: video/mp4
+[2025-03-04 02:46:10] Tipo MIME: video/mp4
+[2025-03-04 02:46:10] Tipo MIME: video/mp4
+[2025-03-04 02:46:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:16] Tipo MIME: video/mp4
+[2025-03-04 02:46:16] Tipo MIME: video/mp4
+[2025-03-04 02:46:16] Tipo MIME: video/mp4
+[2025-03-04 02:46:21] Tipo MIME: video/mp4
+[2025-03-04 02:46:21] Tipo MIME: video/mp4
+[2025-03-04 02:46:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:27] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:31] Tipo MIME: video/mp4
+[2025-03-04 02:46:36] Tipo MIME: video/mp4
+[2025-03-04 02:46:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:42] Tipo MIME: video/mp4
+[2025-03-04 02:46:42] Tipo MIME: video/mp4
+[2025-03-04 02:46:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] Tipo MIME: video/mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:50] Tipo MIME: video/mp4
+[2025-03-04 02:46:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:53] Tipo MIME: video/mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:46:58] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:00] Tipo MIME: video/mp4
+[2025-03-04 02:47:01] Tipo MIME: video/mp4
+[2025-03-04 02:47:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:06] Tipo MIME: video/mp4
+[2025-03-04 02:47:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:08] Tipo MIME: video/mp4
+[2025-03-04 02:47:08] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:09] Tipo MIME: video/mp4
+[2025-03-04 02:47:11] Tipo MIME: video/mp4
+[2025-03-04 02:47:12] Tipo MIME: video/mp4
+[2025-03-04 02:47:13] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:14] Tipo MIME: video/mp4
+[2025-03-04 02:47:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:19] Tipo MIME: video/mp4
+[2025-03-04 02:47:19] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:20] Tipo MIME: video/mp4
+[2025-03-04 02:47:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:25] Tipo MIME: video/mp4
+[2025-03-04 02:47:26] Tipo MIME: video/mp4
+[2025-03-04 02:47:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:32] Tipo MIME: video/mp4
+[2025-03-04 02:47:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 02:47:44] Tipo MIME: video/mp4
+[2025-03-04 03:09:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 03:09:50] Tipo MIME: video/mp4
+[2025-03-04 04:11:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 04:11:56] Tipo MIME: video/mp4
+[2025-03-04 04:41:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 04:41:32] Tipo MIME: video/mp4
+[2025-03-04 04:42:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 04:42:16] Tamanho do vídeo: 2986051
+[2025-03-04 04:46:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 04:46:30] Tamanho do vídeo: 2986051
+[2025-03-04 19:23:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 19:23:52] Tipo MIME: video/mp4
+[2025-03-04 19:24:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 19:24:08] Tamanho do vídeo: 2986051
+[2025-03-04 19:24:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-04 19:24:39] Tamanho do vídeo: 2986051
+[2025-03-05 01:01:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:01:42] Tipo MIME: video/mp4
+[2025-03-05 01:02:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:02:35] Tipo MIME: video/mp4
+[2025-03-05 01:03:24] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:03:26] Tipo MIME: video/mp4
+[2025-03-05 01:04:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:04:17] Tamanho do vídeo: 2986051
+[2025-03-05 01:04:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:04:52] Tamanho do vídeo: 2986051
+[2025-03-05 01:04:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:04:52] Tamanho do vídeo: 2986051
+[2025-03-05 01:05:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:05:33] Tamanho do vídeo: 2986051
+[2025-03-05 01:06:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 01:06:57] Tipo MIME: video/mp4
+[2025-03-05 18:42:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-05 18:42:43] Tamanho do vídeo: 2986051
+[2025-03-06 01:40:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 01:40:32] Tipo MIME: video/mp4
+[2025-03-06 01:41:15] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 01:41:15] Tamanho do vídeo: 2986051
+[2025-03-06 02:06:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 02:06:51] Tipo MIME: video/mp4
+[2025-03-06 02:07:34] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 02:07:34] Tamanho do vídeo: 2986051
+[2025-03-06 02:10:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 02:10:05] Tipo MIME: video/mp4
+[2025-03-06 02:17:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 02:17:20] Tipo MIME: video/mp4
+[2025-03-06 11:32:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:33:03] Tipo MIME: video/mp4
+[2025-03-06 11:33:23] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:33:23] Tamanho do vídeo: 2986051
+[2025-03-06 11:34:23] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:34:23] Tamanho do vídeo: 2986051
+[2025-03-06 11:35:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:35:27] Tipo MIME: video/mp4
+[2025-03-06 11:35:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:35:55] Tamanho do vídeo: 2986051
+[2025-03-06 11:37:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:37:03] Tamanho do vídeo: 2986051
+[2025-03-06 11:37:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:37:21] Tamanho do vídeo: 2986051
+[2025-03-06 11:40:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:40:09] Tamanho do vídeo: 2986051
+[2025-03-06 11:51:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:51:14] Tamanho do vídeo: 2986051
+[2025-03-06 11:51:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-06 11:52:00] Tipo MIME: video/mp4
+[2025-03-07 01:46:26] Erro: URL não encontrada no banco de dados.
+[2025-03-07 02:00:15] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 02:00:17] Tipo MIME: video/mp4
+[2025-03-07 02:00:17] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 02:00:20] Tipo MIME: video/mp4
+[2025-03-07 02:01:08] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 02:01:09] Tipo MIME: video/mp4
+[2025-03-07 08:44:50] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:44:56] Tipo MIME: video/mp4
+[2025-03-07 08:45:16] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:45:16] Tamanho do vídeo: 2986051
+[2025-03-07 08:46:04] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:46:04] Tamanho do vídeo: 2986051
+[2025-03-07 08:53:11] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:53:11] Tamanho do vídeo: 2986051
+[2025-03-07 08:56:04] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:56:06] Tipo MIME: video/mp4
+[2025-03-07 08:56:23] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 08:56:23] Tamanho do vídeo: 2986051
+[2025-03-07 12:25:15] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 12:25:21] Tipo MIME: video/mp4
+[2025-03-07 12:26:37] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 12:26:37] Tamanho do vídeo: 2986051
+[2025-03-07 21:56:34] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 21:56:35] Tamanho do vídeo: 2986051
+[2025-03-07 22:02:10] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 22:02:10] Tamanho do vídeo: 2986051
+[2025-03-07 22:03:36] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-07 22:03:36] Tamanho do vídeo: 2986051
+[2025-03-08 00:17:18] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 00:17:23] Tipo MIME: video/mp4
+[2025-03-08 00:44:27] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 00:44:27] Tamanho do vídeo: 2986051
+[2025-03-08 01:09:34] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 01:09:34] Tamanho do vídeo: 2986051
+[2025-03-08 06:51:55] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 06:52:01] Tipo MIME: video/mp4
+[2025-03-08 17:53:49] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 17:53:49] Tamanho do vídeo: 2986051
+[2025-03-08 17:54:41] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 17:54:41] Tamanho do vídeo: 2986051
+[2025-03-08 17:55:45] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 17:55:45] Tamanho do vídeo: 2986051
+[2025-03-08 17:59:19] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 17:59:19] Tamanho do vídeo: 2986051
+[2025-03-08 18:33:13] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 18:33:14] Tamanho do vídeo: 2986051
+[2025-03-08 23:32:50] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 23:32:51] Tamanho do vídeo: 2986051
+[2025-03-08 23:38:06] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 23:38:06] Tamanho do vídeo: 2986051
+[2025-03-08 23:38:58] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-08 23:38:58] Tamanho do vídeo: 2986051
+[2025-03-09 00:35:27] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 00:35:27] Tamanho do vídeo: 2986051
+[2025-03-09 02:02:14] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 02:02:14] Tamanho do vídeo: 2986051
+[2025-03-09 02:03:03] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 02:03:03] Tamanho do vídeo: 2986051
+[2025-03-09 02:03:40] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 02:03:40] Tamanho do vídeo: 2986051
+[2025-03-09 02:18:24] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 02:18:24] Tamanho do vídeo: 2986051
+[2025-03-09 03:23:19] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:23:19] Tamanho do vídeo: 2986051
+[2025-03-09 03:30:16] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:30:16] Tamanho do vídeo: 2986051
+[2025-03-09 03:34:13] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:34:13] Tamanho do vídeo: 2986051
+[2025-03-09 03:38:39] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:38:39] Tamanho do vídeo: 2986051
+[2025-03-09 03:41:48] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:41:48] Tamanho do vídeo: 2986051
+[2025-03-09 03:44:57] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:44:57] Tamanho do vídeo: 2986051
+[2025-03-09 03:45:25] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 03:45:25] Tamanho do vídeo: 2986051
+[2025-03-09 13:10:07] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 13:10:07] Tamanho do vídeo: 2986051
+[2025-03-09 13:40:29] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 13:40:31] Tipo MIME: video/mp4
+[2025-03-09 13:46:41] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 13:46:41] Tamanho do vídeo: 2986051
+[2025-03-09 13:47:16] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-09 13:47:16] Tamanho do vídeo: 2986051
+[2025-03-10 00:11:45] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 00:11:53] Tipo MIME: video/mp4
+[2025-03-10 00:12:13] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 00:12:13] Tamanho do vídeo: 2986051
+[2025-03-10 00:13:17] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 00:13:17] Tamanho do vídeo: 2986051
+[2025-03-10 08:57:18] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 08:57:26] Tipo MIME: video/mp4
+[2025-03-10 08:59:40] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 08:59:40] Tamanho do vídeo: 2986051
+[2025-03-10 22:18:24] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 22:18:24] Tamanho do vídeo: 2986051
+[2025-03-10 22:39:05] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-10 22:39:12] Tipo MIME: video/mp4
+[2025-03-11 01:34:08] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 01:34:08] Tamanho do vídeo: 2986051
+[2025-03-11 01:35:25] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 01:35:25] Tamanho do vídeo: 2986051
+[2025-03-11 09:29:36] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:31:42] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:32:57] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:35:11] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:36:12] URL requisitada: 1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:38:50] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:38:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:39:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:41:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 09:44:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:54:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:54:41] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:54:44] Tipo MIME: video/mp4
+[2025-03-11 12:54:45] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:54:46] Tipo MIME: video/mp4
+[2025-03-11 12:54:49] Tipo MIME: video/mp4
+[2025-03-11 12:55:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:55:27] Tipo MIME: video/mp4
+[2025-03-11 12:55:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:55:30] Tipo MIME: video/mp4
+[2025-03-11 12:55:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:55:34] Tipo MIME: video/mp4
+[2025-03-11 12:56:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 12:56:04] Tipo MIME: video/mp4
+[2025-03-11 13:06:35] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:06:35] Tamanho do vídeo: 2986051
+[2025-03-11 13:08:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:08:42] Tamanho do vídeo: 2986051
+[2025-03-11 13:11:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:11:08] Tipo MIME: video/mp4
+[2025-03-11 13:11:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:11:12] Tamanho do vídeo: 2986051
+[2025-03-11 13:12:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:12:04] Tamanho do vídeo: 2986051
+[2025-03-11 13:12:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:12:41] Tipo MIME: video/mp4
+[2025-03-11 13:12:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:12:44] Tipo MIME: video/mp4
+[2025-03-11 13:14:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:14:35] Tipo MIME: video/mp4
+[2025-03-11 13:21:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:21:12] Tamanho do vídeo: 2986051
+[2025-03-11 13:23:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:23:03] Tamanho do vídeo: 2986051
+[2025-03-11 13:27:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:27:01] Tamanho do vídeo: 2986051
+[2025-03-11 13:29:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:29:27] Tamanho do vídeo: 2986051
+[2025-03-11 13:29:27] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:29:27] Tamanho do vídeo: 2986051
+[2025-03-11 13:31:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:31:12] Tamanho do vídeo: 2986051
+[2025-03-11 13:31:12] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:31:12] Tamanho do vídeo: 2986051
+[2025-03-11 13:37:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 13:37:49] Tamanho do vídeo: 2986051
+[2025-03-11 14:35:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 14:35:43] Tamanho do vídeo: 2986051
+[2025-03-11 14:37:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 14:37:43] Tamanho do vídeo: 2986051
+[2025-03-11 14:46:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 14:46:27] Tipo MIME: video/mp4
+[2025-03-11 14:50:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 14:50:42] Tipo MIME: video/mp4
+[2025-03-11 15:01:05] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 15:01:06] Tamanho do vídeo: 2986051
+[2025-03-11 15:11:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 15:11:33] Tamanho do vídeo: 2986051
+[2025-03-11 15:15:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 15:15:18] Tamanho do vídeo: 2986051
+[2025-03-11 15:54:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 15:54:47] Tamanho do vídeo: 2986051
+[2025-03-11 16:59:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 16:59:10] Tipo MIME: video/mp4
+[2025-03-11 17:03:02] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 17:03:02] Tamanho do vídeo: 2986051
+[2025-03-11 17:05:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 17:05:14] Tamanho do vídeo: 2986051
+[2025-03-11 17:08:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 17:08:30] Tamanho do vídeo: 2986051
+[2025-03-11 18:33:10] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 18:33:15] Tamanho do vídeo: 2986051
+[2025-03-11 18:35:10] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-11 18:35:10] Tamanho do vídeo: 2986051
+[2025-03-30 03:38:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 03:38:49] Tipo MIME: video/mp4
+[2025-03-30 03:44:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 03:44:39] Tipo MIME: video/mp4
+[2025-03-30 03:47:10] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 03:47:10] Tamanho do vídeo: 2986051
+[2025-03-30 03:50:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 03:50:40] Tamanho do vídeo: 2986051
+[2025-03-30 03:56:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 03:56:55] Tamanho do vídeo: 2986051
+[2025-03-30 04:02:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 04:02:00] Tamanho do vídeo: 2986051
+[2025-03-30 04:11:01] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 04:11:01] Tamanho do vídeo: 2986051
+[2025-03-30 04:12:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 04:12:40] Tamanho do vídeo: 2986051
+[2025-03-30 04:18:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 04:18:23] Tamanho do vídeo: 2986051
+[2025-03-30 04:19:58] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 04:19:58] Tamanho do vídeo: 2986051
+[2025-03-30 13:29:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:29:03] Tamanho do vídeo: 2986051
+[2025-03-30 13:32:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:32:48] Tamanho do vídeo: 2986051
+[2025-03-30 13:36:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:36:03] Tamanho do vídeo: 2986051
+[2025-03-30 13:38:56] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:38:56] Tamanho do vídeo: 2986051
+[2025-03-30 13:46:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:46:42] Tamanho do vídeo: 2986051
+[2025-03-30 13:49:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 13:49:08] Tamanho do vídeo: 2986051
+[2025-03-30 14:02:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 14:02:48] Tamanho do vídeo: 2986051
+[2025-03-30 14:34:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 14:34:45] Tipo MIME: video/mp4
+[2025-03-30 14:35:40] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 14:35:40] Tamanho do vídeo: 2986051
+[2025-03-30 14:36:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 14:36:29] Tamanho do vídeo: 2986051
+[2025-03-30 18:09:56] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 18:09:56] Tamanho do vídeo: 2986051
+[2025-03-30 18:14:03] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 18:14:04] Tamanho do vídeo: 2986051
+[2025-03-30 18:14:36] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 18:14:36] Tamanho do vídeo: 2986051
+[2025-03-30 18:48:06] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 18:48:06] Tamanho do vídeo: 2986051
+[2025-03-30 18:54:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 18:54:57] Tamanho do vídeo: 2986051
+[2025-03-30 19:34:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:34:24] Tipo MIME: video/mp4
+[2025-03-30 19:34:57] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:34:57] Tamanho do vídeo: 2986051
+[2025-03-30 19:41:59] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:41:59] Tamanho do vídeo: 2986051
+[2025-03-30 19:55:14] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:55:14] Tamanho do vídeo: 2986051
+[2025-03-30 19:58:20] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:58:20] Tamanho do vídeo: 2986051
+[2025-03-30 19:59:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:59:39] Tamanho do vídeo: 2986051
+[2025-03-30 19:59:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 19:59:51] Tamanho do vídeo: 2986051
+[2025-03-30 20:15:44] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:15:46] Tipo MIME: video/mp4
+[2025-03-30 20:17:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:17:49] Tamanho do vídeo: 2986051
+[2025-03-30 20:21:51] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:21:51] Tamanho do vídeo: 2986051
+[2025-03-30 20:26:07] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:26:07] Tamanho do vídeo: 2986051
+[2025-03-30 20:28:04] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:28:04] Tamanho do vídeo: 2986051
+[2025-03-30 20:31:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:31:00] Tamanho do vídeo: 2986051
+[2025-03-30 20:36:16] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 20:36:17] Tamanho do vídeo: 2986051
+[2025-03-30 22:01:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-30 22:01:11] Tamanho do vídeo: 2986051
+[2025-03-31 01:22:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-31 01:22:18] Tamanho do vídeo: 2986051
+[2025-03-31 16:18:37] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-03-31 16:18:43] Tipo MIME: video/mp4
+[2025-04-01 13:26:53] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:26:58] Tipo MIME: video/mp4
+[2025-04-01 13:28:30] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:28:30] Tamanho do vídeo: 2986051
+[2025-04-01 13:29:28] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:29:28] Tamanho do vídeo: 2986051
+[2025-04-01 13:33:33] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:33:33] Tamanho do vídeo: 2986051
+[2025-04-01 13:34:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:34:18] Tamanho do vídeo: 2986051
+[2025-04-01 13:35:46] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 13:35:46] Tamanho do vídeo: 2986051
+[2025-04-01 22:00:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-01 22:00:48] Tipo MIME: video/mp4
+[2025-04-02 20:53:19] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-02 20:53:25] Tipo MIME: video/mp4
+[2025-04-02 22:49:38] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-02 22:49:38] Tamanho do vídeo: 2986051
+[2025-04-03 14:25:52] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 14:25:53] Tipo MIME: video/mp4
+[2025-04-03 14:27:54] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 14:27:54] Tamanho do vídeo: 2986051
+[2025-04-03 15:09:18] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:09:18] Tamanho do vídeo: 2986051
+[2025-04-03 15:11:39] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:11:39] Tamanho do vídeo: 2986051
+[2025-04-03 15:15:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:15:47] Tamanho do vídeo: 2986051
+[2025-04-03 15:22:44] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:22:44] Tamanho do vídeo: 2986051
+[2025-04-03 15:31:21] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:31:21] Tamanho do vídeo: 2986051
+[2025-04-03 15:38:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:38:26] Tamanho do vídeo: 2986051
+[2025-04-03 15:43:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:43:11] Tamanho do vídeo: 2986051
+[2025-04-03 15:46:25] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:46:25] Tamanho do vídeo: 2986051
+[2025-04-03 15:49:11] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:49:11] Tamanho do vídeo: 2986051
+[2025-04-03 15:50:08] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:50:09] Tamanho do vídeo: 2986051
+[2025-04-03 15:51:26] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:51:26] Tamanho do vídeo: 2986051
+[2025-04-03 15:53:48] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 15:53:48] Tamanho do vídeo: 2986051
+[2025-04-03 16:04:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:04:47] Tamanho do vídeo: 2986051
+[2025-04-03 16:31:31] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:31:31] Tamanho do vídeo: 2986051
+[2025-04-03 16:37:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:37:43] Tamanho do vídeo: 2986051
+[2025-04-03 16:41:32] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:41:32] Tamanho do vídeo: 2986051
+[2025-04-03 16:46:00] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:46:00] Tamanho do vídeo: 2986051
+[2025-04-03 16:52:22] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:52:22] Tamanho do vídeo: 2986051
+[2025-04-03 16:54:41] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 16:54:41] Tamanho do vídeo: 2986051
+[2025-04-03 17:06:17] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 17:06:18] Tamanho do vídeo: 2986051
+[2025-04-03 17:07:29] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 17:07:29] Tipo MIME: video/mp4
+[2025-04-03 18:28:55] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 18:28:55] Tipo MIME: video/mp4
+[2025-04-03 19:37:42] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 19:37:43] Tipo MIME: video/mp4
+[2025-04-03 19:37:43] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 19:37:43] Tipo MIME: video/mp4
+[2025-04-03 19:37:47] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 19:37:47] Tipo MIME: video/mp4
+[2025-04-03 19:37:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 19:37:49] URL requisitada: https://1.painelmaster.lol/splashscreen/intro.mp4
+[2025-04-03 19:37:49] Tipo MIME: video/mp4
+[2025-04-03 19:37:49] Tipo MIME: video/mp4
+[2025-04-03 19:38:05] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:38:05] Tamanho do vídeo: 6296217
+[2025-04-03 19:38:05] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:38:05] Tipo MIME: video/mp4
+[2025-04-03 19:40:51] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:40:51] Tamanho do vídeo: 6296217
+[2025-04-03 19:41:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:41:48] Tipo MIME: video/mp4
+[2025-04-03 19:41:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:41:49] Tipo MIME: video/mp4
+[2025-04-03 19:41:52] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:41:52] Tipo MIME: video/mp4
+[2025-04-03 19:41:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:41:53] Tipo MIME: video/mp4
+[2025-04-03 19:42:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:42:50] Tamanho do vídeo: 6296217
+[2025-04-03 19:42:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:42:50] Tipo MIME: video/mp4
+[2025-04-03 19:46:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:46:38] Tamanho do vídeo: 6296217
+[2025-04-03 19:49:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:49:09] Tamanho do vídeo: 6296217
+[2025-04-03 19:50:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:50:20] Tamanho do vídeo: 6296217
+[2025-04-03 19:50:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:50:37] Tamanho do vídeo: 6296217
+[2025-04-03 19:57:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:57:02] Tamanho do vídeo: 6296217
+[2025-04-03 19:57:13] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:57:13] Tamanho do vídeo: 6296217
+[2025-04-03 19:57:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:57:57] Tamanho do vídeo: 6296217
+[2025-04-03 19:59:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 19:59:02] Tamanho do vídeo: 6296217
+[2025-04-03 20:03:51] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:03:51] Tamanho do vídeo: 6296217
+[2025-04-03 20:10:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:10:57] Tamanho do vídeo: 6296217
+[2025-04-03 20:19:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:19:11] Tamanho do vídeo: 6296217
+[2025-04-03 20:30:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:30:24] Tamanho do vídeo: 6296217
+[2025-04-03 20:36:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:36:28] Tamanho do vídeo: 6296217
+[2025-04-03 20:39:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:39:17] Tamanho do vídeo: 6296217
+[2025-04-03 20:49:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:49:20] Tamanho do vídeo: 6296217
+[2025-04-03 20:55:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:55:14] Tamanho do vídeo: 6296217
+[2025-04-03 20:57:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:57:46] Tamanho do vídeo: 6296217
+[2025-04-03 20:59:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 20:59:56] Tamanho do vídeo: 6296217
+[2025-04-03 21:18:06] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 21:18:06] Tipo MIME: video/mp4
+[2025-04-03 21:32:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 21:32:18] Tamanho do vídeo: 6296217
+[2025-04-03 21:54:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 21:54:01] Tamanho do vídeo: 6296217
+[2025-04-03 22:06:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:06:24] Tamanho do vídeo: 6296217
+[2025-04-03 22:11:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:11:54] Tipo MIME: video/mp4
+[2025-04-03 22:12:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:12:49] Tamanho do vídeo: 6296217
+[2025-04-03 22:13:55] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:13:55] Tamanho do vídeo: 6296217
+[2025-04-03 22:15:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:15:45] Tamanho do vídeo: 6296217
+[2025-04-03 22:27:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 22:27:27] Tipo MIME: video/mp4
+[2025-04-03 23:43:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 23:43:22] Tamanho do vídeo: 6296217
+[2025-04-03 23:56:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-03 23:56:44] Tipo MIME: video/mp4
+[2025-04-04 00:02:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 00:02:31] Tipo MIME: video/mp4
+[2025-04-04 03:25:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 03:25:08] Tipo MIME: video/mp4
+[2025-04-04 03:26:55] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 03:26:55] Tamanho do vídeo: 6296217
+[2025-04-04 03:28:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 03:28:07] Tamanho do vídeo: 6296217
+[2025-04-04 11:50:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 11:50:59] Tamanho do vídeo: 6296217
+[2025-04-04 11:51:51] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 11:51:51] Tamanho do vídeo: 6296217
+[2025-04-04 12:06:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:06:08] Tamanho do vídeo: 6296217
+[2025-04-04 12:16:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:16:44] Tamanho do vídeo: 6296217
+[2025-04-04 12:18:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:18:22] Tamanho do vídeo: 6296217
+[2025-04-04 12:20:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:20:16] Tamanho do vídeo: 6296217
+[2025-04-04 12:21:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:21:47] Tamanho do vídeo: 6296217
+[2025-04-04 12:26:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 12:26:41] Tamanho do vídeo: 6296217
+[2025-04-04 13:20:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 13:20:02] Tipo MIME: video/mp4
+[2025-04-04 13:22:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 13:22:57] Tamanho do vídeo: 6296217
+[2025-04-04 14:24:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 14:24:39] Tipo MIME: video/mp4
+[2025-04-04 15:12:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 15:12:24] Tipo MIME: video/mp4
+[2025-04-04 18:39:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 18:39:07] Tipo MIME: video/mp4
+[2025-04-04 19:32:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 19:32:25] Tamanho do vídeo: 6296217
+[2025-04-04 20:02:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 20:02:34] Tamanho do vídeo: 6296217
+[2025-04-04 20:16:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 20:16:30] Tamanho do vídeo: 6296217
+[2025-04-04 21:31:35] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 21:31:35] Tamanho do vídeo: 6296217
+[2025-04-04 21:46:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 21:46:24] Tamanho do vídeo: 6296217
+[2025-04-04 21:50:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 21:50:11] Tamanho do vídeo: 6296217
+[2025-04-04 22:06:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-04 22:06:19] Tamanho do vídeo: 6296217
+[2025-04-05 02:22:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 02:22:42] Tipo MIME: video/mp4
+[2025-04-05 02:26:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 02:26:28] Tamanho do vídeo: 6296217
+[2025-04-05 02:29:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 02:29:11] Tipo MIME: video/mp4
+[2025-04-05 02:37:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 02:37:34] Tipo MIME: video/mp4
+[2025-04-05 02:39:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 02:39:22] Tipo MIME: video/mp4
+[2025-04-05 11:34:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 11:34:08] Tipo MIME: video/mp4
+[2025-04-05 16:23:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 16:23:46] Tipo MIME: video/mp4
+[2025-04-05 17:02:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 17:02:38] Tipo MIME: video/mp4
+[2025-04-05 17:03:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 17:03:28] Tamanho do vídeo: 6296217
+[2025-04-05 17:11:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 17:11:29] Tipo MIME: video/mp4
+[2025-04-05 22:17:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-05 22:17:14] Tipo MIME: video/mp4
+[2025-04-06 14:10:36] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-06 14:10:36] Tipo MIME: video/mp4
+[2025-04-09 17:40:06] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-09 17:40:06] Tipo MIME: video/mp4
+[2025-04-09 17:56:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-09 17:56:10] Tipo MIME: video/mp4
+[2025-04-09 18:26:52] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-09 18:26:52] Tipo MIME: video/mp4
+[2025-04-09 18:27:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-09 18:27:30] Tamanho do vídeo: 6296217
+[2025-04-10 00:39:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-10 00:39:46] Tipo MIME: video/mp4
+[2025-04-11 13:53:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-11 13:53:38] Tipo MIME: video/mp4
+[2025-04-13 00:59:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 00:59:19] Tamanho do vídeo: 6296217
+[2025-04-13 00:59:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 00:59:39] Tamanho do vídeo: 6296217
+[2025-04-13 00:59:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 00:59:57] Tamanho do vídeo: 6296217
+[2025-04-13 18:56:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 18:56:59] Tamanho do vídeo: 6296217
+[2025-04-13 19:08:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 19:08:41] Tipo MIME: video/mp4
+[2025-04-13 19:25:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 19:25:28] Tamanho do vídeo: 6296217
+[2025-04-13 19:37:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 19:37:39] Tamanho do vídeo: 6296217
+[2025-04-13 19:39:21] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 19:39:21] Tamanho do vídeo: 6296217
+[2025-04-13 20:05:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 20:05:56] Tipo MIME: video/mp4
+[2025-04-13 20:13:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 20:13:03] Tipo MIME: video/mp4
+[2025-04-13 20:19:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-13 20:19:10] Tamanho do vídeo: 6296217
+[2025-04-14 12:56:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-14 12:56:57] Tipo MIME: video/mp4
+[2025-04-15 19:47:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-15 19:47:47] Tamanho do vídeo: 6296217
+[2025-04-15 19:49:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-15 19:49:16] Tamanho do vídeo: 6296217
+[2025-04-15 19:52:00] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-15 19:52:00] Tamanho do vídeo: 6296217
+[2025-04-16 19:22:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-16 19:22:39] Tamanho do vídeo: 6296217
+[2025-04-22 19:38:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-22 19:38:07] Tipo MIME: video/mp4
+[2025-04-22 20:06:13] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-22 20:06:13] Tipo MIME: video/mp4
+[2025-04-22 22:11:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-22 22:11:26] Tamanho do vídeo: 6296217
+[2025-04-30 14:30:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-04-30 14:30:20] Tipo MIME: video/mp4
+[2025-05-01 15:48:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-01 15:48:41] Tipo MIME: video/mp4
+[2025-05-01 15:52:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-01 15:52:40] Tamanho do vídeo: 6296217
+[2025-05-01 15:55:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-01 15:55:16] Tamanho do vídeo: 6296217
+[2025-05-01 16:45:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-01 16:45:57] Tipo MIME: video/mp4
+[2025-05-01 17:00:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-01 17:00:47] Tamanho do vídeo: 6296217
+[2025-05-14 18:06:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:06:34] Tipo MIME: video/mp4
+[2025-05-14 18:14:00] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:14:00] Tamanho do vídeo: 6296217
+[2025-05-14 18:28:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:28:07] Tamanho do vídeo: 6296217
+[2025-05-14 18:30:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:30:45] Tipo MIME: video/mp4
+[2025-05-14 18:33:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:33:04] Tipo MIME: video/mp4
+[2025-05-14 18:36:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:36:17] Tamanho do vídeo: 6296217
+[2025-05-14 18:46:51] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:46:51] Tamanho do vídeo: 6296217
+[2025-05-14 18:54:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:54:17] Tamanho do vídeo: 6296217
+[2025-05-14 18:56:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 18:56:35] Tamanho do vídeo: 6296217
+[2025-05-14 19:01:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-14 19:01:29] Tipo MIME: video/mp4
+[2025-05-16 19:51:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-16 19:51:27] Tipo MIME: video/mp4
+[2025-05-16 20:28:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-16 20:28:11] Tamanho do vídeo: 6296217
+[2025-05-19 22:55:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 22:55:27] Tipo MIME: video/mp4
+[2025-05-19 22:57:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 22:57:41] Tamanho do vídeo: 6296217
+[2025-05-19 23:04:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:04:03] Tamanho do vídeo: 6296217
+[2025-05-19 23:06:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:06:40] Tamanho do vídeo: 6296217
+[2025-05-19 23:08:21] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:08:21] Tamanho do vídeo: 6296217
+[2025-05-19 23:09:55] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:09:55] Tipo MIME: video/mp4
+[2025-05-19 23:14:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:14:54] Tamanho do vídeo: 6296217
+[2025-05-19 23:17:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:17:47] Tamanho do vídeo: 6296217
+[2025-05-19 23:18:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:18:29] Tamanho do vídeo: 6296217
+[2025-05-19 23:19:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:19:20] Tamanho do vídeo: 6296217
+[2025-05-19 23:21:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:21:22] Tamanho do vídeo: 6296217
+[2025-05-19 23:23:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:23:26] Tamanho do vídeo: 6296217
+[2025-05-19 23:31:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:31:50] Tamanho do vídeo: 6296217
+[2025-05-19 23:59:33] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-19 23:59:33] Tamanho do vídeo: 6296217
+[2025-05-20 05:46:33] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-20 05:46:33] Tamanho do vídeo: 6296217
+[2025-05-21 22:40:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-21 22:40:57] Tamanho do vídeo: 6296217
+[2025-05-24 19:31:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-05-24 19:31:29] Tipo MIME: video/mp4
+[2025-06-04 03:17:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-04 03:17:27] Tamanho do vídeo: 6296217
+[2025-06-04 03:39:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-04 03:39:30] Tamanho do vídeo: 6296217
+[2025-06-04 05:26:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-04 05:26:16] Tamanho do vídeo: 6296217
+[2025-06-07 00:09:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-07 00:09:44] Tamanho do vídeo: 6296217
+[2025-06-10 22:29:12] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-10 22:29:12] Tipo MIME: video/mp4
+[2025-06-10 23:32:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-10 23:32:01] Tamanho do vídeo: 6296217
+[2025-06-11 02:13:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-11 02:13:53] Tamanho do vídeo: 6296217
+[2025-06-11 02:19:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-11 02:19:31] Tamanho do vídeo: 6296217
+[2025-06-11 02:24:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-11 02:24:49] Tamanho do vídeo: 6296217
+[2025-06-11 20:03:05] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-11 20:03:05] Tamanho do vídeo: 6296217
+[2025-06-12 12:53:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-12 12:53:04] Tipo MIME: video/mp4
+[2025-06-12 19:10:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-12 19:10:02] Tipo MIME: video/mp4
+[2025-06-12 19:13:52] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-12 19:13:52] Tamanho do vídeo: 6296217
+[2025-06-13 00:43:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-13 00:43:08] Tamanho do vídeo: 6296217
+[2025-06-13 15:32:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-13 15:32:49] Tamanho do vídeo: 6296217
+[2025-06-14 10:41:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-14 10:41:27] Tamanho do vídeo: 6296217
+[2025-06-14 23:37:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-14 23:37:59] Tamanho do vídeo: 6296217
+[2025-06-15 21:47:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-15 21:47:54] Tamanho do vídeo: 6296217
+[2025-06-17 18:38:36] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-17 18:38:36] Tamanho do vídeo: 6296217
+[2025-06-17 21:05:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-17 21:05:04] Tamanho do vídeo: 6296217
+[2025-06-18 20:57:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-18 20:57:10] Tamanho do vídeo: 6296217
+[2025-06-19 18:46:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-19 18:46:10] Tamanho do vídeo: 6296217
+[2025-06-20 14:44:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-20 14:44:27] Tipo MIME: video/mp4
+[2025-06-21 00:12:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 00:12:48] Tamanho do vídeo: 6296217
+[2025-06-21 22:01:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:42] Tipo MIME: video/mp4
+[2025-06-21 22:01:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:42] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:43] Tipo MIME: video/mp4
+[2025-06-21 22:01:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:44] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:57] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:01:58] Tipo MIME: video/mp4
+[2025-06-21 22:02:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:01] Tipo MIME: video/mp4
+[2025-06-21 22:02:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:01] Tipo MIME: video/mp4
+[2025-06-21 22:02:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:01] Tipo MIME: video/mp4
+[2025-06-21 22:02:01] Tipo MIME: video/mp4
+[2025-06-21 22:02:01] Tipo MIME: video/mp4
+[2025-06-21 22:02:05] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:06] Tipo MIME: video/mp4
+[2025-06-21 22:02:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:07] Tipo MIME: video/mp4
+[2025-06-21 22:02:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:10] Tipo MIME: video/mp4
+[2025-06-21 22:02:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:11] Tipo MIME: video/mp4
+[2025-06-21 22:02:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:14] Tipo MIME: video/mp4
+[2025-06-21 22:02:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:17] Tipo MIME: video/mp4
+[2025-06-21 22:02:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:19] Tipo MIME: video/mp4
+[2025-06-21 22:02:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-21 22:02:28] Tipo MIME: video/mp4
+[2025-06-24 17:43:55] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-24 17:43:55] Tamanho do vídeo: 6296217
+[2025-06-26 17:53:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-26 17:53:34] Tamanho do vídeo: 6296217
+[2025-06-27 18:48:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-27 18:48:51] Tamanho do vídeo: 6296217
+[2025-06-27 19:03:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-27 19:03:56] Tamanho do vídeo: 6296217
+[2025-06-27 19:14:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-27 19:14:25] Tamanho do vídeo: 6296217
+[2025-06-27 20:21:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-27 20:21:47] Tamanho do vídeo: 6296217
+[2025-06-27 21:57:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-27 21:57:46] Tipo MIME: video/mp4
+[2025-06-28 22:43:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-28 22:43:21] Tipo MIME: video/mp4
+[2025-06-28 23:10:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-28 23:10:30] Tipo MIME: video/mp4
+[2025-06-28 23:24:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-28 23:24:01] Tamanho do vídeo: 6296217
+[2025-06-30 13:03:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-30 13:03:08] Tamanho do vídeo: 6296217
+[2025-06-30 13:15:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-30 13:15:22] Tamanho do vídeo: 6296217
+[2025-06-30 16:32:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-30 16:32:29] Tamanho do vídeo: 6296217
+[2025-06-30 20:11:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-30 20:11:11] Tamanho do vídeo: 6296217
+[2025-06-30 20:27:51] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-06-30 20:27:51] Tamanho do vídeo: 6296217
+[2025-07-02 02:37:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-02 02:37:43] Tamanho do vídeo: 6296217
+[2025-07-02 17:07:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-02 17:07:18] Tamanho do vídeo: 6296217
+[2025-07-02 22:43:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-02 22:43:11] Tipo MIME: video/mp4
+[2025-07-03 00:56:36] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-03 00:56:36] Tamanho do vídeo: 6296217
+[2025-07-03 03:19:32] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-03 03:19:32] Tamanho do vídeo: 6296217
+[2025-07-03 19:43:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-03 19:43:38] Tamanho do vídeo: 6296217
+[2025-07-04 00:26:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-04 00:26:40] Tamanho do vídeo: 6296217
+[2025-07-04 17:22:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-04 17:22:21] Tamanho do vídeo: 6296217
+[2025-07-05 15:44:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-05 15:44:46] Tamanho do vídeo: 6296217
+[2025-07-05 19:31:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-05 19:31:37] Tamanho do vídeo: 6296217
+[2025-07-06 13:10:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 13:10:30] Tamanho do vídeo: 6296217
+[2025-07-06 19:15:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 19:15:09] Tamanho do vídeo: 6296217
+[2025-07-06 19:15:35] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 19:15:35] Tamanho do vídeo: 6296217
+[2025-07-06 22:25:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 22:25:34] Tamanho do vídeo: 6296217
+[2025-07-06 23:17:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 23:17:20] Tamanho do vídeo: 6296217
+[2025-07-06 23:28:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-06 23:28:25] Tamanho do vídeo: 6296217
+[2025-07-07 01:00:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-07 01:00:41] Tamanho do vídeo: 6296217
+[2025-07-07 17:11:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-07 17:11:27] Tamanho do vídeo: 6296217
+[2025-07-08 02:47:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-08 02:47:10] Tamanho do vídeo: 6296217
+[2025-07-08 22:54:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-08 22:54:15] Tamanho do vídeo: 6296217
+[2025-07-10 02:39:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-10 02:39:58] Tamanho do vídeo: 6296217
+[2025-07-10 22:57:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-10 22:57:16] Tamanho do vídeo: 6296217
+[2025-07-11 19:18:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-11 19:18:31] Tamanho do vídeo: 6296217
+[2025-07-12 19:43:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-12 19:43:38] Tamanho do vídeo: 6296217
+[2025-07-12 21:46:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-12 21:46:29] Tamanho do vídeo: 6296217
+[2025-07-13 22:07:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-13 22:07:54] Tamanho do vídeo: 6296217
+[2025-07-13 23:52:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-13 23:52:54] Tamanho do vídeo: 6296217
+[2025-07-14 23:50:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-14 23:50:54] Tipo MIME: video/mp4
+[2025-07-15 00:02:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-15 00:02:02] Tamanho do vídeo: 6296217
+[2025-07-15 00:46:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-15 00:46:26] Tamanho do vídeo: 6296217
+[2025-07-15 02:09:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-15 02:09:59] Tamanho do vídeo: 6296217
+[2025-07-15 02:15:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-15 02:15:29] Tamanho do vídeo: 6296217
+[2025-07-15 14:56:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-15 14:56:10] Tamanho do vídeo: 6296217
+[2025-07-16 01:41:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 01:41:01] Tamanho do vídeo: 6296217
+[2025-07-16 01:49:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 01:49:18] Tamanho do vídeo: 6296217
+[2025-07-16 03:41:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 03:41:23] Tamanho do vídeo: 6296217
+[2025-07-16 03:41:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 03:41:55] Tamanho do vídeo: 6296217
+[2025-07-16 06:53:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 06:53:45] Tamanho do vídeo: 6296217
+[2025-07-16 10:59:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 10:59:08] Tamanho do vídeo: 6296217
+[2025-07-16 16:25:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 16:25:59] Tamanho do vídeo: 6296217
+[2025-07-16 22:53:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 22:53:24] Tamanho do vídeo: 6296217
+[2025-07-16 22:54:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-16 22:54:24] Tamanho do vídeo: 6296217
+[2025-07-17 02:55:21] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 02:55:21] Tamanho do vídeo: 6296217
+[2025-07-17 16:00:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 16:00:29] Tipo MIME: video/mp4
+[2025-07-17 16:06:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 16:06:58] Tamanho do vídeo: 6296217
+[2025-07-17 16:08:59] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 16:08:59] Tamanho do vídeo: 6296217
+[2025-07-17 22:48:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 22:48:53] Tipo MIME: video/mp4
+[2025-07-17 23:19:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 23:19:18] Tamanho do vídeo: 6296217
+[2025-07-17 23:23:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-17 23:23:39] Tamanho do vídeo: 6296217
+[2025-07-18 01:43:35] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 01:43:35] Tamanho do vídeo: 6296217
+[2025-07-18 01:58:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 01:58:07] Tamanho do vídeo: 6296217
+[2025-07-18 03:36:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 03:36:25] Tamanho do vídeo: 6296217
+[2025-07-18 16:33:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 16:33:43] Tamanho do vídeo: 6296217
+[2025-07-18 19:53:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 19:53:38] Tamanho do vídeo: 6296217
+[2025-07-18 21:40:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-18 21:40:14] Tamanho do vídeo: 6296217
+[2025-07-19 01:22:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:22:49] Tamanho do vídeo: 6296217
+[2025-07-19 01:23:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:23:54] Tamanho do vídeo: 6296217
+[2025-07-19 01:25:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:25:31] Tamanho do vídeo: 6296217
+[2025-07-19 01:26:02] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:26:02] Tamanho do vídeo: 6296217
+[2025-07-19 01:26:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:26:04] Tamanho do vídeo: 6296217
+[2025-07-19 01:26:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 01:26:31] Tamanho do vídeo: 6296217
+[2025-07-19 03:02:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 03:02:46] Tamanho do vídeo: 6296217
+[2025-07-19 21:05:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-19 21:05:15] Tamanho do vídeo: 6296217
+[2025-07-20 04:02:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-20 04:02:22] Tamanho do vídeo: 6296217
+[2025-07-20 04:05:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-20 04:05:01] Tamanho do vídeo: 6296217
+[2025-07-20 10:47:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-20 10:47:50] Tamanho do vídeo: 6296217
+[2025-07-20 13:29:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-20 13:29:08] Tamanho do vídeo: 6296217
+[2025-07-20 20:28:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-20 20:28:40] Tamanho do vídeo: 6296217
+[2025-07-21 00:50:13] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-21 00:50:13] Tamanho do vídeo: 6296217
+[2025-07-21 06:12:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-21 06:12:26] Tamanho do vídeo: 6296217
+[2025-07-21 06:12:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-21 06:12:26] Tamanho do vídeo: 6296217
+[2025-07-21 06:15:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-21 06:15:46] Tamanho do vídeo: 6296217
+[2025-07-21 22:52:13] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-21 22:52:13] Tamanho do vídeo: 6296217
+[2025-07-22 03:52:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-22 03:52:34] Tamanho do vídeo: 6296217
+[2025-07-22 12:02:00] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-22 12:02:00] Tamanho do vídeo: 6296217
+[2025-07-22 14:49:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-22 14:49:08] Tamanho do vídeo: 6296217
+[2025-07-23 01:28:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-23 01:28:58] Tamanho do vídeo: 6296217
+[2025-07-23 03:30:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-23 03:30:15] Tamanho do vídeo: 6296217
+[2025-07-23 23:04:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-23 23:04:31] Tamanho do vídeo: 6296217
+[2025-07-24 00:58:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-24 00:58:27] Tamanho do vídeo: 6296217
+[2025-07-24 11:55:05] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-24 11:55:05] Tamanho do vídeo: 6296217
+[2025-07-24 23:37:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-24 23:37:11] Tamanho do vídeo: 6296217
+[2025-07-25 00:36:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 00:36:17] Tamanho do vídeo: 6296217
+[2025-07-25 00:39:50] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 00:39:50] Tamanho do vídeo: 6296217
+[2025-07-25 01:49:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 01:49:21] Tamanho do vídeo: 6296217
+[2025-07-25 02:00:12] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 02:00:12] Tamanho do vídeo: 6296217
+[2025-07-25 02:00:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 02:00:58] Tamanho do vídeo: 6296217
+[2025-07-25 14:43:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 14:43:17] Tamanho do vídeo: 6296217
+[2025-07-25 21:07:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-25 21:07:19] Tamanho do vídeo: 6296217
+[2025-07-26 00:57:21] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-26 00:57:21] Tamanho do vídeo: 6296217
+[2025-07-26 03:44:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-26 03:44:39] Tamanho do vídeo: 6296217
+[2025-07-26 15:36:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-26 15:36:45] Tamanho do vídeo: 6296217
+[2025-07-26 18:13:33] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-26 18:13:33] Tamanho do vídeo: 6296217
+[2025-07-26 22:03:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-26 22:03:16] Tamanho do vídeo: 6296217
+[2025-07-27 05:09:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-27 05:09:40] Tamanho do vídeo: 6296217
+[2025-07-27 14:06:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-27 14:06:25] Tamanho do vídeo: 6296217
+[2025-07-27 16:45:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-27 16:45:25] Tamanho do vídeo: 6296217
+[2025-07-29 04:08:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-29 04:08:37] Tamanho do vídeo: 6296217
+[2025-07-29 15:50:35] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-29 15:50:35] Tamanho do vídeo: 6296217
+[2025-07-29 20:40:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-29 20:40:18] Tamanho do vídeo: 6296217
+[2025-07-29 23:41:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-29 23:41:03] Tamanho do vídeo: 6296217
+[2025-07-31 01:19:36] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 01:19:36] Tamanho do vídeo: 6296217
+[2025-07-31 16:45:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 16:45:45] Tamanho do vídeo: 6296217
+[2025-07-31 17:57:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 17:57:49] Tamanho do vídeo: 6296217
+[2025-07-31 19:48:46] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 19:48:46] Tamanho do vídeo: 6296217
+[2025-07-31 20:18:25] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 20:18:25] Tamanho do vídeo: 6296217
+[2025-07-31 23:55:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-07-31 23:55:47] Tamanho do vídeo: 6296217
+[2025-08-01 01:04:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 01:04:49] Tamanho do vídeo: 6296217
+[2025-08-01 12:15:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 12:15:44] Tamanho do vídeo: 6296217
+[2025-08-01 16:51:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 16:51:15] Tamanho do vídeo: 6296217
+[2025-08-01 18:05:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 18:05:03] Tamanho do vídeo: 6296217
+[2025-08-01 22:00:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 22:00:58] Tamanho do vídeo: 6296217
+[2025-08-01 23:02:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-01 23:02:28] Tamanho do vídeo: 6296217
+[2025-08-02 09:46:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-02 09:46:49] Tamanho do vídeo: 6296217
+[2025-08-02 14:35:32] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-02 14:35:32] Tamanho do vídeo: 6296217
+[2025-08-02 16:24:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-02 16:24:03] Tipo MIME: video/mp4
+[2025-08-02 23:15:39] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-02 23:15:39] Tamanho do vídeo: 6296217
+[2025-08-03 16:42:36] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 16:42:36] Tamanho do vídeo: 6296217
+[2025-08-03 16:43:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 16:43:29] Tamanho do vídeo: 6296217
+[2025-08-03 19:01:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 19:01:30] Tamanho do vídeo: 6296217
+[2025-08-03 21:38:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 21:38:31] Tamanho do vídeo: 6296217
+[2025-08-03 22:04:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 22:04:43] Tamanho do vídeo: 6296217
+[2025-08-03 22:44:49] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 22:44:49] Tamanho do vídeo: 6296217
+[2025-08-03 23:42:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-03 23:42:31] Tamanho do vídeo: 6296217
+[2025-08-04 16:13:30] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-04 16:13:31] Tamanho do vídeo: 6296217
+[2025-08-04 17:51:22] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-04 17:51:22] Tamanho do vídeo: 6296217
+[2025-08-04 23:06:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-04 23:06:53] Tamanho do vídeo: 6296217
+[2025-08-05 10:38:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-05 10:38:18] Tamanho do vídeo: 6296217
+[2025-08-06 02:15:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-06 02:15:18] Tamanho do vídeo: 6296217
+[2025-08-07 16:06:57] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-07 16:06:57] Tamanho do vídeo: 6296217
+[2025-08-07 21:20:28] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-07 21:20:28] Tipo MIME: video/mp4
+[2025-08-08 03:01:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-08 03:01:37] Tamanho do vídeo: 6296217
+[2025-08-08 03:04:29] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-08 03:04:29] Tamanho do vídeo: 6296217
+[2025-08-08 03:06:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-08 03:06:47] Tamanho do vídeo: 6296217
+[2025-08-08 17:26:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-08 17:26:56] Tamanho do vídeo: 6296217
+[2025-08-09 01:49:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 01:49:53] Tamanho do vídeo: 6296217
+[2025-08-09 02:36:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 02:36:41] Tamanho do vídeo: 6296217
+[2025-08-09 03:21:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 03:21:23] Tamanho do vídeo: 6296217
+[2025-08-09 15:51:07] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 15:51:07] Tamanho do vídeo: 6296217
+[2025-08-09 15:56:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 15:56:34] Tamanho do vídeo: 6296217
+[2025-08-09 22:14:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-09 22:14:20] Tamanho do vídeo: 6296217
+[2025-08-10 01:07:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-10 01:07:03] Tamanho do vídeo: 6296217
+[2025-08-10 05:04:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-10 05:04:48] Tamanho do vídeo: 6296217
+[2025-08-10 05:06:32] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-10 05:06:32] Tamanho do vídeo: 6296217
+[2025-08-10 05:09:00] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-10 05:09:00] Tamanho do vídeo: 6296217
+[2025-08-10 20:26:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-10 20:26:20] Tamanho do vídeo: 6296217
+[2025-08-11 01:13:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-11 01:13:09] Tamanho do vídeo: 6296217
+[2025-08-11 02:41:40] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-11 02:41:41] Tamanho do vídeo: 6296217
+[2025-08-12 03:04:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-12 03:04:26] Tamanho do vídeo: 6296217
+[2025-08-12 16:20:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-12 16:20:31] Tamanho do vídeo: 6296217
+[2025-08-12 22:30:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-12 22:30:53] Tipo MIME: video/mp4
+[2025-08-13 19:31:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-13 19:31:05] Tamanho do vídeo: 6296217
+[2025-08-13 20:18:47] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-13 20:18:47] Tamanho do vídeo: 6296217
+[2025-08-13 20:41:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-13 20:41:03] Tamanho do vídeo: 6296217
+[2025-08-13 23:41:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-13 23:41:14] Tamanho do vídeo: 6296217
+[2025-08-14 00:24:20] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-14 00:24:20] Tamanho do vídeo: 6296217
+[2025-08-14 02:19:55] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-14 02:19:55] Tamanho do vídeo: 6296217
+[2025-08-14 14:30:12] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-14 14:30:12] Tamanho do vídeo: 6296217
+[2025-08-14 22:00:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-14 22:00:23] Tamanho do vídeo: 6296217
+[2025-08-14 23:26:45] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-14 23:26:45] Tamanho do vídeo: 6296217
+[2025-08-15 00:18:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 00:18:10] Tamanho do vídeo: 6296217
+[2025-08-15 03:54:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 03:54:34] Tamanho do vídeo: 6296217
+[2025-08-15 18:47:24] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 18:47:24] Tamanho do vídeo: 6296217
+[2025-08-15 19:25:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 19:25:16] Tamanho do vídeo: 6296217
+[2025-08-15 23:52:03] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 23:52:03] Tipo MIME: video/mp4
+[2025-08-15 23:54:18] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-15 23:54:18] Tamanho do vídeo: 6296217
+[2025-08-16 01:09:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 01:09:42] Tamanho do vídeo: 6296217
+[2025-08-16 01:51:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 01:51:56] Tamanho do vídeo: 6296217
+[2025-08-16 01:56:42] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 01:56:42] Tipo MIME: video/mp4
+[2025-08-16 01:57:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 01:57:54] Tipo MIME: video/mp4
+[2025-08-16 13:31:08] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 13:31:08] Tamanho do vídeo: 6296217
+[2025-08-16 14:49:09] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 14:49:10] Tamanho do vídeo: 6296217
+[2025-08-16 17:03:43] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 17:03:43] Tamanho do vídeo: 6296217
+[2025-08-16 17:14:53] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 17:14:53] Tamanho do vídeo: 6296217
+[2025-08-16 18:46:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 18:46:16] Tamanho do vídeo: 6296217
+[2025-08-16 19:08:17] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 19:08:17] Tipo MIME: video/mp4
+[2025-08-16 19:15:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 19:15:27] Tamanho do vídeo: 6296217
+[2025-08-16 19:58:06] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 19:58:06] Tamanho do vídeo: 6296217
+[2025-08-16 20:16:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 20:16:11] Tamanho do vídeo: 6296217
+[2025-08-16 20:21:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-16 20:21:37] Tamanho do vídeo: 6296217
+[2025-08-17 02:38:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 02:38:19] Tamanho do vídeo: 6296217
+[2025-08-17 02:41:56] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 02:41:56] Tamanho do vídeo: 6296217
+[2025-08-17 03:40:11] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 03:40:11] Tamanho do vídeo: 6296217
+[2025-08-17 10:53:04] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 10:53:04] Tamanho do vídeo: 6296217
+[2025-08-17 13:03:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 13:03:16] Tamanho do vídeo: 6296217
+[2025-08-17 15:59:31] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 15:59:31] Tamanho do vídeo: 6296217
+[2025-08-17 16:58:58] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 16:58:58] Tamanho do vídeo: 6296217
+[2025-08-17 19:43:06] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 19:43:06] Tamanho do vídeo: 6296217
+[2025-08-17 22:39:27] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-17 22:39:27] Tamanho do vídeo: 6296217
+[2025-08-18 19:57:01] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-18 19:57:01] Tamanho do vídeo: 6296217
+[2025-08-18 20:52:38] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-18 20:52:38] Tamanho do vídeo: 6296217
+[2025-08-18 21:28:52] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-18 21:28:52] Tamanho do vídeo: 6296217
+[2025-08-19 15:43:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-19 15:43:38] Tamanho do vídeo: 6296217
+[2025-08-19 16:01:44] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-19 16:01:44] Tamanho do vídeo: 6296217
+[2025-08-19 20:41:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-19 20:41:48] Tamanho do vídeo: 6296217
+[2025-08-20 01:09:41] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-20 01:09:42] Tamanho do vídeo: 6296217
+[2025-08-20 14:45:32] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-20 14:45:32] Tipo MIME: video/mp4
+[2025-08-20 19:34:34] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-20 19:34:34] Tamanho do vídeo: 6296217
+[2025-08-21 04:52:48] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 04:52:48] Tamanho do vídeo: 6296217
+[2025-08-21 18:16:14] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 18:16:14] Tamanho do vídeo: 6296217
+[2025-08-21 22:28:26] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 22:28:26] Tamanho do vídeo: 6296217
+[2025-08-21 23:01:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 23:01:10] Tamanho do vídeo: 6296217
+[2025-08-21 23:16:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 23:16:23] Tamanho do vídeo: 6296217
+[2025-08-21 23:20:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 23:20:10] Tamanho do vídeo: 6296217
+[2025-08-21 23:34:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-21 23:34:15] Tamanho do vídeo: 6296217
+[2025-08-22 00:52:54] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 00:52:54] Tamanho do vídeo: 6296217
+[2025-08-22 00:54:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 00:54:19] Tamanho do vídeo: 6296217
+[2025-08-22 01:38:19] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 01:38:19] Tamanho do vídeo: 6296217
+[2025-08-22 11:17:37] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 11:17:37] Tipo MIME: video/mp4
+[2025-08-22 11:44:23] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 11:44:23] Tamanho do vídeo: 6296217
+[2025-08-22 13:39:16] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 13:39:16] Tamanho do vídeo: 6296217
+[2025-08-22 14:04:15] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 14:04:15] Tamanho do vídeo: 6296217
+[2025-08-22 14:28:10] URL requisitada: https://adfbhtv.rhiptv.ovh/arquivos/intro.mp4
+[2025-08-22 14:28:10] Tipo MIME: video/mp4

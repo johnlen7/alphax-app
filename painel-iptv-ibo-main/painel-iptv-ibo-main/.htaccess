@@ -1,0 +1,13 @@
+
+# ONBR Player / AlphaX compatibility rules
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Preserve bearer tokens for AlphaX entitlement endpoints.
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+  # Support extensionless API paths used by some app builds.
+  RewriteRule ^api/login$ api/login.php [L,QSA]
+  RewriteRule ^api/login-mac$ api/login-mac.php [L,QSA]
+  RewriteRule ^api/app-config$ api/app-config.php [L,QSA]
+</IfModule>

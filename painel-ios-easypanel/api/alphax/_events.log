@@ -1,0 +1,197 @@
+[2026-05-07 01:19:25] PAIR_INIT {"mac":"02:3D:A8:AF:4F:F1","expires_at":"2026-05-07 01:29:25"}
+[2026-05-07 01:19:38] PAIR_INIT {"mac":"02:3D:A8:AF:4F:F1","expires_at":"2026-05-07 01:29:38"}
+[2026-05-07 01:23:29] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://mventretenimento.top/"}
+[2026-05-07 01:24:05] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://mventretenimento.top/"}
+[2026-05-07 01:24:15] PAIR_INIT {"mac":"02:11:22:33:44:55","expires_at":"2026-05-07 01:34:15"}
+[2026-05-07 01:24:15] PAIR_INIT {"mac":"02:11:22:33:44:55","expires_at":"2026-05-07 01:34:15"}
+[2026-05-07 01:25:15] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://mventretenimento.top"}
+[2026-05-07 01:25:59] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:35:59"}
+[2026-05-07 01:26:11] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://mventretenimento.top"}
+[2026-05-07 01:27:02] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:37:02"}
+[2026-05-07 01:30:29] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:40:29"}
+[2026-05-07 01:30:48] PAIR_INIT {"mac":"02:AA:BB:CC:DD:EE","expires_at":"2026-05-07 01:40:48"}
+[2026-05-07 01:31:04] RECOVER_KEY_MISMATCH {"mac":"02:B3:9B:25:6C:B4"}
+[2026-05-07 01:31:09] RECOVER_OK {"mac":"02:B3:9B:25:6C:B4","user_id":1}
+[2026-05-07 01:32:10] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:42:10"}
+[2026-05-07 01:33:13] XTREAM_VALIDATE_OK {"base_url":"http://alphapublic.top","usuario":"759838615","exp_date":"1780887599"}
+[2026-05-07 01:33:43] ACTIVATE_SUCCESS {"mac":"02:AE:39:7F:55:B8","user_id":2,"username":"http://alphapublic.top/:759838615","dns":"http://alphapublic.top/","new_client":true}
+[2026-05-07 01:33:52] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:43:52"}
+[2026-05-07 01:33:58] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:43:58"}
+[2026-05-07 01:34:51] PAIR_INIT {"mac":"02:3B:78:66:33:73","expires_at":"2026-05-07 01:44:51"}
+[2026-05-07 01:35:08] PAIR_INIT {"mac":"02:AE:39:7F:55:B8","expires_at":"2026-05-07 01:45:08"}
+[2026-05-07 01:35:52] XTREAM_VALIDATE_ERROR {"reason":"bad_http_response","http_code":404,"body_prefix":"<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err","base_url":"http://gmtv75.top","usuario":"131628627"}
+[2026-05-07 01:36:06] XTREAM_VALIDATE_ERROR {"reason":"bad_http_response","http_code":404,"body_prefix":"<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err","base_url":"http://gmtv75.top","usuario":"131628627"}
+[2026-05-07 01:36:27] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha"}
+[2026-05-07 01:36:46] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha"}
+[2026-05-07 01:37:17] ACTIVATE_DNS_NOT_FOUND {"codigo":"nutu-4cm4-mhfa"}
+[2026-05-07 01:37:50] ACTIVATE_DNS_NOT_FOUND {"codigo":"02:3b:78:66:33:73"}
+[2026-05-07 01:38:40] PAIR_INIT {"mac":"02:3B:78:66:33:73","expires_at":"2026-05-07 01:48:40"}
+[2026-05-07 01:39:13] PAIR_INIT {"mac":"02:3B:78:66:33:73","expires_at":"2026-05-07 01:49:13"}
+[2026-05-07 01:52:48] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:02:48"}
+[2026-05-07 01:53:53] XTREAM_VALIDATE_ERROR {"reason":"bad_http_response","http_code":404,"body_prefix":"<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err","base_url":"http://mventretenimento.top","usuario":"225641225"}
+[2026-05-07 01:54:16] XTREAM_VALIDATE_ERROR {"reason":"bad_http_response","http_code":404,"body_prefix":"<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err","base_url":"http://mventretenimento.top","usuario":"225641225"}
+[2026-05-07 01:54:18] PAIR_INIT {"mac":"02:5C:34:A2:F3:DE","expires_at":"2026-05-07 02:04:18"}
+[2026-05-07 01:55:07] XTREAM_VALIDATE_OK {"base_url":"http://mventretenimento.top","usuario":"435546976","exp_date":"1778140308"}
+[2026-05-07 01:55:31] PAIR_INIT {"mac":"02:C2:86:7C:6D:85","expires_at":"2026-05-07 02:05:31"}
+[2026-05-07 01:55:40] PAIR_INIT {"mac":"02:5C:34:A2:F3:DE","expires_at":"2026-05-07 02:05:40"}
+[2026-05-07 01:56:13] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:06:13"}
+[2026-05-07 01:56:16] ACTIVATE_SUCCESS {"mac":"02:C2:86:7C:6D:85","user_id":3,"username":"http://mventretenimento.top/:435546976","dns":"http://mventretenimento.top/","new_client":true}
+[2026-05-07 01:56:34] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:06:34"}
+[2026-05-07 01:56:48] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:06:48"}
+[2026-05-07 01:56:59] PAIR_INIT {"mac":"02:C2:86:7C:6D:85","expires_at":"2026-05-07 02:06:59"}
+[2026-05-07 01:57:04] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:07:04"}
+[2026-05-07 01:57:21] PAIR_INIT {"mac":"02:7D:0B:62:26:9D","expires_at":"2026-05-07 02:07:21"}
+[2026-05-07 01:58:26] XTREAM_VALIDATE_OK {"base_url":"http://mventretenimento.top","usuario":"435546976","exp_date":"1778140308"}
+[2026-05-07 01:58:29] XTREAM_VALIDATE_ERROR {"reason":"bad_http_response","http_code":404,"body_prefix":"<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err","base_url":"http://mventretenimento.top","usuario":"225641225"}
+[2026-05-07 01:59:31] XTREAM_VALIDATE_OK {"base_url":"http://mventretenimento.top","usuario":"435546976","exp_date":"1778140308"}
+[2026-05-07 01:59:54] ACTIVATE_SUCCESS {"mac":"02:C2:86:7C:6D:85","user_id":3,"username":"http://mventretenimento.top/:435546976","dns":"http://mventretenimento.top/","new_client":false}
+[2026-05-07 02:00:10] PAIR_INIT {"mac":"02:C2:86:7C:6D:85","expires_at":"2026-05-07 02:10:10"}
+[2026-05-07 02:07:58] PAIR_INIT {"mac":"02:71:F2:EE:75:59","expires_at":"2026-05-07 02:17:58"}
+[2026-05-07 02:11:23] PAIR_INIT {"mac":"02:E8:37:F7:D9:49","expires_at":"2026-05-07 02:21:23"}
+[2026-05-07 02:12:41] XTREAM_VALIDATE_OK {"base_url":"http://alphapublic.top","usuario":"692304730","exp_date":"1778986799"}
+[2026-05-07 02:13:05] ACTIVATE_SUCCESS {"mac":"02:E8:37:F7:D9:49","user_id":4,"username":"http://alphapublic.top/get.php?username=692304730&password=446163520&type=m3u_plus&output=mpegts:692304730","dns":"http://alphapublic.top/get.php?username=692304730&password=446163520&type=m3u_plus&output=mpegts","new_client":true}
+[2026-05-07 02:17:58] PAIR_INIT {"mac":"02:C2:86:7C:6D:85","expires_at":"2026-05-07 02:27:58"}
+[2026-05-07 02:23:06] PAIR_INIT {"mac":"02:14:97:B7:F2:8D","expires_at":"2026-05-07 02:33:06"}
+[2026-05-07 02:23:19] PAIR_INIT {"mac":"02:54:05:8D:EA:AC","expires_at":"2026-05-07 02:33:19"}
+[2026-05-07 02:40:57] PAIR_INIT {"mac":"02:BC:23:F0:C5:F8","expires_at":"2026-05-07 02:50:57"}
+[2026-05-07 02:43:57] PAIR_INIT {"mac":"02:4C:55:F2:70:F2","expires_at":"2026-05-07 02:53:57"}
+[2026-05-07 02:47:48] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 02:53:57"}
+[2026-05-07 02:49:42] PAIR_INIT {"mac":"02:DB:3F:7A:F0:5C","expires_at":"2026-05-07 02:59:42"}
+[2026-05-07 02:51:26] PAIR_INIT {"mac":"02:1B:2E:A3:7D:3A","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:51:45] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 02:53:57"}
+[2026-05-07 02:52:46] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 02:53:57"}
+[2026-05-07 02:52:54] PAIR_INIT_LOCKED {"mac":"02:1B:2E:A3:7D:3A","status":"pending","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:53:00] PAIR_INIT_LOCKED {"mac":"02:1B:2E:A3:7D:3A","status":"pending","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:53:39] PAIR_INIT {"mac":"02:53:A4:56:9C:9C","expires_at":"2026-05-07 03:03:39"}
+[2026-05-07 02:53:49] PAIR_INIT_LOCKED {"mac":"02:53:A4:56:9C:9C","status":"pending","expires_at":"2026-05-07 03:03:39"}
+[2026-05-07 02:53:55] PAIR_INIT_LOCKED {"mac":"02:53:A4:56:9C:9C","status":"pending","expires_at":"2026-05-07 03:03:39"}
+[2026-05-07 02:53:58] PAIR_INIT_LOCKED {"mac":"02:1B:2E:A3:7D:3A","status":"pending","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:54:01] PAIR_INIT_LOCKED {"mac":"02:1B:2E:A3:7D:3A","status":"pending","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:54:10] PAIR_INIT_LOCKED {"mac":"02:1B:2E:A3:7D:3A","status":"pending","expires_at":"2026-05-07 03:01:26"}
+[2026-05-07 02:55:32] PAIR_INIT {"mac":"02:4C:55:F2:70:F2","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:56:14] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:56:18] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:56:24] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:56:39] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:58:42] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:59:06] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:59:32] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 02:59:43] PAIR_INIT_LOCKED {"mac":"02:4C:55:F2:70:F2","status":"pending","expires_at":"2026-05-07 03:05:32"}
+[2026-05-07 03:07:26] PAIR_INIT {"mac":"02:D3:F2:0D:2E:4A","expires_at":"2026-05-07 03:17:26"}
+[2026-05-07 03:10:22] PAIR_INIT_LOCKED {"mac":"02:D3:F2:0D:2E:4A","status":"pending","expires_at":"2026-05-07 03:17:26"}
+[2026-05-07 03:11:45] ACTIVATE_DNS_NOT_FOUND {"codigo":"0000"}
+[2026-05-07 03:11:55] ACTIVATE_DNS_NOT_FOUND {"codigo":"0000"}
+[2026-05-07 03:16:59] ACTIVATE_DNS_NOT_FOUND {"codigo":"0000"}
+[2026-05-07 03:17:18] ACTIVATE_DNS_NOT_FOUND {"codigo":"0000"}
+[2026-05-07 03:29:38] ACTIVATE_DNS_NOT_FOUND {"codigo":"1111"}
+[2026-05-07 03:29:44] ACTIVATE_DNS_NOT_FOUND {"codigo":"1111"}
+[2026-05-07 03:31:18] ACTIVATE_DNS_NOT_FOUND {"codigo":"1111"}
+[2026-05-07 03:31:28] ACTIVATE_DNS_NOT_FOUND {"codigo":"1111"}
+[2026-05-07 03:31:34] ACTIVATE_DNS_NOT_FOUND {"codigo":"1111"}
+[2026-05-07 03:33:29] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://universetexas.top/"}
+[2026-05-07 03:33:41] PAIR_INIT {"mac":"02:CB:4E:E1:C9:87","expires_at":"2026-05-07 03:43:41"}
+[2026-05-07 03:35:25] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://universetexas.top/"}
+[2026-05-07 03:35:40] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://universetexas.top/"}
+[2026-05-07 03:35:53] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://universetexas.top/"}
+[2026-05-07 04:07:01] PAIR_INIT {"mac":"02:F8:B8:51:D9:E9","expires_at":"2026-05-07 04:17:01"}
+[2026-05-07 04:07:05] PAIR_INIT {"mac":"02:5C:34:A2:F3:DE","expires_at":"2026-05-07 04:17:05"}
+[2026-05-07 05:05:35] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://universetexas.top/"}
+[2026-05-07 05:11:11] PAIR_INIT {"mac":"02:EF:68:E2:30:50","expires_at":"2026-05-07 05:21:11"}
+[2026-05-07 05:11:32] PAIR_INIT_LOCKED {"mac":"02:EF:68:E2:30:50","status":"pending","expires_at":"2026-05-07 05:21:11"}
+[2026-05-07 05:11:52] PAIR_INIT_LOCKED {"mac":"02:EF:68:E2:30:50","status":"pending","expires_at":"2026-05-07 05:21:11"}
+[2026-05-07 05:12:18] PAIR_INIT_LOCKED {"mac":"02:EF:68:E2:30:50","status":"pending","expires_at":"2026-05-07 05:21:11"}
+[2026-05-07 05:12:42] PAIR_INIT_LOCKED {"mac":"02:EF:68:E2:30:50","status":"pending","expires_at":"2026-05-07 05:21:11"}
+[2026-05-07 05:45:19] PAIR_INIT {"mac":"02:06:03:07:48:EE","expires_at":"2026-05-07 05:55:19"}
+[2026-05-07 05:45:21] PAIR_INIT_LOCKED {"mac":"02:06:03:07:48:EE","status":"pending","expires_at":"2026-05-07 05:55:19"}
+[2026-05-07 05:46:00] PAIR_INIT_LOCKED {"mac":"02:06:03:07:48:EE","status":"pending","expires_at":"2026-05-07 05:55:19"}
+[2026-05-07 06:28:33] PAIR_INIT {"mac":"02:08:BB:DA:42:97","expires_at":"2026-05-07 06:38:33"}
+[2026-05-07 06:28:43] PAIR_INIT_LOCKED {"mac":"02:08:BB:DA:42:97","status":"pending","expires_at":"2026-05-07 06:38:33"}
+[2026-05-07 07:14:34] PAIR_INIT {"mac":"02:06:03:07:48:EE","expires_at":"2026-05-07 07:24:34"}
+[2026-05-07 07:15:54] ACTIVATE_DNS_NOT_FOUND {"codigo":"dnlb-46r5-xr7t"}
+[2026-05-07 07:16:29] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://alphadex.top/"}
+[2026-05-07 07:16:51] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://alphadex.top/"}
+[2026-05-07 07:17:26] ACTIVATE_DNS_NOT_FOUND {"codigo":"02:06:03:07:48:ee"}
+[2026-05-07 08:54:34] PAIR_INIT {"mac":"02:D4:8A:9A:A5:0B","expires_at":"2026-05-07 09:04:34"}
+[2026-05-07 09:13:39] PAIR_INIT {"mac":"02:C2:86:7C:6D:85","expires_at":"2026-05-07 09:23:39"}
+[2026-05-07 10:02:40] PAIR_INIT {"mac":"02:6A:02:3C:A5:60","expires_at":"2026-05-07 10:12:40"}
+[2026-05-07 10:46:56] PAIR_INIT {"mac":"02:D4:8A:9A:A5:0B","expires_at":"2026-05-07 10:56:56"}
+[2026-05-07 11:42:04] PAIR_INIT {"mac":"02:80:39:80:EE:C7","expires_at":"2026-05-07 11:52:04"}
+[2026-05-07 11:47:21] PAIR_INIT {"mac":"02:98:0A:09:A6:05","expires_at":"2026-05-07 11:57:21"}
+[2026-05-07 12:19:37] PAIR_INIT {"mac":"02:B6:00:1A:B7:D6","expires_at":"2026-05-07 12:29:37"}
+[2026-05-07 12:26:32] PAIR_INIT {"mac":"02:42:9D:76:DB:39","expires_at":"2026-05-07 12:36:32"}
+[2026-05-07 12:26:53] PAIR_INIT_LOCKED {"mac":"02:B6:00:1A:B7:D6","status":"pending","expires_at":"2026-05-07 12:29:37"}
+[2026-05-07 12:29:32] ACTIVATE_DNS_NOT_FOUND {"codigo":"02:3b:78:66:33:73"}
+[2026-05-07 12:30:56] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://alphapublic.top/"}
+[2026-05-07 12:31:56] ACTIVATE_DNS_NOT_FOUND {"codigo":"meumelhor"}
+[2026-05-07 12:31:57] PAIR_INIT {"mac":"02:7B:23:6E:38:43","expires_at":"2026-05-07 12:41:57"}
+[2026-05-07 12:32:09] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha01"}
+[2026-05-07 12:32:56] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha01"}
+[2026-05-07 12:34:45] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha01"}
+[2026-05-07 12:35:16] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha01"}
+[2026-05-07 12:35:16] ACTIVATE_DNS_NOT_FOUND {"codigo":"02:3b:78:66:33:73"}
+[2026-05-07 12:35:18] ACTIVATE_DNS_NOT_FOUND {"codigo":"http://alphapublic.top/get.php?username=bryan8943&password=258444588&type=m3u_plus&output=mpegts"}
+[2026-05-07 12:36:02] ACTIVATE_DNS_NOT_FOUND {"codigo":"ql4e-8elq-nywt"}
+[2026-05-07 12:37:07] ACTIVATE_DNS_NOT_FOUND {"codigo":"mpegts"}
+[2026-05-07 12:37:49] ACTIVATE_DNS_NOT_FOUND {"codigo":"alpha01"}
+[2026-05-07 12:38:16] ACTIVATE_DNS_NOT_FOUND {"codigo":"bryan8943"}
+[2026-05-07 12:38:36] PAIR_INIT_LOCKED {"mac":"02:7B:23:6E:38:43","status":"pending","expires_at":"2026-05-07 12:41:57"}
+[2026-05-07 12:39:15] PAIR_INIT {"mac":"02:1F:1E:01:18:08","expires_at":"2026-05-07 12:49:15"}
+[2026-05-07 12:42:37] ACTIVATE_DNS_NOT_FOUND {"codigo":"meumelhor"}
+[2026-05-07 12:42:52] ACTIVATE_DNS_NOT_FOUND {"codigo":"meumelhor"}
+[2026-05-07 12:44:51] PAIR_INIT {"mac":"02:8A:62:C3:BF:93","expires_at":"2026-05-07 12:54:51"}
+[2026-05-07 13:18:11] PAIR_INIT {"mac":"02:F1:39:EB:33:D9","expires_at":"2026-05-07 13:28:11"}
+[2026-05-07 13:18:37] PAIR_INIT {"mac":"02:2B:96:21:4B:97","expires_at":"2026-05-07 13:28:37"}
+[2026-05-07 13:19:45] PAIR_INIT_LOCKED {"mac":"02:2B:96:21:4B:97","status":"pending","expires_at":"2026-05-07 13:28:37"}
+[2026-05-07 13:21:09] PAIR_INIT_LOCKED {"mac":"02:2B:96:21:4B:97","status":"pending","expires_at":"2026-05-07 13:28:37"}
+[2026-05-07 13:31:34] PAIR_INIT {"mac":"02:F0:8D:84:BB:8B","expires_at":"2026-05-07 13:41:34"}
+[2026-05-07 13:32:27] PAIR_INIT_LOCKED {"mac":"02:F0:8D:84:BB:8B","status":"pending","expires_at":"2026-05-07 13:41:34"}
+[2026-05-07 13:49:29] PAIR_INIT {"mac":"02:3C:AD:D5:A9:1D","expires_at":"2026-05-07 13:59:29"}
+[2026-05-07 13:53:29] PAIR_INIT {"mac":"02:71:F2:EE:75:59","expires_at":"2026-05-07 14:03:29"}
+[2026-05-07 13:54:40] PAIR_INIT_LOCKED {"mac":"02:71:F2:EE:75:59","status":"pending","expires_at":"2026-05-07 14:03:29"}
+[2026-05-07 13:54:51] PAIR_INIT_LOCKED {"mac":"02:71:F2:EE:75:59","status":"pending","expires_at":"2026-05-07 14:03:29"}
+[2026-05-07 14:04:09] PAIR_INIT {"mac":"02:4C:A0:D9:BD:F9","expires_at":"2026-05-07 14:14:09"}
+[2026-05-07 14:08:36] PAIR_INIT {"mac":"02:ED:69:DC:F6:4E","expires_at":"2026-05-07 14:18:36"}
+[2026-05-07 14:13:19] PAIR_INIT_LOCKED {"mac":"02:4C:A0:D9:BD:F9","status":"pending","expires_at":"2026-05-07 14:14:09"}
+[2026-05-07 14:15:11] PAIR_INIT {"mac":"02:4C:A0:D9:BD:F9","expires_at":"2026-05-07 14:25:11"}
+[2026-05-07 14:18:52] PAIR_INIT {"mac":"02:ED:69:DC:F6:4E","expires_at":"2026-05-07 14:28:52"}
+[2026-05-07 14:21:23] ACTIVATE_DNS_NOT_FOUND {"codigo":"0000"}
+[2026-05-07 14:21:38] PAIR_INIT {"mac":"02:71:5C:0B:FE:F3","expires_at":"2026-05-07 14:31:38"}
+[2026-05-07 14:23:11] ACTIVATE_DNS_NOT_FOUND {"codigo":"ab6j-eq63-9yze"}
+[2026-05-07 14:24:09] ACTIVATE_DNS_NOT_FOUND {"codigo":"ab6j-eq63-9yze"}
+[2026-05-07 14:24:55] ACTIVATE_DNS_NOT_FOUND {"codigo":"https://painel-ios.alphabrrevenda.top/activate.php"}
+[2026-05-07 14:25:13] ACTIVATE_DNS_NOT_FOUND {"codigo":"https://painel-ios.alphabrrevenda.top/activate.php"}
+[2026-05-07 14:29:12] PAIR_INIT {"mac":"02:CB:F5:0D:0A:AF","expires_at":"2026-05-07 14:39:12"}
+[2026-05-07 14:29:22] PAIR_INIT_LOCKED {"mac":"02:71:5C:0B:FE:F3","status":"pending","expires_at":"2026-05-07 14:31:38"}
+[2026-05-07 14:29:52] PAIR_INIT_LOCKED {"mac":"02:CB:F5:0D:0A:AF","status":"pending","expires_at":"2026-05-07 14:39:12"}
+[2026-05-07 14:37:05] PAIR_INIT {"mac":"02:A8:B1:22:D4:CA","expires_at":"2026-05-07 14:47:05"}
+[2026-05-07 14:53:12] PAIR_INIT {"mac":"02:9D:C5:B1:29:74","expires_at":"2026-05-07 15:03:12"}
+[2026-05-07 14:54:35] PAIR_INIT_LOCKED {"mac":"02:9D:C5:B1:29:74","status":"pending","expires_at":"2026-05-07 15:03:12"}
+[2026-05-07 14:59:41] PAIR_INIT_LOCKED {"mac":"02:9D:C5:B1:29:74","status":"pending","expires_at":"2026-05-07 15:03:12"}
+[2026-05-07 15:00:03] PAIR_INIT {"mac":"02:EF:5A:1D:20:CA","expires_at":"2026-05-07 15:10:03"}
+[2026-05-07 15:00:24] PAIR_INIT_LOCKED {"mac":"02:EF:5A:1D:20:CA","status":"pending","expires_at":"2026-05-07 15:10:03"}
+[2026-05-07 15:00:32] PAIR_INIT_LOCKED {"mac":"02:EF:5A:1D:20:CA","status":"pending","expires_at":"2026-05-07 15:10:03"}
+[2026-05-07 15:01:18] PAIR_INIT_LOCKED {"mac":"02:EF:5A:1D:20:CA","status":"pending","expires_at":"2026-05-07 15:10:03"}
+[2026-05-07 15:01:53] PAIR_INIT_LOCKED {"mac":"02:EF:5A:1D:20:CA","status":"pending","expires_at":"2026-05-07 15:10:03"}
+[2026-05-07 15:03:12] PAIR_INIT_LOCKED {"mac":"02:9D:C5:B1:29:74","status":"pending","expires_at":"2026-05-07 15:03:12"}
+[2026-05-07 15:04:11] PAIR_INIT {"mac":"02:9D:C5:B1:29:74","expires_at":"2026-05-07 15:14:11"}
+[2026-05-07 15:11:41] PAIR_INIT {"mac":"02:AC:E0:2B:62:F0","expires_at":"2026-05-07 15:21:41"}
+[2026-05-07 15:14:36] PAIR_INIT_LOCKED {"mac":"02:AC:E0:2B:62:F0","status":"pending","expires_at":"2026-05-07 15:21:41"}
+[2026-05-07 15:18:35] PAIR_INIT_LOCKED {"mac":"02:AC:E0:2B:62:F0","status":"pending","expires_at":"2026-05-07 15:21:41"}
+[2026-05-07 15:19:10] PAIR_INIT_LOCKED {"mac":"02:AC:E0:2B:62:F0","status":"pending","expires_at":"2026-05-07 15:21:41"}
+[2026-05-07 15:32:59] PAIR_INIT {"mac":"02:F2:51:B0:00:E6","expires_at":"2026-05-07 15:42:59"}
+[2026-05-07 15:33:16] PAIR_INIT_LOCKED {"mac":"02:F2:51:B0:00:E6","status":"pending","expires_at":"2026-05-07 15:42:59"}
+[2026-05-07 15:36:19] PAIR_INIT {"mac":"02:72:BA:33:9B:CD","expires_at":"2026-05-07 15:46:19"}
+[2026-05-07 15:39:17] PAIR_INIT {"mac":"02:60:AC:A9:4E:B3","expires_at":"2026-05-07 15:49:17"}
+[2026-05-07 15:52:12] PAIR_INIT {"mac":"02:23:C4:75:FF:C6","expires_at":"2026-05-07 16:02:12"}
+[2026-05-07 15:52:34] PAIR_INIT_LOCKED {"mac":"02:23:C4:75:FF:C6","status":"pending","expires_at":"2026-05-07 16:02:12"}
+[2026-05-07 16:15:42] PAIR_INIT {"mac":"02:F6:92:D9:83:CD","expires_at":"2026-05-07 16:25:42"}
+[2026-05-07 16:15:50] PAIR_INIT_LOCKED {"mac":"02:F6:92:D9:83:CD","status":"pending","expires_at":"2026-05-07 16:25:42"}
+[2026-05-07 16:16:54] PAIR_INIT_LOCKED {"mac":"02:F6:92:D9:83:CD","status":"pending","expires_at":"2026-05-07 16:25:42"}
+[2026-05-07 16:22:49] PAIR_INIT {"mac":"02:7E:72:1A:ED:81","expires_at":"2026-05-07 16:32:49"}
+[2026-05-07 16:23:10] PAIR_INIT_LOCKED {"mac":"02:7E:72:1A:ED:81","status":"pending","expires_at":"2026-05-07 16:32:49"}
+[2026-05-07 16:33:37] PAIR_INIT {"mac":"02:F6:92:D9:83:CD","expires_at":"2026-05-07 16:43:37"}
+[2026-05-07 16:34:32] ACTIVATE_DNS_NOT_FOUND {"codigo":"xua9-n2lr-nyhg"}
+[2026-05-07 16:37:06] PAIR_INIT {"mac":"02:11:22:33:44:55","expires_at":"2026-05-07 16:47:06"}
+[2026-05-07 16:38:11] PAIR_INIT {"mac":"02:E7:96:0B:F8:BC","expires_at":"2026-05-07 16:48:11"}
+[2026-05-07 16:41:16] XTREAM_VALIDATE_OK {"base_url":"http://livebr.top:80","usuario":"testeapp","exp_date":"2147483647"}
+[2026-05-07 17:05:10] PAIR_INIT {"mac":"02:11:22:33:44:77","expires_at":"2026-05-07 17:15:10"}

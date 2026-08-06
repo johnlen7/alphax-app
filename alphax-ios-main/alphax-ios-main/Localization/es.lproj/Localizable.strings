@@ -1,0 +1,383 @@
+/* Disclaimer (first launch) */
+"disclaimer.heading" = "Términos de Uso";
+"disclaimer.body_1" = "AlphaX es una aplicación de reproducción multimedia. No aloja, transmite ni almacena ningún contenido multimedia.";
+"disclaimer.body_2" = "Los usuarios son responsables de asegurar que tienen el derecho legal de acceder a cualquier contenido que reproduzcan a través de esta aplicación. AlphaX no respalda, verifica ni asume responsabilidad por la legalidad de ninguna fuente multimedia.";
+"disclaimer.body_3" = "Al utilizar esta aplicación, usted confirma que solo accederá a contenido para el cual posee los derechos o licencias apropiados.";
+"disclaimer.agree_prefix" = "Al continuar, aceptas estos términos.";
+"disclaimer.accept" = "ACEPTAR Y CONTINUAR";
+
+/* Login */
+"login.enter" = "INICIAR SESIÓN";
+"login.user" = "Usuario";
+"login.pass" = "Contraseña";
+"login.code" = "Código de cuenta";
+"login.code_placeholder" = "Ingrese su código";
+"login.code_optional" = "Opcional";
+"login.helper" = "";
+"login.server_url" = "URL del Servidor";
+"login.error_code_required" = "Indique el código de cuenta.";
+"login.error_user_required" = "Indique el usuario.";
+"login.error_pass_required" = "Indique la contraseña.";
+"login.error_url_required" = "Indique la URL del servidor.";
+"login.error_xtream_failed" = "No se pudo conectar al servidor. Verifique la URL y las credenciales.";
+"login.error_server_not_authorized" = "Este servidor no está autorizado. Contacte al soporte.";
+"login.session_refresh_failed" = "No se pudo validar su sesión ahora. Inténtelo nuevamente.";
+"login.session_expired" = "Su sesión expiró. Inicie sesión nuevamente.";
+"login.restore_session" = "Entrar con cuenta guardada";
+"login.error_invalid_response" = "Respuesta inválida del servidor.";
+"login.error_incomplete_credentials" = "Credenciales del servidor incompletas.";
+
+/* Home */
+"home.live" = "En vivo";
+"home.movies" = "Películas";
+"home.series" = "Series";
+"home.search" = "Buscar";
+"home.favorites" = "Favoritos";
+"home.continue" = "Continuar";
+"home.account" = "Cuenta de usuario";
+"home.settings" = "Configuración";
+"home.reload" = "Recargar";
+"home.logout" = "Cerrar sesión";
+"home.changelist" = "Cambiar servidor";
+"home.title" = "Inicio";
+
+/* Account */
+"account.title" = "Cuenta";
+"account.user" = "Usuario";
+"account.status" = "Estado";
+"account.expires" = "Fecha de expiración";
+"account.active" = "Conexiones activas";
+"account.max" = "Máx. conexiones";
+"account.created" = "Fecha de creación";
+
+/* Live */
+"live.categories" = "Categorías";
+"live.all" = "Todos";
+"live.favorites" = "Favoritos";
+"live.recents" = "Recientes";
+"live.select" = "Seleccione un canal";
+"live.search" = "Buscar canales...";
+"live.noepg" = "Sin programación";
+"live.categories_toggle" = "Categorías";
+"live.channels_toggle" = "Canales";
+"live.category_fallback" = "Categoría %@";
+"live.favorite_add" = "Agregar a favoritos";
+"live.favorite_done" = "En favoritos";
+"live.favorite_added" = "Canal agregado a favoritos.";
+"live.favorite_removed" = "Canal eliminado de favoritos.";
+"live.favorite_label" = "Favorito";
+"live.add_favorite_label" = "Agregar a favoritos";
+"live.watch_now" = "Ver Ahora";
+"live.remove_favorite_a11y" = "Eliminar de favoritos";
+"live.add_favorite_a11y" = "Agregar a favoritos";
+"live.no_channels" = "No se encontraron canales";
+"live.retry" = "Reintentar";
+"live.info.now" = "Ahora:";
+"live.info.next" = "Próximo:";
+
+/* Movies */
+"movies.search" = "Buscar películas...";
+"movies.empty" = "No hay películas en esta categoría.";
+"movies.sort.name" = "Nombre";
+"movies.sort.rating" = "Valoración";
+"movies.sort.added" = "Añadido";
+"category.all" = "Todos";
+"category.recent" = "Recientes";
+
+/* Series */
+"series.search" = "Buscar series...";
+"series.empty" = "No hay series en esta categoría.";
+
+/* Detail */
+"detail.watch" = "Ver";
+"detail.continue" = "Continuar";
+"detail.trailer" = "Tráiler";
+"detail.synopsis" = "Sinopsis";
+"detail.cast" = "Reparto";
+"detail.director" = "Director";
+"detail.season" = "Temporada";
+"detail.episodes" = "Episodios";
+"detail.episode_prefix" = "Episodio";
+"detail.next_episode" = "SIGUIENTE";
+"detail.mark_watched" = "Marcar como visto";
+"detail.mark_unwatched" = "Marcar como no visto";
+"detail.mark_all_up_to" = "Marcar todos hasta aquí";
+"detail.preparing_video" = "Preparando vídeo...";
+"continue_watching.title" = "Seguir Viendo";
+"player.cancel_autoplay" = "Cancelar";
+
+/* Search */
+"search.placeholder" = "Buscar canales, películas, series...";
+"search.button" = "Buscar";
+"search.searching" = "Buscando...";
+"search.results" = "resultados";
+"search.noresults" = "No se encontraron resultados.";
+"search.hint" = "Escriba para buscar todo el contenido.";
+"action.retry" = "Reintentar";
+"action.cancel" = "Cancelar";
+"error.load_failed" = "No se pudo cargar. Intente de nuevo.";
+
+/* Favorites */
+"favorites.title" = "Favoritos";
+"favorites.empty" = "Aún no hay favoritos.";
+"favorites.retry" = "Intentar de nuevo";
+"favorites.offline" = "Estás sin conexión. Conéctate a internet para ver tus favoritos.";
+
+/* Continue Watching */
+"continue.title" = "Continuar viendo";
+"continue.empty" = "No hay contenido en curso.";
+"continue.remove" = "Eliminar";
+
+/* New Episodes */
+"novidades.title" = "Novedades";
+"novidades.empty" = "No hay episodios nuevos por el momento.";
+"novidades.badge" = "NUEVO";
+
+/* Settings */
+"settings.parental" = "Control Parental";
+"settings.language" = "Cambiar idioma";
+"settings.orientation" = "Orientación de pantalla";
+"settings.orientation.landscape" = "Horizontal";
+"settings.orientation.portrait" = "Vertical";
+"settings.title" = "Configuración";
+"settings.clearcache" = "Limpar caché";
+"settings.cache_cleared" = "Caché limpiado.";
+"settings.about" = "Acerca de";
+"settings.version" = "Versión";
+"settings.layout" = "Cambiar diseño";
+"settings.layout.standard" = "Estándar";
+"settings.layout.compact" = "Compacto";
+"settings.stream_format" = "Formato de transmisión";
+"settings.stream_format.auto" = "Automático";
+"settings.stream_format.m3u8" = "HLS (m3u8)";
+"settings.stream_format.ts" = "TS";
+"settings.stream_format.mp4" = "MP4";
+"settings.player_type" = "Tipo de Reproductor";
+"settings.player_type.native" = "Nativo (iOS)";
+"settings.player_type.vlc" = "VLC (Universal)";
+"settings.time_format" = "Formato de hora";
+"settings.time_format.24" = "24 horas";
+"settings.time_format.12" = "12 horas";
+"settings.subtitle" = "Subtítulos";
+"settings.subtitle.enabled" = "Activar subtítulos";
+"settings.subtitle.language" = "Idioma preferido";
+"settings.subtitle.auto" = "Automático";
+"settings.playback_mode" = "Modo de reproducción";
+"settings.playback_mode.auto" = "Automático";
+"settings.playback_mode.manual" = "Manual";
+"settings.playback_mode.locked_for_stability" = "El modo manual está desactivado temporalmente para estabilidad de pruebas.";
+"settings.hide.live" = "Ocultar categorías en vivo";
+"settings.hide.vod" = "Ocultar categorías de películas";
+"settings.hide.series" = "Ocultar categorías de series";
+"settings.clear_history_channels" = "Borrar historial de canales";
+"settings.clear_history_movies" = "Borrar historial de películas";
+"settings.clear_history_series" = "Borrar historial de series";
+"settings.clear_history" = "Borrar historial";
+"settings.history_cleared_channels" = "Historial de canales borrado.";
+"settings.history_cleared_movies" = "Historial de películas borrado.";
+"settings.history_cleared_series" = "Historial de series borrado.";
+"settings.history_cleared" = "Historial borrado.";
+"settings.change_playlist" = "Cambiar servidor";
+"settings.reload_now" = "Actualizar ahora";
+"settings.reloaded" = "Sesión actualizada.";
+"settings.catalog_reloaded" = "Catálogo actualizado.";
+"settings.category.none" = "No hay categorías disponibles.";
+"settings.category.hide_all" = "Ocultar todo";
+"settings.category.show_all" = "Mostrar todo";
+"settings.device_mac" = "ID del dispositivo";
+"settings.device_key" = "Clave del dispositivo";
+
+/* Catalog Reload */
+"catalog.reload.starting" = "Preparando actualización del catálogo...";
+"catalog.reload.clearing" = "Limpiando caché y datos locales...";
+"catalog.reload.movies" = "Descargando catálogo de películas...";
+"catalog.reload.series" = "Descargando catálogo de series...";
+"catalog.reload.live" = "Descargando catálogo de canales en vivo...";
+"catalog.reload.done" = "Catálogo actualizado correctamente.";
+
+/* Player */
+"player.retry" = "Intentar de nuevo";
+"player.error.network" = "Error de conexión. Verifique su red.";
+"player.error.stream" = "Error al cargar contenido.";
+"player.live_badge" = "EN VIVO";
+"player.replay" = "Reproducir de nuevo";
+"player.back_to_catalog" = "Volver al catálogo";
+"player.next_episode" = "Siguiente episodio";
+"player.next_in_seconds" = "en %d segundos";
+"epg.no_schedule" = "Sin programación disponible";
+"epg.loading" = "Cargando...";
+"player.ratio.fit" = "Ajustar";
+"player.ratio.fill" = "Rellenar";
+"player.ratio.stretch" = "Estirar";
+"player.subtitle.off" = "Subtítulos Off";
+"player.subtitle.label" = "Subtítulos";
+"player.subtitle.choose" = "Elegir Subtítulo";
+"player.settings.label" = "Configuración de reproducción";
+"player.settings.title" = "Configuración del reproductor";
+"player.settings.speed" = "Velocidad de reproducción";
+"player.settings.audio" = "Pista de audio";
+"player.settings.done" = "Listo";
+"player.airplay.label" = "AirPlay";
+"player.recovering" = "Reconectando... intento %d (%ds)";
+"player.status.connecting" = "Conectando...";
+"player.status.buffering" = "Cargando...";
+"player.status.trying_another" = "Probando otra fuente...";
+
+/* Network */
+"network.invalid_response" = "Respuesta inválida";
+"network.offline" = "Sin conexión a internet";
+"network.online_restored" = "Conexión restablecida";
+
+/* Settings */
+"settings.privacy" = "Política de Privacidad";
+
+/* Accessibility */
+"accessibility.back" = "Volver";
+"accessibility.play" = "Reproducir";
+"accessibility.pause" = "Pausar";
+"accessibility.selected" = "seleccionado";
+"accessibility.unrated" = "sin calificación";
+"accessibility.open_details_hint" = "Toque dos veces para abrir detalles";
+"settings.language.system_hint" = "Automático por iOS. Idioma actual: %@";
+
+/* Login mode labels */
+"login.mode.activation" = "Inicio de Sesión";
+"login.mode.xtream" = "Servidor de Medios";
+"login.mode.mac" = "ID del Dispositivo";
+
+/* Playlist M3U login */
+"login.mode.playlist" = "M3U";
+"login.playlist_url" = "URL de la Playlist M3U";
+"login.playlist_hint" = "Pega la URL M3U completa. El servidor, usuario y contraseña se extraerán automáticamente.";
+"login.error_playlist_required" = "Ingresa la URL de la playlist M3U.";
+"login.error_playlist_invalid" = "URL de playlist inválida. Verifica el formato.";
+"login.error_playlist_no_creds" = "La URL no contiene usuario y contraseña. Verifica el enlace.";
+
+/* Device ID login */
+"login.mac_device_label" = "ID del dispositivo";
+"login.mac_hint" = "Comparte este ID con tu proveedor de servicio para registro. Después del registro, toca ENTRAR.";
+"login.mac_not_registered" = "Dispositivo aún no registrado. Contacte a su proveedor de servicio.";
+"login.error_mac_unavailable" = "No se pudo obtener el ID del dispositivo.";
+
+/* Trial */
+"trial.days_remaining" = "Prueba: %d día(s) restante(s)";
+
+/* Account Required */
+"activation.title" = "Cuenta Necesaria";
+"activation.body" = "Inicie sesión con su cuenta para continuar usando la app.";
+"activation.step1" = "Visite nuestro sitio web";
+"activation.step2" = "Cree su cuenta";
+"activation.step3" = "Registre su dispositivo";
+"activation.step4" = "Complete el registro";
+"activation.mac_label" = "ID del Dispositivo";
+"activation.open_website" = "Abrir Sitio Web";
+"activation.enter_code" = "Tengo un Código de Cuenta";
+
+/* Demo Mode — placeholder catalog shown before any media server is configured */
+"demo.category.format" = "Categoría %d";
+"demo.channel.format" = "Canal %d";
+"demo.movie.format" = "Película %d";
+"demo.series.format" = "Serie %d";
+"demo.vod.cat.action" = "Acción";
+"demo.vod.cat.comedy" = "Comedia";
+"demo.vod.cat.drama" = "Drama";
+"demo.vod.cat.documentary" = "Documental";
+"demo.vod.cat.family" = "Familia";
+"demo.vod.cat.animation" = "Animación";
+"demo.vod.cat.scifi" = "Ciencia Ficción";
+"demo.vod.cat.classics" = "Clásicos";
+"demo.series.cat.drama" = "Drama";
+"demo.series.cat.comedy" = "Comedia";
+"demo.series.cat.scifi" = "Ciencia Ficción";
+"demo.series.cat.kids" = "Infantil";
+"demo.series.cat.documentary" = "Documental";
+"demo.series.cat.mystery" = "Misterio";
+"demo.detail.plot" = "Este es un elemento de demostración. Conecte su servidor de medios para acceder al catálogo real.";
+"demo.detail.cast" = "Reparto no disponible en modo demostración.";
+"demo.detail.director" = "Dirección no disponible en modo demostración.";
+"demo.detail.genre" = "Demostración";
+"demo.player.live_badge" = "EN VIVO";
+"demo.player.description" = "Esta es una vista previa del reproductor. Configure un servidor de medios para reproducir contenido real.";
+"demo.epg.program.format" = "Programa de demostración %d";
+"demo.epg.description" = "Ejemplo de sinopsis mostrada por la guía de programación.";
+"demo.mode.banner" = "Modo demostración · Toca para configurar tu servidor";
+
+/* Home / Settings — server configuration */
+"home.configure_server" = "Configurar servidor de medios";
+"settings.configure_server" = "Configurar servidor de medios";
+
+/* Accessibility */
+"accessibility.close" = "Cerrar";
+
+/* Login — renamed label for generic media server mode (Xtream-compatible) */
+"login.mode.media_server" = "Servidor de medios";
+
+
+/* ─── Activation: Paywall ─────────────────────────────────────────────── */
+"paywall.title" = "Bienvenido a AlphaX";
+"paywall.subtitle" = "Reproductor multimedia universal. Usa tus propias listas y servidores.";
+"paywall.start_trial" = "Iniciar prueba gratis de 7 días";
+"paywall.unlock" = "Desbloquear AlphaX";
+"paywall.restore" = "Restaurar compra";
+"paywall.sign_in_link" = "¿Ya tienes cuenta? Iniciar sesión";
+"paywall.legal" = "Sin suscripción. Pago único procesado por Apple.";
+
+/* ─── Activation: Sign In (panel pairing) ────────────────────────────── */
+"signin.title" = "Iniciar sesión";
+"signin.subtitle" = "Usa el identificador siguiente para autorizar este dispositivo en tu cuenta.";
+"signin.device_id_label" = "Identificador del dispositivo";
+"signin.copy" = "Copiar";
+"signin.waiting" = "Esperando autorización…";
+"signin.still_waiting" = "Aún esperando — revisa tu cuenta en la web.";
+"signin.expired" = "Sesión expirada. Pulsa Cancelar y vuelve a intentarlo.";
+"signin.timeout" = "Tiempo agotado. Pulsa Cancelar y vuelve a intentarlo.";
+"signin.error_invalid_response" = "Respuesta inválida. Pulsa Cancelar y vuelve a intentarlo.";
+"signin.how_to_title" = "Cómo autorizar:";
+"signin.step_1" = "Abre la dirección mostrada en esta pantalla en un navegador.";
+"signin.step_2" = "En \"Activar dispositivo\", introduce el ID y la clave anteriores.";
+"signin.step_3" = "Espera la confirmación automática en esta pantalla.";
+
+/* ─── Common ─────────────────────────────────────────────────────────── */
+"common.cancel" = "Cancelar";
+
+/* ─── Trial banner ────────────────────────────────────────────────────── */
+"trial.banner.days_left_format" = "%d días restantes de la prueba gratis";
+"trial.banner.last_day" = "Último día de la prueba gratis";
+"trial.banner.cta" = "Desbloquear";
+
+/* ─── IAP errors ─────────────────────────────────────────────────────── */
+"iap.error_no_product" = "Producto no disponible. Inténtalo en unos instantes.";
+"iap.error_no_purchase_to_restore" = "No se encontró ninguna compra en este ID de Apple.";
+
+/* ─── Panel client errors ────────────────────────────────────────────── */
+"panel.error_not_configured" = "Servidor de activación no configurado.";
+"panel.error_invalid_response" = "Respuesta inválida del servidor.";
+"panel.error_server_format" = "Error del servidor (HTTP %d).";
+"panel.error_decoding_format" = "Error procesando la respuesta: %@";
+"signin.activation_key_label" = "Clave de activación";
+"signin.pending_approval" = "Esperando aprobación del administrador.";
+"common.back" = "Volver";
+"settings.activation_section" = "ACTIVACIÓN";
+"settings.show_activation_info" = "Mostrar datos de activación";
+"settings.signout_panel" = "Cerrar sesión de esta cuenta";
+"settings.signed_out" = "Dispositivo desconectado.";
+"settings.activation.iap" = "Desbloqueado vía App Store";
+"settings.activation.panel" = "Conectado al panel";
+"settings.activation.trial_one" = "Prueba gratis · 1 día restante";
+"settings.activation.trial_other_format" = "Prueba gratis · %d días restantes";
+"settings.activation.locked" = "No activado";
+"settings.refresh_activation" = "Actualizar datos de activación";
+"settings.refreshed" = "Datos actualizados.";
+"signin.activation_url_copy" = "Copiar dirección de activación";
+"signin.activation_url_copied" = "¡Dirección copiada!";
+"signin.activation_url_hint" = "Pégala en tu navegador para autorizar este dispositivo.";
+"account.section.activation" = "ACTIVACIÓN";
+"account.section.server" = "SERVIDOR DE MEDIOS";
+"account.activation_status" = "Estado";
+"account.device_id" = "ID del dispositivo";
+"account.linked_account" = "Cuenta vinculada";
+"account.access_expires" = "Acceso expira el";
+"account.allowed_inputs" = "Métodos permitidos";
+"account.input.m3u_url" = "URL M3U";
+"account.input.m3u_upload" = "Subir M3U";
+"account.input.xtream" = "Servidor Xtream";

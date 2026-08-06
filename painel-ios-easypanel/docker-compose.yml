@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  painel:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      # Dados persistentes: bancos SQLite ficam aqui, código PHP é atualizado pelo entrypoint
+      - painel_api:/var/www/html/api
+      # Logos e imagens personalizadas
+      - painel_img_logo:/var/www/html/img/logo
+      - painel_img_custom:/var/www/html/img_custom
+      # Splashscreens
+      - painel_splashscreen:/var/www/html/splashscreen
+      # Uploads usados por ativações AlphaX
+      - painel_uploads:/var/www/html/uploads
+    restart: unless-stopped
+
+volumes:
+  painel_api:
+    name: painel_api
+  painel_img_logo:
+    name: painel_img_logo
+  painel_img_custom:
+    name: painel_img_custom
+  painel_splashscreen:
+    name: painel_splashscreen
+  painel_uploads:
+    name: painel_uploads

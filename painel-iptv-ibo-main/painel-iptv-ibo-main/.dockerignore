@@ -1,0 +1,9 @@
+.git
+.gitignore
+error_log
+api/errorlog.txt
+api/_debug_*.json
+api/*.db
+api/db/*.db
+api/newads/*.db
+*.zip

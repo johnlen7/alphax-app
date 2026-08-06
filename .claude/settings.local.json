@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone *)",
+      "Bash(ssh *)",
+      "Bash(where sshpass *)",
+      "Bash(where putty *)",
+      "Bash(where plink *)",
+      "Bash(C:\\\\Program Files\\\\PuTTY\\\\plink.exe *)"
+    ]
+  }
+}

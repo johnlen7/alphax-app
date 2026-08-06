@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Program Files\\\\PuTTY\\\\plink.exe\" -V 2>&1)",
+      "PowerShell(Get-Command plink -ErrorAction SilentlyContinue)",
+      "PowerShell(& \"C:\\\\Program Files\\\\PuTTY\\\\plink.exe\" -ssh root@109.104.155.114 -pw \"jlw2B5HU2nU7uwZdwE8f\" -batch \"echo CONNECTED && ls /var/www/html/ 2>/dev/null | head -20 && echo '---DISK---' && df -h 2>/dev/null | head -5 && echo '---GIT---' && ls /var/www/html/.git 2>/dev/null && echo 'has git' || echo 'no git'\" 2>&1)"
+    ]
+  }
+}

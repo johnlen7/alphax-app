@@ -1,0 +1,67 @@
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+*.xcworkspace
+!default.xcworkspace
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Build artifacts
+build-sim/
+apk/
+
+# Development/debug files not for distribution
+*.txt
+!README.md
+prints/
+_backups*/
+painel-ios/
+solucao-*/
+codex-originais/
+claude-originais/
+cgeminioriginais/
+player-files.zip
+simulator_screenshot_*.png
+Captura de Tela*.png
+
+# Internal docs
+AUDITORIA*.md
+PLANO*.md
+DESIGN-SPEC*.md
+PLAYBACK_STATUS.md
+CHECKLIST*.md
+licenca*.md
+.claude/

@@ -1,0 +1,143 @@
+/*
+ * ONBR Player — Legacy compatibility bridge.
+ *
+ * Loaded AFTER sb-admin-*.css to make sure the premium shell
+ * (onbr-shell, onbr-sidebar, onbr-topbar) always wins over
+ * Bootstrap/SB-Admin legacy styles, while the page body content
+ * still uses those older styles until each page is migrated.
+ *
+ * Scope rule: overrides target top-level tokens and the new shell.
+ * Legacy page content inside .onbr-content__body keeps its current look.
+ *
+ * This file should be removed during Phase 7 (Limpeza) along with the
+ * SB-Admin and alphax-override stylesheets.
+ */
+
+/* ─── Body level: let design tokens own the page background ────── */
+body {
+    background: var(--bg) !important;
+    color: var(--label) !important;
+    font-family: var(--font-sans) !important;
+}
+
+/* Legacy alphax-override paints #accordionSidebar / .topbar, kill those
+   since the new shell replaces both. */
+#accordionSidebar,
+#wrapper > .sidebar,
+#content-wrapper > #content > .topbar {
+    all: unset !important;
+}
+
+/* Kill any legacy gradient on the old wrapper so our shell's bg wins. */
+#wrapper { background: transparent !important; }
+
+/* Legacy pages nest their body inside a `.container-fluid`. Let them
+   breathe inside the new content area. */
+.onbr-content__body .container,
+.onbr-content__body .container-fluid {
+    max-width: 100% !important;
+    padding: 0 !important;
+}
+
+/* Bootstrap 4 cards used by non-migrated pages — give them Apple-ish
+   surfaces so they don't look violet-on-violet in light mode. */
+.onbr-content__body .card {
+    background: var(--surface) !important;
+    border: 1px solid var(--separator) !important;
+    border-radius: var(--radius-xl) !important;
+    color: var(--label) !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+.onbr-content__body .card-header,
+.onbr-content__body .card-footer {
+    background: transparent !important;
+    border-color: var(--separator) !important;
+    color: var(--label) !important;
+}
+.onbr-content__body .card-body { color: var(--label) !important; }
+
+/* Bootstrap buttons inside legacy pages — give them at least the right
+   color for the primary action, without reshaping them. */
+.onbr-content__body .btn-primary {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+}
+.onbr-content__body .btn-primary:hover {
+    background: var(--accent-hover) !important;
+    border-color: var(--accent-hover) !important;
+}
+.onbr-content__body .btn-danger {
+    background: var(--danger) !important;
+    border-color: var(--danger) !important;
+}
+.onbr-content__body .btn-success {
+    background: var(--success) !important;
+    border-color: var(--success) !important;
+    color: #fff !important;
+}
+.onbr-content__body .btn-secondary {
+    background: var(--fill) !important;
+    border-color: transparent !important;
+    color: var(--label) !important;
+}
+
+/* Legacy tables */
+.onbr-content__body .table {
+    color: var(--label) !important;
+    background: transparent !important;
+}
+.onbr-content__body .table thead th {
+    border-color: var(--separator) !important;
+    color: var(--label-secondary) !important;
+}
+.onbr-content__body .table td,
+.onbr-content__body .table th {
+    border-color: var(--separator) !important;
+}
+
+/* Legacy Bootstrap form controls */
+.onbr-content__body .form-control,
+.onbr-content__body .form-select {
+    background: var(--fill) !important;
+    border: 1px solid transparent !important;
+    color: var(--label) !important;
+    border-radius: var(--radius-md) !important;
+}
+.onbr-content__body .form-control:focus {
+    background: var(--surface) !important;
+    border-color: var(--accent) !important;
+    box-shadow: var(--shadow-focus) !important;
+    color: var(--label) !important;
+}
+
+/* Legacy badge rebrand — violet → accent blue */
+.onbr-content__body .badge-primary { background: var(--accent) !important; color: #fff !important; }
+.onbr-content__body .badge-danger  { background: var(--danger) !important; color: #fff !important; }
+.onbr-content__body .badge-success { background: var(--success) !important; color: #fff !important; }
+
+/* Remove the FontAwesome violet drop-shadow that legacy sidebar brand
+   pages sometimes inline. Cannot kill the inline style via CSS, but we can
+   reset the shadow on the new brand logo to keep things sober. */
+.onbr-sidebar__brand-logo { filter: none !important; }
+
+/* Legacy sticky footer was hidden inside the old sidebar — ensure it
+   stays hidden if any remnant is rendered. */
+.sticky-footer { display: none !important; }
+
+/* Bootstrap modal backdrops — align with our material feel. */
+.modal-backdrop.show { opacity: 0.4 !important; }
+.modal-content {
+    background: var(--surface) !important;
+    color: var(--label) !important;
+    border: 1px solid var(--separator) !important;
+    border-radius: var(--radius-xl) !important;
+}
+.modal-header, .modal-footer { border-color: var(--separator) !important; }
+
+/* Scroll-to-top button from legacy footer */
+.scroll-to-top {
+    background: var(--accent) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+.scroll-to-top i { color: #fff !important; }

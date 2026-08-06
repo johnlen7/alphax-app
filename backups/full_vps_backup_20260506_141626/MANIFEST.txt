@@ -1,0 +1,12 @@
+alpha_unificado_painel_api.tgz	391559 bytes
+alpha_unificado_painel_img_custom.tgz	1325957 bytes
+alpha_unificado_painel_img_logo.tgz	250 bytes
+alpha_unificado_painel_splashscreen.tgz	6193213 bytes
+alphax_painel_api.tgz	358581 bytes
+alphax_painel_img_custom.tgz	1325965 bytes
+alphax_painel_img_logo.tgz	250 bytes
+alphax_painel_splashscreen.tgz	6193215 bytes
+docker_iptvapi_ps.txt	2265 bytes
+MANIFEST.txt	0 bytes
+mysql_easypanel.cnf	0 bytes
+mysql_iptv.sql.gz	1435571 bytes

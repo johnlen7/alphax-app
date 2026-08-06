@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AlphaX Support</title>
+    <meta
+      name="description"
+      content="Support page for AlphaX with help in Portuguese, English, and Spanish."
+    >
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="../logo.png">
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #080914;
+        --panel: #111323;
+        --panel-soft: #181b2d;
+        --text: #f7f7fb;
+        --muted: #b9bdd2;
+        --line: rgba(255, 255, 255, 0.14);
+        --accent: #f5b63e;
+        --accent-2: #8d5cf6;
+        --ok: #54d391;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top left, rgba(141, 92, 246, 0.26), transparent 32rem),
+          linear-gradient(145deg, #080914 0%, #121122 52%, #17100f 100%);
+        color: var(--text);
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .wrap {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        background: rgba(8, 9, 20, 0.78);
+        backdrop-filter: blur(18px);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+      }
+
+      .nav {
+        min-height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+
+      .brand img {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+      }
+
+      .brand strong {
+        display: block;
+        font-size: 18px;
+        letter-spacing: 0;
+      }
+
+      .brand span {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .language {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 8px;
+      }
+
+      .language button {
+        appearance: none;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 9px 13px;
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--text);
+        font: inherit;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .language button[aria-pressed="true"] {
+        border-color: rgba(245, 182, 62, 0.7);
+        background: rgba(245, 182, 62, 0.16);
+      }
+
+      main {
+        padding: 58px 0 42px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+        gap: 32px;
+        align-items: stretch;
+      }
+
+      .hero-copy {
+        padding: 32px 0;
+      }
+
+      .eyebrow {
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+
+      h1 {
+        margin: 14px 0 18px;
+        max-width: 740px;
+        font-size: clamp(42px, 7vw, 84px);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 680px;
+        margin: 0;
+        color: var(--muted);
+        font-size: 19px;
+        line-height: 1.7;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        border-radius: 10px;
+        padding: 0 18px;
+        text-decoration: none;
+        font-weight: 800;
+      }
+
+      .button.primary {
+        background: var(--accent);
+        color: #1a1302;
+      }
+
+      .button.secondary {
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .status-card {
+        align-self: stretch;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(17, 19, 35, 0.78);
+        padding: 26px;
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+      }
+
+      .status-card h2,
+      .section h2 {
+        margin: 0 0 14px;
+        font-size: 24px;
+        letter-spacing: 0;
+      }
+
+      .status-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .status-row:first-of-type {
+        border-top: 0;
+      }
+
+      .dot {
+        width: 11px;
+        height: 11px;
+        margin-top: 7px;
+        border-radius: 50%;
+        background: var(--ok);
+        box-shadow: 0 0 0 7px rgba(84, 211, 145, 0.12);
+        flex: 0 0 auto;
+      }
+
+      .status-row strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .status-row span {
+        display: block;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+        margin-top: 36px;
+      }
+
+      .section {
+        margin-top: 56px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(17, 19, 35, 0.74);
+        padding: 22px;
+      }
+
+      .card h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+
+      .card p,
+      .card li,
+      .footer p {
+        color: var(--muted);
+        line-height: 1.65;
+      }
+
+      .card p {
+        margin: 0;
+      }
+
+      ol,
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      .note {
+        border-left: 4px solid var(--accent-2);
+        background: rgba(141, 92, 246, 0.14);
+      }
+
+      .footer {
+        margin-top: 56px;
+        padding: 28px 0 40px;
+        border-top: 1px solid var(--line);
+      }
+
+      .footer p {
+        margin: 0;
+      }
+
+      [data-i18n],
+      [data-i18n-list] {
+        transition: opacity 120ms ease;
+      }
+
+      @media (max-width: 820px) {
+        .nav {
+          align-items: flex-start;
+          flex-direction: column;
+          padding: 16px 0;
+        }
+
+        .language {
+          justify-content: flex-start;
+        }
+
+        main {
+          padding-top: 34px;
+        }
+
+        .hero,
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-copy {
+          padding: 16px 0 0;
+        }
+
+        h1 {
+          font-size: clamp(38px, 13vw, 60px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="./" aria-label="AlphaX Support">
+          <img src="../logo.png" alt="AlphaX logo">
+          <span>
+            <strong>AlphaX</strong>
+            <span data-i18n="navSubtitle">Suporte oficial</span>
+          </span>
+        </a>
+        <nav class="language" aria-label="Language">
+          <button type="button" data-lang-button="pt-BR" aria-pressed="true">PT-BR</button>
+          <button type="button" data-lang-button="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang-button="es" aria-pressed="false">ES</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="eyebrow" data-i18n="eyebrow">Central de ajuda</div>
+          <h1 id="page-title" data-i18n="title">Suporte AlphaX</h1>
+          <p class="lead" data-i18n="lead">
+            Encontre ajuda para ativação, reprodução, conta, compras e diagnóstico do AlphaX no iPhone, iPad e Apple TV.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/johnlen7/alphax-ios/issues/new" data-i18n="contactButton">Abrir chamado</a>
+            <a class="button secondary" href="https://johnlen7.github.io/alphax-privacy/" data-i18n="privacyButton">Política de privacidade</a>
+          </div>
+        </div>
+
+        <aside class="status-card" aria-labelledby="quick-title">
+          <h2 id="quick-title" data-i18n="quickTitle">Antes de chamar o suporte</h2>
+          <div class="status-row">
+            <span class="dot" aria-hidden="true"></span>
+            <span>
+              <strong data-i18n="quickOneTitle">Atualize o app</strong>
+              <span data-i18n="quickOneText">Use a versão mais recente disponível na App Store.</span>
+            </span>
+          </div>
+          <div class="status-row">
+            <span class="dot" aria-hidden="true"></span>
+            <span>
+              <strong data-i18n="quickTwoTitle">Confira sua conexão</strong>
+              <span data-i18n="quickTwoText">Teste outra rede se listas, capas ou canais não carregarem.</span>
+            </span>
+          </div>
+          <div class="status-row">
+            <span class="dot" aria-hidden="true"></span>
+            <span>
+              <strong data-i18n="quickThreeTitle">Inclua o ID do dispositivo</strong>
+              <span data-i18n="quickThreeText">Ele aparece em Ajustes e ajuda a localizar ativações e diagnósticos.</span>
+            </span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="grid" aria-label="Support topics">
+        <article class="card">
+          <h3 data-i18n="topicActivationTitle">Ativação</h3>
+          <p data-i18n="topicActivationText">Se o app pedir ativação, envie o ID do dispositivo exibido em Ajustes para verificação.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="topicPlaybackTitle">Reprodução</h3>
+          <p data-i18n="topicPlaybackText">Problemas de carregamento podem depender da fonte de mídia, formato do stream ou conexão local.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="topicPurchaseTitle">Compras</h3>
+          <p data-i18n="topicPurchaseText">Compras feitas pela App Store devem ser restauradas pelo mesmo Apple ID usado na compra.</p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="help-title">
+        <h2 id="help-title" data-i18n="helpTitle">Como receber ajuda mais rápido</h2>
+        <div class="grid">
+          <article class="card">
+            <h3 data-i18n="detailsTitle">Envie detalhes</h3>
+            <ul data-i18n-list="detailsList"></ul>
+          </article>
+          <article class="card">
+            <h3 data-i18n="stepsTitle">Tente estes passos</h3>
+            <ol data-i18n-list="stepsList"></ol>
+          </article>
+          <article class="card note">
+            <h3 data-i18n="contentTitle">Sobre conteúdo</h3>
+            <p data-i18n="contentText">
+              O AlphaX é um reprodutor de mídia. O app não hospeda, vende ou distribui canais, filmes, séries ou listas.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p data-i18n="footerText">
+          AlphaX Support. Para assuntos de privacidade, consulte a política publicada.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      const translations = {
+        "pt-BR": {
+          navSubtitle: "Suporte oficial",
+          eyebrow: "Central de ajuda",
+          title: "Suporte AlphaX",
+          lead: "Encontre ajuda para ativação, reprodução, conta, compras e diagnóstico do AlphaX no iPhone, iPad e Apple TV.",
+          contactButton: "Abrir chamado",
+          privacyButton: "Política de privacidade",
+          quickTitle: "Antes de chamar o suporte",
+          quickOneTitle: "Atualize o app",
+          quickOneText: "Use a versão mais recente disponível na App Store.",
+          quickTwoTitle: "Confira sua conexão",
+          quickTwoText: "Teste outra rede se listas, capas ou canais não carregarem.",
+          quickThreeTitle: "Inclua o ID do dispositivo",
+          quickThreeText: "Ele aparece em Ajustes e ajuda a localizar ativações e diagnósticos.",
+          topicActivationTitle: "Ativação",
+          topicActivationText: "Se o app pedir ativação, envie o ID do dispositivo exibido em Ajustes para verificação.",
+          topicPlaybackTitle: "Reprodução",
+          topicPlaybackText: "Problemas de carregamento podem depender da fonte de mídia, formato do stream ou conexão local.",
+          topicPurchaseTitle: "Compras",
+          topicPurchaseText: "Compras feitas pela App Store devem ser restauradas pelo mesmo Apple ID usado na compra.",
+          helpTitle: "Como receber ajuda mais rápido",
+          detailsTitle: "Envie detalhes",
+          detailsList: [
+            "Modelo do aparelho e versão do iOS, iPadOS ou tvOS.",
+            "ID do dispositivo mostrado em Ajustes.",
+            "O que você tentou fazer e a mensagem de erro exibida."
+          ],
+          stepsTitle: "Tente estes passos",
+          stepsList: [
+            "Feche e abra o AlphaX novamente.",
+            "Confira sua internet e teste outra rede quando possivel.",
+            "Atualize o app e reinicie o aparelho."
+          ],
+          contentTitle: "Sobre conteúdo",
+          contentText: "O AlphaX é um reprodutor de mídia. O app não hospeda, vende ou distribui canais, filmes, séries ou listas.",
+          footerText: "AlphaX Support. Para assuntos de privacidade, consulte a política publicada."
+        },
+        en: {
+          navSubtitle: "Official support",
+          eyebrow: "Help center",
+          title: "AlphaX Support",
+          lead: "Find help for activation, playback, account access, purchases, and diagnostics for AlphaX on iPhone, iPad, and Apple TV.",
+          contactButton: "Open a ticket",
+          privacyButton: "Privacy policy",
+          quickTitle: "Before contacting support",
+          quickOneTitle: "Update the app",
+          quickOneText: "Use the latest version available from the App Store.",
+          quickTwoTitle: "Check your connection",
+          quickTwoText: "Try another network if playlists, artwork, or channels do not load.",
+          quickThreeTitle: "Include the device ID",
+          quickThreeText: "It appears in Settings and helps us locate activations and diagnostics.",
+          topicActivationTitle: "Activation",
+          topicActivationText: "If the app asks for activation, send the device ID shown in Settings for verification.",
+          topicPlaybackTitle: "Playback",
+          topicPlaybackText: "Loading issues may depend on the media source, stream format, or local connection.",
+          topicPurchaseTitle: "Purchases",
+          topicPurchaseText: "Purchases made through the App Store should be restored with the same Apple ID used to buy them.",
+          helpTitle: "How to get help faster",
+          detailsTitle: "Send details",
+          detailsList: [
+            "Device model and iOS, iPadOS, or tvOS version.",
+            "Device ID shown in Settings.",
+            "What you tried to do and the error message shown."
+          ],
+          stepsTitle: "Try these steps",
+          stepsList: [
+            "Close and reopen AlphaX.",
+            "Check your internet connection and try another network when possible.",
+            "Update the app and restart the device."
+          ],
+          contentTitle: "About content",
+          contentText: "AlphaX is a media player. The app does not host, sell, or distribute channels, movies, series, or playlists.",
+          footerText: "AlphaX Support. For privacy matters, please review the published privacy policy."
+        },
+        es: {
+          navSubtitle: "Soporte oficial",
+          eyebrow: "Centro de ayuda",
+          title: "Soporte AlphaX",
+          lead: "Encuentra ayuda sobre activación, reproducción, cuenta, compras y diagnóstico de AlphaX en iPhone, iPad y Apple TV.",
+          contactButton: "Abrir solicitud",
+          privacyButton: "Política de privacidad",
+          quickTitle: "Antes de contactar soporte",
+          quickOneTitle: "Actualiza la app",
+          quickOneText: "Usa la versión más reciente disponible en App Store.",
+          quickTwoTitle: "Revisa tu conexión",
+          quickTwoText: "Prueba otra red si las listas, carátulas o canales no cargan.",
+          quickThreeTitle: "Incluye el ID del dispositivo",
+          quickThreeText: "Aparece en Ajustes y ayuda a ubicar activaciones y diagnósticos.",
+          topicActivationTitle: "Activación",
+          topicActivationText: "Si la app solicita activación, envía el ID del dispositivo que aparece en Ajustes para verificación.",
+          topicPlaybackTitle: "Reproducción",
+          topicPlaybackText: "Los problemas de carga pueden depender de la fuente multimedia, el formato del stream o la conexión local.",
+          topicPurchaseTitle: "Compras",
+          topicPurchaseText: "Las compras hechas en App Store deben restaurarse con el mismo Apple ID usado en la compra.",
+          helpTitle: "Cómo recibir ayuda más rápido",
+          detailsTitle: "Envía detalles",
+          detailsList: [
+            "Modelo del dispositivo y versión de iOS, iPadOS o tvOS.",
+            "ID del dispositivo mostrado en Ajustes.",
+            "Lo que intentaste hacer y el mensaje de error mostrado."
+          ],
+          stepsTitle: "Prueba estos pasos",
+          stepsList: [
+            "Cierra y abre AlphaX nuevamente.",
+            "Revisa tu conexión a internet y prueba otra red cuando sea posible.",
+            "Actualiza la app y reinicia el dispositivo."
+          ],
+          contentTitle: "Sobre el contenido",
+          contentText: "AlphaX es un reproductor multimedia. La app no aloja, vende ni distribuye canales, películas, series o listas.",
+          footerText: "AlphaX Support. Para asuntos de privacidad, consulta la política publicada."
+        }
+      };
+
+      const buttons = document.querySelectorAll("[data-lang-button]");
+      const languageFromBrowser = () => {
+        const preferred = navigator.language || "pt-BR";
+        if (preferred.toLowerCase().startsWith("es")) return "es";
+        if (preferred.toLowerCase().startsWith("en")) return "en";
+        return "pt-BR";
+      };
+
+      function renderList(node, items) {
+        node.innerHTML = "";
+        items.forEach((item) => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          node.appendChild(li);
+        });
+      }
+
+      function setLanguage(lang) {
+        const copy = translations[lang] || translations["pt-BR"];
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((node) => {
+          node.textContent = copy[node.dataset.i18n] || "";
+        });
+        document.querySelectorAll("[data-i18n-list]").forEach((node) => {
+          renderList(node, copy[node.dataset.i18nList] || []);
+        });
+        buttons.forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.langButton === lang));
+        });
+        localStorage.setItem("alphax-support-language", lang);
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => setLanguage(button.dataset.langButton));
+      });
+
+      setLanguage(localStorage.getItem("alphax-support-language") || languageFromBrowser());
+    </script>
+  </body>
+</html>

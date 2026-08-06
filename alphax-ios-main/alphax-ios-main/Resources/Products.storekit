@@ -1,0 +1,42 @@
+{
+  "identifier" : "AlphaXProducts",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "29.90",
+      "familyShareable" : false,
+      "internalID" : "BR000ALPHAX001",
+      "localizations" : [
+        {
+          "description" : "Lifetime access to AlphaX media player.",
+          "displayName" : "Unlock AlphaX",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Acesso vitalício ao reprodutor AlphaX.",
+          "displayName" : "Desbloquear AlphaX",
+          "locale" : "pt_BR"
+        },
+        {
+          "description" : "Acceso vitalicio al reproductor AlphaX.",
+          "displayName" : "Desbloquear AlphaX",
+          "locale" : "es_ES"
+        }
+      ],
+      "productID" : "br.com.alphax.player.unlock",
+      "referenceName" : "AlphaX Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "pt_BR",
+    "_storefront" : "BRA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

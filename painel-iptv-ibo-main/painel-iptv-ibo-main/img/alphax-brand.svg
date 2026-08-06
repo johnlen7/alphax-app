@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#08060F"/>
+      <stop offset="100%" style="stop-color:#0E0B1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C3AED"/>
+      <stop offset="100%" style="stop-color:#C026D3"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#9B8DB5"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowSoft">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="512" height="512" fill="url(#bgGrad)" rx="32"/>
+
+  <!-- Glow violet central -->
+  <ellipse cx="256" cy="200" rx="180" ry="120" fill="rgba(124,58,237,0.12)"/>
+  <ellipse cx="256" cy="200" rx="100" ry="70" fill="rgba(124,58,237,0.08)"/>
+
+  <!-- Ícone AX — caixa gradiente -->
+  <rect x="178" y="110" width="156" height="130" rx="28"
+        fill="url(#accentGrad)" filter="url(#glow)"/>
+
+  <!-- Borda interior do ícone -->
+  <rect x="181" y="113" width="150" height="124" rx="25"
+        fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+  <!-- Letra A -->
+  <text x="214" y="203"
+        font-family="'Arial Black', 'Helvetica Neue', sans-serif"
+        font-weight="900" font-size="88" fill="white"
+        letter-spacing="-4" filter="url(#glowSoft)">AX</text>
+
+  <!-- Linha decorativa sob o ícone -->
+  <line x1="178" y1="258" x2="334" y2="258"
+        stroke="url(#accentGrad)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Nome AlphaX -->
+  <text x="256" y="310"
+        font-family="'Arial Black', 'Helvetica Neue', sans-serif"
+        font-weight="900" font-size="54" fill="url(#textGrad)"
+        text-anchor="middle" letter-spacing="2">AlphaX</text>
+
+  <!-- Subtítulo -->
+  <text x="256" y="346"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-weight="400" font-size="18" fill="#6B607F"
+        text-anchor="middle" letter-spacing="5">ADMIN PANEL</text>
+
+  <!-- Linha separadora inferior -->
+  <line x1="120" y1="375" x2="392" y2="375"
+        stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+
+  <!-- Tagline -->
+  <text x="256" y="408"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-weight="300" font-size="15" fill="#6B607F"
+        text-anchor="middle" letter-spacing="3">CANAIS · FILMES · SÉRIES</text>
+
+  <!-- Pontos decorativos cantos -->
+  <circle cx="60" cy="60" r="4" fill="rgba(124,58,237,0.4)"/>
+  <circle cx="452" cy="60" r="4" fill="rgba(192,38,211,0.4)"/>
+  <circle cx="60" cy="452" r="4" fill="rgba(192,38,211,0.4)"/>
+  <circle cx="452" cy="452" r="4" fill="rgba(124,58,237,0.4)"/>
+
+  <!-- Linha de canto topo-esq -->
+  <line x1="40" y1="60" x2="80" y2="60" stroke="rgba(124,58,237,0.3)" stroke-width="1.5"/>
+  <line x1="60" y1="40" x2="60" y2="80" stroke="rgba(124,58,237,0.3)" stroke-width="1.5"/>
+  <!-- Linha de canto topo-dir -->
+  <line x1="432" y1="60" x2="472" y2="60" stroke="rgba(192,38,211,0.3)" stroke-width="1.5"/>
+  <line x1="452" y1="40" x2="452" y2="80" stroke="rgba(192,38,211,0.3)" stroke-width="1.5"/>
+  <!-- Linha de canto baixo-esq -->
+  <line x1="40" y1="452" x2="80" y2="452" stroke="rgba(192,38,211,0.3)" stroke-width="1.5"/>
+  <line x1="60" y1="432" x2="60" y2="472" stroke="rgba(192,38,211,0.3)" stroke-width="1.5"/>
+  <!-- Linha de canto baixo-dir -->
+  <line x1="432" y1="452" x2="472" y2="452" stroke="rgba(124,58,237,0.3)" stroke-width="1.5"/>
+  <line x1="452" y1="432" x2="452" y2="472" stroke="rgba(124,58,237,0.3)" stroke-width="1.5"/>
+</svg>

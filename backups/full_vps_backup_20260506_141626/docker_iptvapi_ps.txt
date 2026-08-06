@@ -1,0 +1,19 @@
+NAMES                                                      IMAGE                                           STATUS
+iptvapi_alpha-unificado.1.43t8sdvf0qc2tnsdmmh3sy89m        easypanel/iptvapi/alpha-unificado:latest        Up 3 minutes
+iptvapi_site-youcine-pro.1.lgn9fo9vml58349jdiol3d3pe       easypanel/iptvapi/site-youcine-pro:latest       Up 2 hours
+iptvapi_site-901wplayer.1.m813nojafv7us6mal2pp7n20k        easypanel/iptvapi/site-901wplayer:latest        Up 2 hours
+iptvapi_painel-p2p.1.ygreqd4fao8ui8aqmf096vic9             easypanel/iptvapi/painel-p2p:latest             Up 3 days (healthy)
+iptvapi_backend-api.1.5axcwgn2sxa0j8atp8laqsup5            easypanel/iptvapi/backend-api:latest            Up 3 days (healthy)
+iptvapi_painel-api.1.u2q5z73aq1h6jbrga3tovydzy             easypanel/iptvapi/painel-api:latest             Up 3 days
+iptvapi_user-demo.1.x8l6i5e5svwgmfm1npg54rlmb              easypanel/iptvapi/user-demo:latest              Up 3 days (healthy)
+iptvapi_alpha-ios.1.69m2zs9qjiss1rgje81smyvq8              easypanel/iptvapi/alpha-ios:latest              Up 7 days
+iptvapi_ios-painel.1.069ue77pb2q9qnxtwup1esfns             easypanel/iptvapi/ios-painel:latest             Up 3 weeks
+iptvapi_redis-api.1.cszugllspqz8rctfi9ya5oxfj              redis:7                                         Up 3 weeks
+iptvapi_banco-de-dados.1.ux80hizhc3aazmu8j95w3opts         24e450bbd24f                                    Up 3 weeks
+iptvapi_alphax.1.r06dwcdy3u9bnsgauwb8qoqr6                 easypanel/iptvapi/alphax:latest                 Up 3 weeks
+iptvapi_painel-livecine-roku.1.m075dsxszqf29796b5cwcdkua   easypanel/iptvapi/painel-livecine-roku:latest   Up 3 weeks
+iptvapi_painel-android-optv.1.y0j2bre98mb581za48lrs1zv8    easypanel/iptvapi/painel-android-optv:latest    Up 3 weeks
+iptvapi_webplayer-appandroid.1.vbqm3zgsosnenn1mqesoxd43z   easypanel/iptvapi/webplayer-appandroid:latest   Up 3 weeks
+iptvapi_webplayer.1.obopnk595s0gvp0xijghaayjq              easypanel/iptvapi/webplayer:latest              Up 3 weeks
+iptvapi_website-ios.1.qfp46hjigm33lkt7dphnzsl0u            easypanel/iptvapi/website-ios:latest            Up 3 weeks
+iptvapi_webplayer2.1.z20mv12lf9n5xgv7n7u6psmy7             easypanel/iptvapi/webplayer2:latest             Up 3 weeks
